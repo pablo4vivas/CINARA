@@ -5,12 +5,7 @@ import InicioDemoPage from "./inicio/page";
 import ProfilePage from "./perfil/[username]/page";
 import TitleDetailPage from "./titulo/[slug]/page";
 
-vi.mock("next/navigation", () => ({
-  usePathname: () => "/inicio",
-  notFound: () => {
-    throw new Error("NEXT_NOT_FOUND");
-  },
-}));
+vi.mock("next/navigation", () => ({ usePathname: () => "/inicio", useRouter: () => ({ push: vi.fn(), refresh: vi.fn() }) }));
 
 describe("Pantallas principales del prototipo Sprint 0", () => {
   it("renderiza Inicio autenticado de demostración (/inicio)", () => {

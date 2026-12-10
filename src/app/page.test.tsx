@@ -2,7 +2,7 @@ import { render, screen } from "@testing-library/react";
 import { describe, expect, it, vi } from "vitest";
 import HomePage from "./page";
 
-vi.mock("next/navigation", () => ({ usePathname: () => "/" }));
+vi.mock("next/navigation", () => ({ usePathname: () => "/" , useRouter: () => ({ push: vi.fn(), refresh: vi.fn() }) }));
 
 describe("Portada pública (/)", () => {
   it("renderiza el escenario principal, destacados, ranking y colecciones", () => {

@@ -4,7 +4,7 @@ import { AppShell } from "./AppShell";
 
 vi.mock("next/navigation", () => ({
   usePathname: () => "/explorar",
-}));
+  useRouter: () => ({ push: vi.fn(), refresh: vi.fn() }) }));
 
 describe("AppShell", () => {
   it("muestra navegación principal de escritorio, barra móvil y enlace activo", () => {
