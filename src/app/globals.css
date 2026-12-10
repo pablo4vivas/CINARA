@@ -1,0 +1,60 @@
+@import "tailwindcss";
+@import "../styles/tokens.css";
+
+@theme inline {
+  --color-canvas: var(--cinara-bg-canvas);
+  --color-surface: var(--cinara-bg-surface);
+  --color-elevated: var(--cinara-bg-elevated);
+  --color-subtle: var(--cinara-bg-subtle);
+  --color-ink: var(--cinara-ink-primary);
+  --color-ink-secondary: var(--cinara-ink-secondary);
+  --color-ink-muted: var(--cinara-ink-muted);
+  --color-accent: var(--cinara-accent-primary);
+  --color-accent-hover: var(--cinara-accent-primary-hover);
+  --color-accent-secondary: var(--cinara-accent-secondary);
+  --color-border-subtle: var(--cinara-border-subtle);
+  --color-border-strong: var(--cinara-border-strong);
+
+  --font-serif: var(--cinara-font-serif);
+  --font-sans: var(--cinara-font-sans);
+}
+
+html {
+  background-color: var(--cinara-bg-canvas);
+  color: var(--cinara-ink-primary);
+  font-family: var(--cinara-font-sans);
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  background-color: var(--cinara-bg-canvas);
+  color: var(--cinara-ink-primary);
+  line-height: 1.6;
+  text-rendering: optimizeLegibility;
+}
+
+/* Foco accesible visible para navegación por teclado (WCAG 2.2 AA) */
+:where(a, button, input, select, textarea, summary, [tabindex]):focus-visible {
+  outline: 2px solid var(--cinara-focus-ring);
+  outline-offset: var(--cinara-focus-offset);
+}
+
+/* Respeto a preferencia de movimiento reducido */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+.font-editorial {
+  font-family: var(--cinara-font-serif);
+}
