@@ -1,9 +1,22 @@
 import type { Metadata } from "next";
+import { Space_Grotesk, Plus_Jakarta_Sans } from "next/font/google";
 import "./globals.css";
+
+const spaceGrotesk = Space_Grotesk({
+  subsets: ["latin"],
+  variable: "--font-display",
+  weight: ["500", "600", "700"],
+});
+
+const plusJakarta = Plus_Jakarta_Sans({
+  subsets: ["latin"],
+  variable: "--font-sans-body",
+  weight: ["400", "500", "600", "700"],
+});
 
 export const metadata: Metadata = {
   title: {
-    default: "CINARA — Archivo cinematográfico vivo",
+    default: "CINARA — Tu universo de cine, series y anime",
     template: "%s · CINARA",
   },
   description:
@@ -16,11 +29,15 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="es" data-theme="ivory">
-      <body className="antialiased selection:bg-[var(--cinara-bg-subtle)] selection:text-[var(--cinara-ink-primary)]">
+    <html
+      lang="es"
+      data-theme="dark-cinema"
+      className={`${spaceGrotesk.variable} ${plusJakarta.variable} dark`}
+    >
+      <body className="antialiased selection:bg-amber-500/30 selection:text-amber-200">
         <a
           href="#contenido-principal"
-          className="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-50 focus:rounded-md focus:bg-[var(--cinara-accent-primary)] focus:px-4 focus:py-2 focus:text-sm focus:font-medium focus:text-[var(--cinara-ink-on-accent)]"
+          className="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-50 focus:rounded-full focus:bg-[var(--cinara-accent-primary)] focus:px-4 focus:py-2 focus:text-sm focus:font-semibold focus:text-[var(--cinara-ink-on-accent)]"
         >
           Saltar al contenido principal
         </a>

@@ -17,16 +17,19 @@ describe("AppShell", () => {
     const desktopNav = screen.getByRole("navigation", {
       name: "Navegación principal",
     });
-    expect(desktopNav).toBeInTheDocument();
-    expect(
-      screen.getByRole("navigation", { name: "Barra de navegación móvil" }),
-    ).toBeInTheDocument();
+    const mobileNav = screen.getByRole("navigation", {
+      name: "Barra de navegación móvil",
+    });
 
-    const explorarLinks = screen.getAllByRole("link", { name: "Explorar" });
-    expect(explorarLinks.length).toBeGreaterThanOrEqual(2);
-    for (const link of explorarLinks) {
-      expect(link).toHaveAttribute("aria-current", "page");
-    }
+    expect(desktopNav).toBeInTheDocument();
+    expect(mobileNav).toBeInTheDocument();
+
+    expect(
+      within(desktopNav).getByRole("link", { name: "Explorar" }),
+    ).toHaveAttribute("aria-current", "page");
+    expect(
+      within(mobileNav).getByRole("link", { name: "Explorar" }),
+    ).toHaveAttribute("aria-current", "page");
 
     expect(
       within(desktopNav).getByRole("link", { name: /Comunidades/i }),

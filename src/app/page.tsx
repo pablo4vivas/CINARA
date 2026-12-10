@@ -1,6 +1,9 @@
 import Link from "next/link";
 import { FeedPostCard } from "@/components/feed/FeedPostCard";
+import { HeroSpotlight } from "@/components/home/HeroSpotlight";
 import { AppShell } from "@/components/layout/AppShell";
+import { GenerativeCover } from "@/components/ui/GenerativeCover";
+import { ScoreBadge } from "@/components/ui/ScoreBadge";
 import { TitleCard } from "@/components/ui/TitleCard";
 import {
   getTitlesBySlugs,
@@ -11,121 +14,205 @@ import { MOCK_FEED_POSTS } from "@/data/mock-feed";
 import { TITLE_KIND_LABELS } from "@/lib/labels";
 
 export default function HomePage() {
-  const featuredTitles = MOCK_TITLES.slice(0, 4);
+  const spotlightTitles = MOCK_TITLES.slice(0, 4);
+  const leadFeature = MOCK_TITLES[0]!;
+  const secondaryFeatures = MOCK_TITLES.slice(1, 4);
   const rankingTitles = [...MOCK_TITLES]
     .sort((a, b) => b.communityScore - a.communityScore)
     .slice(0, 5);
   const recentPosts = MOCK_FEED_POSTS.slice(0, 2);
 
+  const universeCards = [
+    {
+      label: "Cine & Largometrajes",
+      tag: "UNIVERSO 01",
+      desc: "Estrenos independientes, ciencia ficción y clásicos restaurados.",
+      href: "/explorar?tipo=pelicula",
+      accent: "from-amber-500/20 to-transparent border-amber-400/25 hover:border-amber-400/60",
+    },
+    {
+      label: "Series & Miniseries",
+      tag: "UNIVERSO 02",
+      desc: "Narrativas episódicas debatidas capítulo a capítulo sin spoilers.",
+      href: "/explorar?tipo=serie",
+      accent: "from-sky-500/20 to-transparent border-sky-400/25 hover:border-sky-400/60",
+    },
+    {
+      label: "Anime & Animación",
+      tag: "UNIVERSO 03",
+      desc: "Obras de autor, temporadas en emisión y joyas de culto.",
+      href: "/explorar?tipo=anime",
+      accent: "from-emerald-500/20 to-transparent border-emerald-400/25 hover:border-emerald-400/60",
+    },
+  ];
+
   return (
     <AppShell>
-      <div className="space-y-12">
-        {/* Hero editorial híbrido */}
-        <section className="rounded-[var(--cinara-radius-lg)] border border-[var(--cinara-border-subtle)] bg-[var(--cinara-bg-surface)] p-6 shadow-[var(--cinara-shadow-card)] sm:p-10">
-          <p className="text-xs font-semibold tracking-[0.18em] text-[var(--cinara-accent-primary)] uppercase">
-            Archivo cinematográfico vivo
-          </p>
-          <h1 className="font-editorial mt-3 max-w-3xl text-3xl font-semibold tracking-tight text-[var(--cinara-ink-primary)] sm:text-5xl">
-            «No sé qué ver. Voy a CINARA, porque quiero saber qué está disfrutando la gente de verdad».
-          </h1>
-          <p className="mt-4 max-w-2xl text-base text-[var(--cinara-ink-secondary)]">
-            Descubre películas, series y anime en un archivo cálido y sereno. Registra lo que ves, separa la voz comunitaria de la crítica profesional y conversa sin algoritmos de pago.
-          </p>
+      <div className="space-y-14">
+        {/* 1. Escenario Principal Interactivo (Estilo NASA) */}
+        <HeroSpotlight titles={spotlightTitles} />
 
-          <div className="mt-6 flex flex-wrap gap-3">
+        {/* 2. Navegación por Universos Audiovisuales */}
+        <section aria-label="Explorar por formato" className="grid gap-4 md:grid-cols-3">
+          {universeCards.map((u) => (
             <Link
-              href="/explorar"
-              className="inline-flex min-h-11 items-center rounded-[var(--cinara-radius-md)] bg-[var(--cinara-accent-primary)] px-5 py-2.5 text-sm font-medium text-[var(--cinara-ink-on-accent)] transition-colors hover:bg-[var(--cinara-accent-primary-hover)]"
+              key={u.tag}
+              href={u.href}
+              className={`group relative overflow-hidden rounded-2xl border bg-gradient-to-br bg-[#121218] p-5 transition-all duration-300 hover:-translate-y-1 ${u.accent}`}
             >
-              Explorar catálogo curado
+              <div className="flex items-center justify-between">
+                <span className="font-mono text-[11px] font-bold tracking-[0.18em] text-zinc-400">
+                  {u.tag}
+                </span>
+                <span className="text-sm text-zinc-400 transition-transform duration-300 group-hover:translate-x-1 group-hover:text-white">
+                  ↗
+                </span>
+              </div>
+              <h2 className="font-editorial mt-2 text-xl font-bold text-white">
+                {u.label}
+              </h2>
+              <p className="mt-1.5 text-sm text-zinc-400">
+                {u.desc}
+              </p>
             </Link>
-            <Link
-              href="/inicio"
-              className="inline-flex min-h-11 items-center rounded-[var(--cinara-radius-md)] border border-[var(--cinara-border-strong)] bg-[var(--cinara-bg-elevated)] px-5 py-2.5 text-sm font-medium text-[var(--cinara-ink-primary)] transition-colors hover:bg-[var(--cinara-bg-subtle)]"
-            >
-              Entrar al inicio demo (Para ti)
-            </Link>
-            <Link
-              href="/perfil/clara-mendoza"
-              className="inline-flex min-h-11 items-center rounded-[var(--cinara-radius-md)] px-4 py-2.5 text-sm font-medium text-[var(--cinara-ink-secondary)] underline-offset-4 hover:underline"
-            >
-              Ver perfil de ejemplo
-            </Link>
-          </div>
+          ))}
         </section>
 
-        {/* Títulos destacados con portadas tipográficas generativas */}
+        {/* 3. Mosaico Asimétrico Bento: Destacados del archivo */}
         <section aria-labelledby="portada-destacados">
-          <div className="mb-5 flex flex-wrap items-baseline justify-between gap-2">
+          <div className="mb-6 flex flex-wrap items-end justify-between gap-3">
             <div>
+              <p className="font-mono text-xs font-bold tracking-[0.18em] text-amber-400 uppercase">
+                En cartelera comunitaria
+              </p>
               <h2
                 id="portada-destacados"
-                className="font-editorial text-2xl font-semibold text-[var(--cinara-ink-primary)] sm:text-3xl"
+                className="font-editorial mt-1 text-3xl font-bold text-white sm:text-4xl"
               >
                 Destacados del archivo esta semana
               </h2>
-              <p className="mt-1 text-sm text-[var(--cinara-ink-secondary)]">
-                Fichas ficticias originales con portadas tipográficas generativas propias de CINARA.
-              </p>
             </div>
             <Link
               href="/explorar"
-              className="text-sm font-medium text-[var(--cinara-accent-primary)] underline-offset-4 hover:underline"
+              className="inline-flex items-center gap-1.5 rounded-full border border-white/15 bg-white/5 px-4 py-2 text-xs font-semibold text-white transition-colors hover:border-amber-400/50 hover:text-amber-300"
             >
-              Ver todo en Explorar
+              <span>Explorar todo el catálogo</span>
+              <span aria-hidden="true">→</span>
             </Link>
           </div>
 
-          <div className="grid gap-5 md:grid-cols-2">
-            {featuredTitles.map((item) => (
-              <TitleCard key={item.id} title={item} />
-            ))}
+          <div className="grid gap-6 lg:grid-cols-[1.05fr_0.95fr]">
+            {/* Tarjeta Principal Gigante (Bento Lead) */}
+            <article className="group relative flex flex-col justify-between overflow-hidden rounded-3xl border border-white/12 bg-gradient-to-b from-[#181822] to-[#101016] p-6 shadow-[0_20px_50px_rgba(0,0,0,0.6)] transition-all duration-300 hover:border-amber-400/45 sm:p-8">
+              <div className="grid gap-6 sm:grid-cols-[180px_1fr] sm:items-center">
+                <Link href={`/titulo/${leadFeature.slug}`} className="block">
+                  <GenerativeCover
+                    title={leadFeature.title}
+                    year={leadFeature.year}
+                    creatorOrDirector={leadFeature.creatorOrDirector}
+                    kind={leadFeature.kind}
+                    paletteKey={leadFeature.paletteKey}
+                    primaryGenre={leadFeature.genres[0]}
+                    size="md"
+                    decorative
+                  />
+                </Link>
+
+                <div className="space-y-3">
+                  <span className="inline-block rounded-full bg-amber-400/15 px-3 py-1 font-mono text-[11px] font-bold tracking-wider text-amber-300 uppercase">
+                    Obra focal · {TITLE_KIND_LABELS[leadFeature.kind]}
+                  </span>
+                  <h3 className="font-editorial text-2xl font-bold text-white transition-colors group-hover:text-amber-300 sm:text-3xl">
+                    <Link href={`/titulo/${leadFeature.slug}`}>
+                      {leadFeature.title}
+                    </Link>
+                  </h3>
+                  <p className="text-xs font-medium text-zinc-400">
+                    {leadFeature.creatorOrDirector} · {leadFeature.year} · {leadFeature.country}
+                  </p>
+                  <p className="text-sm leading-relaxed text-zinc-300">
+                    {leadFeature.synopsis}
+                  </p>
+                </div>
+              </div>
+
+              <div className="mt-6 flex flex-wrap items-center justify-between gap-4 border-t border-white/10 pt-4">
+                <ScoreBadge
+                  communityScore={leadFeature.communityScore}
+                  communityVotes={leadFeature.communityVotes}
+                  recommendationPct={leadFeature.recommendationPct}
+                  criticsScore={leadFeature.criticsScore}
+                  criticsVotes={leadFeature.criticsVotes}
+                  compact
+                />
+                <Link
+                  href={`/titulo/${leadFeature.slug}`}
+                  className="text-xs font-bold tracking-wider text-amber-400 uppercase hover:text-amber-300"
+                >
+                  Abrir ficha →
+                </Link>
+              </div>
+            </article>
+
+            {/* Columna derecha: Tarjetas satélite apiladas */}
+            <div className="flex flex-col justify-between gap-4">
+              {secondaryFeatures.map((item) => (
+                <TitleCard key={item.id} title={item} />
+              ))}
+            </div>
           </div>
         </section>
 
-        {/* Ranking comunitario + Colecciones editoriales */}
+        {/* 4. Ranking comunitario + Colecciones editoriales */}
         <div className="grid gap-8 lg:grid-cols-[1.1fr_0.9fr]">
           <section
             aria-labelledby="portada-ranking"
-            className="rounded-[var(--cinara-radius-lg)] border border-[var(--cinara-border-subtle)] bg-[var(--cinara-bg-elevated)] p-6 shadow-[var(--cinara-shadow-card)]"
+            className="rounded-3xl border border-white/10 bg-[#121218]/90 p-6 backdrop-blur-md shadow-[var(--cinara-shadow-card)] sm:p-8"
           >
-            <h2
-              id="portada-ranking"
-              className="font-editorial text-2xl font-semibold text-[var(--cinara-ink-primary)]"
-            >
-              Ranking por Community Score
-            </h2>
-            <p className="mt-1 text-xs text-[var(--cinara-ink-muted)]">
+            <div className="flex items-center justify-between gap-2">
+              <div>
+                <p className="font-mono text-[11px] font-bold tracking-[0.18em] text-sky-400 uppercase">
+                  Telemetría de votos
+                </p>
+                <h2
+                  id="portada-ranking"
+                  className="font-editorial mt-1 text-2xl font-bold text-white"
+                >
+                  Ranking por Community Score
+                </h2>
+              </div>
+            </div>
+            <p className="mt-1.5 text-xs text-zinc-400">
               Un voto por cuenta · La crítica verificada se muestra aparte y nunca altera este ranking.
             </p>
 
-            <ol className="mt-4 divide-y divide-[var(--cinara-border-subtle)]">
+            <ol className="mt-5 divide-y divide-white/8">
               {rankingTitles.map((item, index) => (
                 <li
                   key={item.id}
-                  className="flex items-center justify-between gap-4 py-3.5"
+                  className="group flex items-center justify-between gap-4 py-3.5 transition-colors hover:bg-white/[0.02] px-2 rounded-xl"
                 >
-                  <div className="flex min-w-0 items-baseline gap-3">
-                    <span className="font-editorial text-lg font-semibold text-[var(--cinara-ink-muted)]">
+                  <div className="flex min-w-0 items-center gap-3.5">
+                    <span className="font-mono text-lg font-bold text-amber-400/80">
                       {String(index + 1).padStart(2, "0")}
                     </span>
                     <div className="min-w-0">
                       <Link
                         href={`/titulo/${item.slug}`}
-                        className="font-editorial block truncate text-lg font-semibold text-[var(--cinara-ink-primary)] underline-offset-4 hover:underline"
+                        className="font-editorial block truncate text-lg font-bold text-white transition-colors group-hover:text-amber-300"
                       >
                         {item.title}
                       </Link>
-                      <p className="text-xs text-[var(--cinara-ink-muted)]">
+                      <p className="text-xs text-zinc-400">
                         {TITLE_KIND_LABELS[item.kind]} · {item.year} · {item.recommendationPct}% recomienda
                       </p>
                     </div>
                   </div>
-                  <div className="shrink-0 text-right">
-                    <p className="font-editorial text-xl font-semibold text-[var(--cinara-ink-primary)]">
+                  <div className="shrink-0 rounded-xl border border-white/10 bg-white/5 px-3 py-1.5 text-right">
+                    <p className="font-mono text-lg font-bold text-amber-300">
                       {item.communityScore.toFixed(1)}
                     </p>
-                    <p className="text-[11px] text-[var(--cinara-ink-muted)]">
+                    <p className="text-[10px] text-zinc-400">
                       {item.communityVotes} votos
                     </p>
                   </div>
@@ -138,37 +225,43 @@ export default function HomePage() {
             aria-labelledby="portada-colecciones"
             className="space-y-4"
           >
-            <h2
-              id="portada-colecciones"
-              className="font-editorial text-2xl font-semibold text-[var(--cinara-ink-primary)]"
-            >
-              Colecciones editoriales y comunitarias
-            </h2>
+            <div>
+              <p className="font-mono text-[11px] font-bold tracking-[0.18em] text-amber-400 uppercase">
+                Rutas curadas
+              </p>
+              <h2
+                id="portada-colecciones"
+                className="font-editorial mt-1 text-2xl font-bold text-white"
+              >
+                Colecciones editoriales y comunitarias
+              </h2>
+            </div>
+
             {MOCK_COLLECTIONS.map((collection) => {
               const items = getTitlesBySlugs(collection.titleSlugs);
               return (
                 <article
                   key={collection.id}
-                  className="rounded-[var(--cinara-radius-lg)] border border-[var(--cinara-border-subtle)] bg-[var(--cinara-bg-surface)] p-5 shadow-[var(--cinara-shadow-card)]"
+                  className="rounded-3xl border border-white/10 bg-[#14141c] p-6 shadow-[var(--cinara-shadow-card)] transition-all hover:border-white/20"
                 >
-                  <p className="text-xs font-semibold tracking-[0.12em] text-[var(--cinara-accent-primary)] uppercase">
+                  <p className="font-mono text-[11px] font-bold tracking-[0.14em] text-amber-400 uppercase">
                     {collection.origin}
                   </p>
-                  <h3 className="font-editorial mt-1.5 text-xl font-semibold text-[var(--cinara-ink-primary)]">
+                  <h3 className="font-editorial mt-1.5 text-xl font-bold text-white">
                     {collection.title}
                   </h3>
-                  <p className="mt-1 text-sm text-[var(--cinara-ink-secondary)]">
+                  <p className="mt-1.5 text-sm text-zinc-300">
                     {collection.subtitle}
                   </p>
-                  <p className="mt-2 text-xs text-[var(--cinara-ink-muted)]">
+                  <p className="mt-2 text-xs text-zinc-400">
                     Curaduría: {collection.curatorName}
                   </p>
-                  <ul className="mt-3 flex flex-wrap gap-2">
+                  <ul className="mt-4 flex flex-wrap gap-2">
                     {items.map((title) => (
                       <li key={title.id}>
                         <Link
                           href={`/titulo/${title.slug}`}
-                          className="inline-flex min-h-9 items-center rounded-full border border-[var(--cinara-border-default)] bg-[var(--cinara-bg-elevated)] px-3 py-1 text-xs font-medium text-[var(--cinara-ink-primary)] hover:bg-[var(--cinara-bg-subtle)]"
+                          className="inline-flex min-h-9 items-center rounded-full border border-white/15 bg-white/5 px-3.5 py-1 text-xs font-semibold text-zinc-200 transition-colors hover:border-amber-400/50 hover:bg-amber-400/10 hover:text-amber-200"
                         >
                           {title.title}
                         </Link>
@@ -181,20 +274,25 @@ export default function HomePage() {
           </section>
         </div>
 
-        {/* Conversación reciente */}
+        {/* 5. Conversación reciente */}
         <section aria-labelledby="portada-conversacion">
-          <div className="mb-4 flex flex-wrap items-baseline justify-between gap-2">
-            <h2
-              id="portada-conversacion"
-              className="font-editorial text-2xl font-semibold text-[var(--cinara-ink-primary)]"
-            >
-              Conversación reciente en sala
-            </h2>
+          <div className="mb-5 flex flex-wrap items-end justify-between gap-2">
+            <div>
+              <p className="font-mono text-[11px] font-bold tracking-[0.18em] text-emerald-400 uppercase">
+                Transmisiones en sala
+              </p>
+              <h2
+                id="portada-conversacion"
+                className="font-editorial mt-1 text-2xl font-bold text-white sm:text-3xl"
+              >
+                Conversación reciente en comunidad
+              </h2>
+            </div>
             <Link
               href="/inicio"
-              className="text-sm font-medium text-[var(--cinara-accent-primary)] underline-offset-4 hover:underline"
+              className="text-sm font-semibold text-amber-400 underline-offset-4 hover:underline"
             >
-              Abrir feed Para ti
+              Abrir feed Para ti →
             </Link>
           </div>
           <div className="grid gap-5 md:grid-cols-2">

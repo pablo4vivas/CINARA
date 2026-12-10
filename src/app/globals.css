@@ -24,11 +24,15 @@ html {
   color: var(--cinara-ink-primary);
   font-family: var(--cinara-font-sans);
   scroll-behavior: smooth;
+  color-scheme: dark;
 }
 
 body {
   min-height: 100vh;
   background-color: var(--cinara-bg-canvas);
+  background-image:
+    radial-gradient(ellipse 80% 50% at 50% -15%, rgba(245, 158, 11, 0.11), transparent),
+    radial-gradient(ellipse 60% 40% at 85% 20%, rgba(56, 189, 248, 0.06), transparent);
   color: var(--cinara-ink-primary);
   line-height: 1.6;
   text-rendering: optimizeLegibility;
@@ -40,7 +44,6 @@ body {
   outline-offset: var(--cinara-focus-offset);
 }
 
-/* Respeto a preferencia de movimiento reducido */
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
@@ -57,4 +60,5 @@ body {
 
 .font-editorial {
   font-family: var(--cinara-font-serif);
+  letter-spacing: -0.025em;
 }

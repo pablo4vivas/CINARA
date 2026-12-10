@@ -22,7 +22,7 @@ describe("GenerativeCover", () => {
     expect(screen.getByText("Película")).toBeInTheDocument();
     expect(screen.getByText("2025")).toBeInTheDocument();
     expect(screen.getByText("Valeria Santamaría")).toBeInTheDocument();
-    expect(screen.getByText("Archivo CINARA")).toBeInTheDocument();
+    expect(screen.getByText("CINARA")).toBeInTheDocument();
   });
 
   it("oculta la portada al árbol de accesibilidad cuando es decorativa", () => {
