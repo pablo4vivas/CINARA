@@ -2,332 +2,198 @@ import type { EditorialCollection, TitleItem } from "@/types/cinara";
 
 export const MOCK_TITLES: TitleItem[] = [
   {
-    id: "ttl-001",
-    slug: "demon-slayer-kimetsu-no-yaiba",
-    title: "Demon Slayer: Kimetsu no Yaiba",
-    originalTitle: "鬼滅の刃",
-    kind: "anime",
-    year: 2025,
-    creatorOrDirector: "Haruo Sotozaki · Ufotable",
-    country: "Japón",
-    languages: ["Japonés", "Español"],
-    runtimeOrEpisodes: "4 temporadas · Arco Castillo Infinito",
-    seasonsCount: 4,
-    episodesCount: 55,
-    animeFormat: "Serie de TV + Películas",
-    genres: ["Anime", "Acción sobrenatural", "Fantasía oscura"],
-    synopsis:
-      "Tanjiro Kamado y los pilares del Cuerpo de Cazadores de Demonios enfrentan la batalla decisiva contra Muzan Kibutsuji y las Lunas Superiores en el Castillo Infinito.",
-    paletteKey: "animacion_tinta",
-    posterUrl: "https://cdn.myanimelist.net/images/anime/1286/99889l.jpg",
-    communityScore: 9.2,
-    communityVotes: 1840,
-    recommendationPct: 96,
-    criticsScore: 8.9,
-    criticsVotes: 42,
-    provenanceStatus: "confirmado",
-    provenanceNote: "Obra de anime destacada con póster oficial de MyAnimeList/Ufotable.",
-    isNewRelease: true,
-    trendingRank: 1,
-    availability: [
-      { country: "Argentina", platform: "Crunchyroll", modality: "Suscripción", updatedAt: "2026-12-01" },
-      { country: "España", platform: "Crunchyroll", modality: "Suscripción", updatedAt: "2026-12-01" },
+    "id": "ttl-001",
+    "slug": "demon-slayer-kimetsu-no-yaiba",
+    "title": "Demon Slayer: Kimetsu no Yaiba",
+    "originalTitle": "鬼滅の刃",
+    "kind": "anime",
+    "year": 2025,
+    "creatorOrDirector": "Haruo Sotozaki · Ufotable",
+    "country": "Japón",
+    "languages": [
+      "Japonés",
+      "Español"
     ],
-    castAndCrew: [
-      { name: "Haruo Sotozaki", role: "Dirección" },
-      { name: "Natsuki Hanae", role: "Voz de Tanjiro Kamado" },
-      { name: "Yuki Kajiura & Go Shiina", role: "Música" },
+    "runtimeOrEpisodes": "4 temporadas · Arco Castillo Infinito",
+    "seasonsCount": 4,
+    "episodesCount": 55,
+    "animeFormat": "Serie de TV + Películas",
+    "genres": [
+      "Anime",
+      "Acción sobrenatural",
+      "Fantasía oscura"
     ],
-    relations: [
-      { slug: "jujutsu-kaisen", title: "Jujutsu Kaisen", relationType: "Colección", kind: "anime" },
+    "synopsis": "Tanjiro Kamado y los pilares del Cuerpo de Cazadores de Demonios enfrentan la batalla decisiva contra Muzan Kibutsuji y las Lunas Superiores en el Castillo Infinito.",
+    "paletteKey": "animacion_tinta",
+    "posterUrl": "https://cdn.myanimelist.net/images/anime/1286/99889l.jpg",
+    "communityScore": 9.2,
+    "communityVotes": 1840,
+    "recommendationPct": 96,
+    "criticsScore": 8.9,
+    "criticsVotes": 42,
+    "provenanceStatus": "confirmado",
+    "provenanceNote": "Obra de anime destacada con póster oficial de MyAnimeList/Ufotable.",
+    "isNewRelease": true,
+    "trendingRank": 1,
+    "availability": [
+      {
+        "country": "Argentina",
+        "platform": "Crunchyroll",
+        "modality": "Suscripción",
+        "updatedAt": "2026-12-11"
+      }
     ],
+    "castAndCrew": [
+      {
+        "name": "Haruo Sotozaki",
+        "role": "Dirección"
+      },
+      {
+        "name": "Natsuki Hanae",
+        "role": "Voz de Tanjiro Kamado"
+      }
+    ],
+    "relations": [
+      {
+        "slug": "jujutsu-kaisen",
+        "title": "Jujutsu Kaisen",
+        "relationType": "Colección",
+        "kind": "anime"
+      }
+    ]
   },
   {
-    id: "ttl-002",
-    slug: "bruma-en-la-estacion-norte",
-    title: "Game of Thrones",
-    originalTitle: "Game of Thrones",
-    kind: "serie",
-    year: 2019,
-    creatorOrDirector: "David Benioff y D. B. Weiss",
-    country: "Estados Unidos",
-    languages: ["Inglés", "Español"],
-    runtimeOrEpisodes: "8 temporadas · 73 episodios",
-    seasonsCount: 8,
-    episodesCount: 73,
-    genres: ["Fantasía épica", "Drama", "Aventura"],
-    synopsis:
-      "Casas nobles de Poniente luchan por el Trono de Hierro mientras una amenaza ancestral despierta más allá del Muro invernal.",
-    paletteKey: "misterio_nocturno",
-    posterUrl: "https://static.tvmaze.com/uploads/images/medium_portrait/490/1226764.jpg",
-    communityScore: 9.1,
-    communityVotes: 2410,
-    recommendationPct: 93,
-    criticsScore: 8.7,
-    criticsVotes: 65,
-    provenanceStatus: "confirmado",
-    provenanceNote: "Serie ganadora de premios Emmy con póster oficial en TVMaze.",
-    isNewRelease: false,
-    trendingRank: 2,
-    availability: [
-      { country: "Argentina", platform: "Max", modality: "Suscripción", updatedAt: "2026-12-02" },
+    "id": "ttl-002",
+    "slug": "bruma-en-la-estacion-norte",
+    "title": "From",
+    "originalTitle": "FROM",
+    "kind": "serie",
+    "year": 2025,
+    "creatorOrDirector": "John Griffin",
+    "country": "Estados Unidos",
+    "languages": [
+      "Inglés",
+      "Español"
     ],
-    castAndCrew: [
-      { name: "Peter Dinklage", role: "Tyrion Lannister" },
-      { name: "Emilia Clarke", role: "Daenerys Targaryen" },
-      { name: "Kit Harington", role: "Jon Snow" },
+    "runtimeOrEpisodes": "3 temporadas · 30 episodios",
+    "seasonsCount": 3,
+    "episodesCount": 30,
+    "genres": [
+      "Terror psicológico",
+      "Misterio",
+      "Ciencia ficción"
     ],
-    relations: [
-      { slug: "from-serie-misterio", title: "From", relationType: "Colección", kind: "serie" },
+    "synopsis": "Quienes entran a un enigmático pueblo en el centro de Estados Unidos no pueden salir jamás y deben refugiarse antes del anochecer de las criaturas del bosque.",
+    "paletteKey": "misterio_nocturno",
+    "posterUrl": "https://static.tvmaze.com/uploads/images/medium_portrait/537/1344903.jpg",
+    "communityScore": 8.9,
+    "communityVotes": 1420,
+    "recommendationPct": 93,
+    "criticsScore": 8.4,
+    "criticsVotes": 27,
+    "provenanceStatus": "confirmado",
+    "provenanceNote": "Serie destacada con póster oficial verificado en TVMaze.",
+    "isNewRelease": true,
+    "trendingRank": 2,
+    "availability": [
+      {
+        "country": "Argentina",
+        "platform": "Prime Video / MGM+",
+        "modality": "Suscripción",
+        "updatedAt": "2026-12-11"
+      }
     ],
+    "castAndCrew": [
+      {
+        "name": "Harold Perrineau",
+        "role": "Boyd Stevens"
+      }
+    ],
+    "relations": []
   },
   {
-    id: "ttl-003",
-    slug: "jujutsu-kaisen",
-    title: "Jujutsu Kaisen",
-    originalTitle: "呪術廻戦",
-    kind: "anime",
-    year: 2025,
-    creatorOrDirector: "Sunghoo Park · MAPPA",
-    country: "Japón",
-    languages: ["Japonés", "Español"],
-    runtimeOrEpisodes: "2 temporadas + Película 0",
-    seasonsCount: 2,
-    episodesCount: 47,
-    animeFormat: "Serie de TV + Película",
-    genres: ["Anime", "Acción oscura", "Hechicería"],
-    synopsis:
-      "Yuji Itadori ingresa a la Escuela de Hechicería Metropolitana de Tokio tras absorber el dedo de Ryomen Sukuna, desatando conflictos en el Incidente de Shibuya.",
-    paletteKey: "ciencia_ficcion_arena",
-    posterUrl: "https://cdn.myanimelist.net/images/anime/1171/109222l.jpg",
-    communityScore: 9.0,
-    communityVotes: 1590,
-    recommendationPct: 95,
-    criticsScore: 8.6,
-    criticsVotes: 31,
-    provenanceStatus: "confirmado",
-    provenanceNote: "Anime de alta popularidad con póster oficial en MyAnimeList.",
-    isNewRelease: true,
-    trendingRank: 3,
-    availability: [
-      { country: "Argentina", platform: "Crunchyroll", modality: "Suscripción", updatedAt: "2026-12-01" },
+    "id": "ttl-003",
+    "slug": "jujutsu-kaisen",
+    "title": "Jujutsu Kaisen",
+    "originalTitle": "呪術廻戦",
+    "kind": "anime",
+    "year": 2025,
+    "creatorOrDirector": "MAPPA",
+    "country": "Japón",
+    "languages": [
+      "Japonés",
+      "Español"
     ],
-    castAndCrew: [
-      { name: "Junya Enoki", role: "Voz de Yuji Itadori" },
-      { name: "Yuichi Nakamura", role: "Voz de Satoru Gojo" },
+    "runtimeOrEpisodes": "2 temporadas + Película 0",
+    "seasonsCount": 2,
+    "episodesCount": 47,
+    "animeFormat": "Serie de TV",
+    "genres": [
+      "Anime",
+      "Acción oscura",
+      "Hechicería"
     ],
-    relations: [
-      { slug: "demon-slayer-kimetsu-no-yaiba", title: "Demon Slayer: Kimetsu no Yaiba", relationType: "Colección", kind: "anime" },
+    "synopsis": "Yuji Itadori ingresa a la Escuela de Hechicería Metropolitana de Tokio tras absorber el dedo de Ryomen Sukuna.",
+    "paletteKey": "ciencia_ficcion_arena",
+    "posterUrl": "https://cdn.myanimelist.net/images/anime/1171/109222l.jpg",
+    "communityScore": 9,
+    "communityVotes": 1690,
+    "recommendationPct": 95,
+    "criticsScore": 8.7,
+    "criticsVotes": 34,
+    "provenanceStatus": "confirmado",
+    "provenanceNote": "Anime destacado con póster oficial en MyAnimeList.",
+    "isNewRelease": true,
+    "trendingRank": 3,
+    "availability": [
+      {
+        "country": "Argentina",
+        "platform": "Crunchyroll",
+        "modality": "Suscripción",
+        "updatedAt": "2026-12-11"
+      }
     ],
-  },
-  {
-    id: "ttl-004",
-    slug: "from-serie-misterio",
-    title: "From",
-    originalTitle: "FROM",
-    kind: "serie",
-    year: 2025,
-    creatorOrDirector: "John Griffin",
-    country: "Estados Unidos",
-    languages: ["Inglés", "Español"],
-    runtimeOrEpisodes: "3 temporadas · 30 episodios",
-    seasonsCount: 3,
-    episodesCount: 30,
-    genres: ["Terror psicológico", "Misterio", "Ciencia ficción"],
-    synopsis:
-      "Quienes entran a un enigmático pueblo en el centro de Estados Unidos no pueden salir jamás y deben refugiarse antes del anochecer de las criaturas del bosque.",
-    paletteKey: "misterio_nocturno",
-    posterUrl: "https://static.tvmaze.com/uploads/images/medium_portrait/537/1344903.jpg",
-    communityScore: 8.8,
-    communityVotes: 980,
-    recommendationPct: 92,
-    criticsScore: 8.2,
-    criticsVotes: 19,
-    provenanceStatus: "confirmado",
-    provenanceNote: "Serie viral de misterio y terror con póster oficial en TVMaze.",
-    isNewRelease: true,
-    trendingRank: 4,
-    availability: [
-      { country: "Argentina", platform: "MGM+ / Prime Video", modality: "Suscripción", updatedAt: "2026-12-04" },
+    "castAndCrew": [
+      {
+        "name": "Junya Enoki",
+        "role": "Voz de Yuji Itadori"
+      }
     ],
-    castAndCrew: [
-      { name: "Harold Perrineau", role: "Boyd Stevens" },
-      { name: "Catalina Sandino Moreno", role: "Tabitha Matthews" },
-    ],
-    relations: [],
-  },
-  {
-    id: "ttl-005",
-    slug: "harry-potter-piedra-filosofal",
-    title: "Harry Potter y la piedra filosofal",
-    originalTitle: "Harry Potter and the Philosopher's Stone",
-    kind: "pelicula",
-    year: 2001,
-    creatorOrDirector: "Chris Columbus",
-    country: "Reino Unido · Estados Unidos",
-    languages: ["Inglés", "Español"],
-    runtimeOrEpisodes: "152 min",
-    genres: ["Fantasía", "Aventura", "Clásico moderno"],
-    synopsis:
-      "En su undécimo cumpleaños, Harry Potter descubre que es un mago y comienza su primer año en el Colegio Hogwarts de Magia y Hechicería.",
-    paletteKey: "drama_archivo",
-    posterUrl: "https://static.tvmaze.com/uploads/images/medium_portrait/115/289310.jpg",
-    communityScore: 9.0,
-    communityVotes: 2150,
-    recommendationPct: 95,
-    criticsScore: 8.4,
-    criticsVotes: 48,
-    provenanceStatus: "confirmado",
-    provenanceNote: "Saga cinematográfica icónica con póster oficial.",
-    isNewRelease: false,
-    trendingRank: 5,
-    availability: [
-      { country: "Argentina", platform: "Max", modality: "Suscripción", updatedAt: "2026-12-03" },
-    ],
-    castAndCrew: [
-      { name: "Daniel Radcliffe", role: "Harry Potter" },
-      { name: "Emma Watson", role: "Hermione Granger" },
-      { name: "Rupert Grint", role: "Ron Weasley" },
-    ],
-    relations: [],
-  },
-  {
-    id: "ttl-006",
-    slug: "deadpool-y-wolverine-marvel",
-    title: "Deadpool & Wolverine (Marvel)",
-    originalTitle: "Deadpool & Wolverine",
-    kind: "pelicula",
-    year: 2024,
-    creatorOrDirector: "Shawn Levy",
-    country: "Estados Unidos",
-    languages: ["Inglés", "Español"],
-    runtimeOrEpisodes: "128 min",
-    genres: ["Marvel", "Acción", "Multiverso"],
-    synopsis:
-      "Wade Wilson es reclutado por la AVT y une fuerzas con un Lobezno reacio a través del Vacío multiversal para salvar su línea temporal.",
-    paletteKey: "comedia_solar",
-    posterUrl: "https://static.tvmaze.com/uploads/images/medium_portrait/525/1314261.jpg",
-    communityScore: 8.7,
-    communityVotes: 1730,
-    recommendationPct: 91,
-    criticsScore: 8.0,
-    criticsVotes: 39,
-    provenanceStatus: "confirmado",
-    provenanceNote: "Película destacada de Marvel con póster oficial.",
-    isNewRelease: true,
-    trendingRank: 6,
-    availability: [
-      { country: "Argentina", platform: "Disney+", modality: "Suscripción", updatedAt: "2026-12-05" },
-    ],
-    castAndCrew: [
-      { name: "Ryan Reynolds", role: "Wade Wilson / Deadpool" },
-      { name: "Hugh Jackman", role: "Logan / Wolverine" },
-    ],
-    relations: [],
-  },
-  {
-    id: "ttl-007",
-    slug: "the-batman-dc",
-    title: "The Batman (DC)",
-    originalTitle: "The Batman",
-    kind: "pelicula",
-    year: 2022,
-    creatorOrDirector: "Matt Reeves",
-    country: "Estados Unidos",
-    languages: ["Inglés", "Español"],
-    runtimeOrEpisodes: "176 min",
-    genres: ["DC", "Thriller noir", "Misterio"],
-    synopsis:
-      "En su segundo año vigilando Gotham, Batman investiga una serie de crímenes metódicos perpetrados por Acertijo que exponen la corrupción de la ciudad.",
-    paletteKey: "misterio_nocturno",
-    posterUrl: "https://static.tvmaze.com/uploads/images/medium_portrait/410/1025688.jpg",
-    communityScore: 8.8,
-    communityVotes: 1490,
-    recommendationPct: 92,
-    criticsScore: 8.6,
-    criticsVotes: 44,
-    provenanceStatus: "confirmado",
-    provenanceNote: "Película destacada de DC con póster oficial.",
-    isNewRelease: false,
-    trendingRank: 7,
-    availability: [
-      { country: "Argentina", platform: "Max", modality: "Suscripción", updatedAt: "2026-12-02" },
-    ],
-    castAndCrew: [
-      { name: "Robert Pattinson", role: "Bruce Wayne / Batman" },
-      { name: "Zoë Kravitz", role: "Selina Kyle / Catwoman" },
-    ],
-    relations: [],
-  },
-  {
-    id: "ttl-008",
-    slug: "frieren-mas-alla-del-final-del-viaje",
-    title: "Frieren: Más allá del final del viaje",
-    originalTitle: "葬送のフリーレン",
-    kind: "anime",
-    year: 2025,
-    creatorOrDirector: "Keiichiro Saito · Madhouse",
-    country: "Japón",
-    languages: ["Japonés", "Español"],
-    runtimeOrEpisodes: "28 episodios",
-    seasonsCount: 1,
-    episodesCount: 28,
-    animeFormat: "Serie de TV",
-    genres: ["Anime", "Fantasía", "Aclamado por la crítica"],
-    synopsis:
-      "Tras derrotar al Rey Demonio junto a su grupo de héroes, la maga elfa Frieren emprende un viaje contemplativo para comprender el valor del tiempo y los vínculos humanos.",
-    paletteKey: "animacion_tinta",
-    posterUrl: "https://cdn.myanimelist.net/images/anime/1015/138006l.jpg",
-    communityScore: 9.4,
-    communityVotes: 2020,
-    recommendationPct: 98,
-    criticsScore: 9.1,
-    criticsVotes: 29,
-    provenanceStatus: "confirmado",
-    provenanceNote: "Anime mejor valorado y premiado con póster oficial en MyAnimeList.",
-    isNewRelease: true,
-    trendingRank: 8,
-    availability: [
-      { country: "Argentina", platform: "Crunchyroll", modality: "Suscripción", updatedAt: "2026-12-01" },
-    ],
-    castAndCrew: [
-      { name: "Keiichiro Saito", role: "Dirección" },
-      { name: "Atsumi Tanezaki", role: "Voz de Frieren" },
-    ],
-    relations: [],
-  },
+    "relations": []
+  }
 ];
 
 export const MOCK_COLLECTIONS: EditorialCollection[] = [
   {
     id: "col-01",
     slug: "tendencias-y-estrenos-globales",
-    title: "Tendencias, animes y series que dominan hoy",
-    subtitle: "Demon Slayer, Jujutsu Kaisen, From, Game of Thrones y los grandes estrenos de cine.",
+    title: "Tendencias, estrenos y series que dominan hoy",
+    subtitle: "Selección en vivo con pósters oficiales, puntuación comunitaria y disponibilidad.",
     origin: "Oficial CINARA",
     curatorName: "Curaduría CINARA",
-    titleSlugs: [
-      "demon-slayer-kimetsu-no-yaiba",
-      "bruma-en-la-estacion-norte",
-      "jujutsu-kaisen",
-      "from-serie-misterio",
-    ],
+    titleSlugs: ["demon-slayer-kimetsu-no-yaiba","bruma-en-la-estacion-norte","jujutsu-kaisen"],
   },
   {
     id: "col-02",
-    slug: "universos-marvel-dc-y-hogwarts",
-    title: "Grandes universos: Marvel, DC y Hogwarts",
-    subtitle: "Superhéroes, detectives nocturnos y aventuras mágicas con ficha comunitaria.",
+    slug: "maraton-anime-en-emision",
+    title: "Anime en emisión y favoritos de temporada",
+    subtitle: "Las producciones japonesas más comentadas por la comunidad.",
     origin: "Colaborativa de comunidad",
     curatorName: "Comunidad CINARA",
-    titleSlugs: [
-      "deadpool-y-wolverine-marvel",
-      "the-batman-dc",
-      "harry-potter-piedra-filosofal",
-      "frieren-mas-alla-del-final-del-viaje",
-    ],
+    titleSlugs: ["demon-slayer-kimetsu-no-yaiba","jujutsu-kaisen"],
+  },
+  {
+    id: "col-03",
+    slug: "series-y-cine-imperdible",
+    title: "Series y largometrajes recomendados",
+    subtitle: "Ciencia ficción, thriller y drama con debate activo sin spoilers.",
+    origin: "Oficial CINARA",
+    curatorName: "Archivo CINARA",
+    titleSlugs: ["bruma-en-la-estacion-norte"],
   },
 ];
+
+export const EDITORIAL_COLLECTIONS = MOCK_COLLECTIONS;
 
 export function getTitleBySlug(slug: string): TitleItem | undefined {
   return MOCK_TITLES.find((t) => t.slug === slug);
@@ -336,8 +202,6 @@ export function getTitleBySlug(slug: string): TitleItem | undefined {
 export function getCollectionBySlug(slug: string): EditorialCollection | undefined {
   return EDITORIAL_COLLECTIONS.find((c) => c.slug === slug);
 }
-
-export const EDITORIAL_COLLECTIONS = MOCK_COLLECTIONS;
 
 export function getTitlesBySlugs(slugs: string[]): TitleItem[] {
   return slugs
