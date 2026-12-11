@@ -233,7 +233,7 @@ export function AuthForm() {
                 required
                 value={displayName}
                 onChange={(e) => setDisplayName(e.target.value)}
-                placeholder="Ej. Pablo Vivas"
+                placeholder="Ej. Valeria Mendoza"
                 className="mt-1.5 w-full rounded-xl border border-white/12 bg-white/[0.04] px-3.5 py-2.5 text-sm text-white placeholder:text-zinc-500 focus:border-blue-500"
               />
             </div>

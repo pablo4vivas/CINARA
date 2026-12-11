@@ -41,33 +41,21 @@ function BackdropPosterCard({
   kind,
   year,
   genre,
-  idx,
 }: {
-  posterUrl?: string;
+  posterUrl: string;
   title: string;
   kind: TitleKind;
   year: number;
   genre: string;
-  idx: number;
 }) {
-  const fallbackGradient =
-    kind === "anime"
-      ? "bg-gradient-to-br from-indigo-950 via-purple-900 to-slate-950"
-      : kind === "serie"
-        ? "bg-gradient-to-br from-sky-950 via-blue-900 to-slate-950"
-        : "bg-gradient-to-br from-fuchsia-950 via-indigo-900 to-slate-950";
-
   return (
     <div className="relative flex aspect-[2/3] flex-col justify-between overflow-hidden rounded-2xl border border-amber-200/25 bg-[#121328] p-3 shadow-[0_14px_34px_rgba(0,0,0,0.85)]">
-      <div className={`absolute inset-0 ${fallbackGradient}`} />
-      {posterUrl ? (
-        <img
-          src={posterUrl}
-          alt=""
-          decoding="async"
-          className="absolute inset-0 h-full w-full object-cover"
-        />
-      ) : null}
+      <img
+        src={posterUrl}
+        alt=""
+        decoding="async"
+        className="absolute inset-0 h-full w-full object-cover"
+      />
       <div className="relative z-10 flex items-center justify-between gap-1">
         <span className="rounded-full bg-black/65 px-2 py-0.5 font-mono text-[8px] font-bold tracking-wider text-amber-200 uppercase">
           {KIND_BADGE[kind]}
@@ -76,10 +64,7 @@ function BackdropPosterCard({
           {year}
         </span>
       </div>
-      <div
-        key={`meta-${idx}`}
-        className="relative z-10 rounded-xl bg-gradient-to-t from-black/90 via-black/65 to-transparent p-2"
-      >
+      <div className="relative z-10 rounded-xl bg-gradient-to-t from-black/90 via-black/65 to-transparent p-2">
         <p className="font-mono text-[8px] tracking-widest text-sky-300 uppercase">{genre}</p>
         <p className="font-editorial mt-0.5 line-clamp-2 text-xs font-bold leading-tight text-white">
           {title}
@@ -90,23 +75,28 @@ function BackdropPosterCard({
 }
 
 export function CosmicBackdrop() {
-  const posters = Array.from({ length: 18 }, (_, i) => MOCK_TITLES[i % MOCK_TITLES.length]!);
+  const validTitles = MOCK_TITLES.filter((t) => Boolean(t.posterUrl));
+  const posters =
+    validTitles.length > 0
+      ? Array.from({ length: 18 }, (_, i) => validTitles[i % validTitles.length]!)
+      : [];
 
   return (
     <div aria-hidden="true" className="pointer-events-none fixed inset-0 z-0 overflow-hidden bg-[#06060f]">
-      <div className="cinara-poster-float absolute -inset-12 grid grid-cols-3 gap-4 opacity-90 sm:grid-cols-4 md:grid-cols-6">
-        {posters.map((item, idx) => (
-          <BackdropPosterCard
-            key={`${item.slug}-${idx}`}
-            posterUrl={item.posterUrl}
-            title={item.title}
-            kind={item.kind}
-            year={item.year}
-            genre={item.genres[0] ?? item.kind}
-            idx={idx}
-          />
-        ))}
-      </div>
+      {posters.length > 0 ? (
+        <div className="cinara-poster-float absolute -inset-12 grid grid-cols-3 gap-4 opacity-90 sm:grid-cols-4 md:grid-cols-6">
+          {posters.map((item, idx) => (
+            <BackdropPosterCard
+              key={`${item.slug}-${idx}`}
+              posterUrl={item.posterUrl!}
+              title={item.title}
+              kind={item.kind}
+              year={item.year}
+              genre={item.genres[0] ?? item.kind}
+            />
+          ))}
+        </div>
+      ) : null}
 
       <div className="absolute inset-0 bg-[radial-gradient(ellipse_85%_75%_at_50%_30%,rgba(8,9,22,0.32)_0%,rgba(6,6,15,0.52)_65%,rgba(5,5,12,0.78)_100%)]" />
 
