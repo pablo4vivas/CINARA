@@ -53,8 +53,33 @@ export function AppShell({ children, activePath }: { children: ReactNode; active
       }
     }
     loadSession();
+
+    let unsubscribe: (() => void) | undefined;
+    try {
+      const supabase = createClient();
+      const { data: sub } = supabase.auth.onAuthStateChange((_event, session) => {
+        if (!mounted) return;
+        const authUser = session?.user;
+        if (!authUser) {
+          setUser(null);
+          return;
+        }
+        const displayName =
+          (authUser.user_metadata?.display_name as string | undefined) ||
+          authUser.email?.split("@")[0] ||
+          "Usuario";
+        const username =
+          (authUser.user_metadata?.username as string | undefined) || "clara-mendoza";
+        setUser({ displayName, username });
+      });
+      unsubscribe = () => sub.subscription.unsubscribe();
+    } catch {
+      // Fallback
+    }
+
     return () => {
       mounted = false;
+      unsubscribe?.();
     };
   }, []);
 
