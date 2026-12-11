@@ -26,7 +26,7 @@ export const MOCK_PROFILES: UserProfile[] = [
     },
     library: [
       {
-        titleSlug: "las-cartas-del-observatorio",
+        titleSlug: "demon-slayer-kimetsu-no-yaiba",
         status: "visto",
         progressLabel: "Vista completa",
         userRating: 9,
@@ -34,7 +34,7 @@ export const MOCK_PROFILES: UserProfile[] = [
         updatedAt: "2026-12-09",
       },
       {
-        titleSlug: "kurogane-el-jardin-de-las-linternas",
+        titleSlug: "jujutsu-kaisen",
         status: "viendo",
         progressLabel: "T1 · Ep. 8 de 12",
         updatedAt: "2026-12-08",
@@ -86,7 +86,7 @@ export const MOCK_PROFILES: UserProfile[] = [
     },
     library: [
       {
-        titleSlug: "kurogane-el-jardin-de-las-linternas",
+        titleSlug: "jujutsu-kaisen",
         status: "visto",
         progressLabel: "T1 completa (12/12)",
         userRating: 8.5,

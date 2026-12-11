@@ -72,7 +72,7 @@ export default async function ProfilePage({ params }: ProfilePageProps) {
             title="Este perfil es privado"
             description="En CINARA los perfiles privados requieren solicitud y aprobación antes de mostrar su biblioteca y actividad completa."
             actionHref="/perfil/clara-mendoza"
-            actionLabel="Ver perfil público de ejemplo"
+            actionLabel="Ver perfil público"
           />
         ) : (
           <>

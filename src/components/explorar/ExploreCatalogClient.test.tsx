@@ -10,10 +10,10 @@ describe("ExploreCatalogClient", () => {
     // Filtra por Anime
     fireEvent.click(screen.getByRole("button", { name: "Anime" }));
     expect(
-      screen.getByRole("link", { name: "Kurogane: el jardín de las linternas" }),
+      screen.getByRole("link", { name: "Jujutsu Kaisen" }),
     ).toBeInTheDocument();
     expect(
-      screen.queryByRole("link", { name: "Las cartas del observatorio" }),
+      screen.queryByRole("link", { name: "Game of Thrones" }),
     ).not.toBeInTheDocument();
 
     // Despliega filtros avanzados
@@ -33,7 +33,7 @@ describe("ExploreCatalogClient", () => {
 
     fireEvent.click(screen.getByRole("button", { name: "Restablecer filtros" }));
     expect(
-      screen.getByRole("link", { name: "Las cartas del observatorio" }),
+      screen.getByRole("link", { name: "Demon Slayer: Kimetsu no Yaiba" }),
     ).toBeInTheDocument();
   });
 });

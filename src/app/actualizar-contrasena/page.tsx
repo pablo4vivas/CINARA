@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useRouter } from "next/navigation";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { AppShell } from "@/components/layout/AppShell";
 import { createClient } from "@/lib/supabase/client";
 
@@ -11,8 +11,43 @@ export default function ActualizarContrasenaPage() {
   const [password, setPassword] = useState("");
   const [confirmPassword, setConfirmPassword] = useState("");
   const [loading, setLoading] = useState(false);
+  const [readySession, setReadySession] = useState(false);
   const [errorMsg, setErrorMsg] = useState<string | null>(null);
   const [successMsg, setSuccessMsg] = useState<string | null>(null);
+
+  useEffect(() => {
+    let active = true;
+    async function prepareRecoverySession() {
+      try {
+        const supabase = createClient();
+        const url = new URL(window.location.href);
+        const code = url.searchParams.get("code");
+
+        if (code) {
+          const { error } = await supabase.auth.exchangeCodeForSession(code);
+          if (error && active) {
+            setErrorMsg(
+              "El enlace de recuperación expiró o ya fue utilizado. Solicita uno nuevo desde Acceso.",
+            );
+            return;
+          }
+        }
+
+        const { data } = await supabase.auth.getSession();
+        if (active && data.session) {
+          setReadySession(true);
+        }
+      } catch {
+        if (active) {
+          setErrorMsg("Revisa la configuración de autenticación en tu entorno.");
+        }
+      }
+    }
+    prepareRecoverySession();
+    return () => {
+      active = false;
+    };
+  }, []);
 
   async function handleUpdatePassword(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault();
@@ -36,9 +71,11 @@ export default function ActualizarContrasenaPage() {
 
       if (error) {
         setErrorMsg(
-          "No se pudo actualizar la contraseña. El enlace puede haber expirado; solicita uno nuevo desde Acceso.",
+          error.message ||
+            "No se pudo actualizar la contraseña. Abre el enlace más reciente desde tu correo.",
         );
       } else {
+        setReadySession(true);
         setSuccessMsg("¡Contraseña actualizada! Redirigiendo a tu inicio...");
         setTimeout(() => {
           router.push("/inicio");
@@ -57,7 +94,7 @@ export default function ActualizarContrasenaPage() {
       <div className="mx-auto max-w-md py-8 lg:py-14">
         <div className="rounded-3xl border border-white/12 bg-[#121218]/90 p-6 shadow-[0_24px_70px_rgba(0,0,0,0.75)] backdrop-blur-xl sm:p-8">
           <p className="font-mono text-xs font-bold tracking-[0.18em] text-blue-400 uppercase">
-            Seguridad de cuenta
+            Seguridad de cuenta · {readySession ? "Enlace verificado" : "Recuperación"}
           </p>
           <h1 className="font-editorial mt-2 text-2xl font-bold text-white sm:text-3xl">
             Nueva contraseña

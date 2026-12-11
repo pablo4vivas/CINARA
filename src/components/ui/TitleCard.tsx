@@ -18,7 +18,7 @@ export function TitleCard({ title }: TitleCardProps) {
           aria-hidden="true"
           className="block overflow-hidden rounded-[var(--cinara-radius-md)]"
         >
-          <GenerativeCover
+          <GenerativeCover posterUrl={title.posterUrl}
             title={title.title}
             year={title.year}
             creatorOrDirector={title.creatorOrDirector}

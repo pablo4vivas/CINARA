@@ -65,6 +65,7 @@ export interface TitleItem {
   genres: string[];
   synopsis: string;
   paletteKey: CoverPaletteKey;
+  posterUrl?: string;
   communityScore: number;
   communityVotes: number;
   recommendationPct: number;

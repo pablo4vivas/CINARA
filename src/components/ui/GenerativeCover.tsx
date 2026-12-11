@@ -1,3 +1,6 @@
+"use client";
+
+import { useState } from "react";
 import { TITLE_KIND_LABELS } from "@/lib/labels";
 import type { CoverPaletteKey, TitleKind } from "@/types/cinara";
 
@@ -60,6 +63,7 @@ export interface GenerativeCoverProps {
   kind: TitleKind;
   paletteKey: CoverPaletteKey;
   primaryGenre?: string;
+  posterUrl?: string;
   size?: "sm" | "md" | "lg";
   decorative?: boolean;
 }
@@ -83,9 +87,11 @@ export function GenerativeCover({
   kind,
   paletteKey,
   primaryGenre,
+  posterUrl,
   size = "md",
   decorative = false,
 }: GenerativeCoverProps) {
+  const [imgFailed, setImgFailed] = useState(false);
   const palette = COVER_PALETTES[paletteKey];
   const kindLabel = TITLE_KIND_LABELS[kind];
 
@@ -105,6 +111,21 @@ export function GenerativeCover({
       }}
       className={`relative flex flex-col justify-between overflow-hidden rounded-[var(--cinara-radius-md)] border select-none shadow-[var(--cinara-shadow-card)] transition-transform duration-300 group-hover:scale-[1.03] ${SIZE_CLASSES[size]}`}
     >
+      {posterUrl && !imgFailed ? (
+        <img
+          src={posterUrl}
+          alt={decorative ? "" : `${title} (${year})`}
+          loading="lazy"
+          onError={() => setImgFailed(true)}
+          className="pointer-events-none absolute inset-0 h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
+        />
+      ) : null}
+      {posterUrl && !imgFailed ? (
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/90 via-black/35 to-black/55"
+        />
+      ) : null}
       {/* Halo de luz cinematográfica */}
       <div
         aria-hidden="true"

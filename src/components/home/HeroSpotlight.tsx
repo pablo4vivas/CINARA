@@ -113,6 +113,7 @@ export function HeroSpotlight({ titles }: HeroSpotlightProps) {
           >
             <div className="rounded-2xl p-1.5 ring-1 ring-white/15 bg-gradient-to-b from-white/15 to-transparent shadow-[0_25px_60px_rgba(0,0,0,0.9)]">
               <GenerativeCover
+                posterUrl={current.posterUrl}
                 title={current.title}
                 year={current.year}
                 creatorOrDirector={current.creatorOrDirector}

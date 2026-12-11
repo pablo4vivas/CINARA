@@ -6,6 +6,25 @@ import { createClient } from "@/lib/supabase/client";
 
 type AuthMode = "login" | "signup" | "forgot";
 
+function mapAuthError(message: string, mode: AuthMode): string {
+  const lower = message.toLowerCase();
+  if (lower.includes("email not confirmed")) {
+    return "Tu correo aún no está confirmado. Revisá tu bandeja de entrada o carpeta de spam antes de iniciar sesión.";
+  }
+  if (lower.includes("user already registered") || lower.includes("already registered")) {
+    return "Ese correo ya está registrado. Probá iniciar sesión o recuperar tu contraseña.";
+  }
+  if (lower.includes("password should be at least")) {
+    return "La contraseña debe tener al menos 6 caracteres.";
+  }
+  if (lower.includes("invalid login credentials")) {
+    return mode === "login"
+      ? "Correo o contraseña incorrectos. Verificá tus datos o recuperá tu contraseña."
+      : "No se pudieron validar las credenciales.";
+  }
+  return message;
+}
+
 export function AuthForm() {
   const router = useRouter();
   const [mode, setMode] = useState<AuthMode>("login");
@@ -17,6 +36,29 @@ export function AuthForm() {
   const [errorMsg, setErrorMsg] = useState<string | null>(null);
   const [successMsg, setSuccessMsg] = useState<string | null>(null);
 
+  async function syncProfileRow(
+    supabase: ReturnType<typeof createClient>,
+    userId: string,
+    fallbackUsername: string,
+    fallbackDisplayName: string,
+  ) {
+    const cleanHandle = fallbackUsername
+      .trim()
+      .toLowerCase()
+      .replace(/[^a-z0-9_-]/g, "");
+    if (!cleanHandle) return;
+
+    await supabase.from("profiles").upsert(
+      {
+        id: userId,
+        username: cleanHandle,
+        display_name: fallbackDisplayName.trim() || cleanHandle,
+        is_private: false,
+      },
+      { onConflict: "id", ignoreDuplicates: false },
+    );
+  }
+
   async function handleSubmit(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault();
     setLoading(true);
@@ -25,12 +67,11 @@ export function AuthForm() {
 
     try {
       const supabase = createClient();
+      const cleanEmail = email.trim().toLowerCase();
 
       if (mode === "forgot") {
-        const cleanEmail = email.trim();
         if (!cleanEmail) {
-          setErrorMsg("Escribe el correo con el que registraste tu cuenta.");
-          setLoading(false);
+          setErrorMsg("Escribí el correo con el que registraste tu cuenta.");
           return;
         }
 
@@ -39,59 +80,92 @@ export function AuthForm() {
         });
 
         if (error) {
-          setErrorMsg(error.message);
+          setErrorMsg(mapAuthError(error.message, "forgot"));
         } else {
           setSuccessMsg(
-            "Te enviamos un enlace a tu correo electrónico para restablecer tu contraseña. Revisa tu bandeja de entrada o spam.",
+            "Te enviamos un enlace a tu correo electrónico para restablecer tu contraseña. Revisá tu bandeja de entrada o spam.",
           );
         }
         return;
       }
 
       if (mode === "signup") {
-        const cleanUsername = username.trim().toLowerCase().replace(/[^a-z0-9_-]/g, "");
+        const cleanUsername = username
+          .trim()
+          .toLowerCase()
+          .replace(/[^a-z0-9_-]/g, "");
+
         if (cleanUsername.length < 3) {
-          setErrorMsg("El nombre de usuario debe tener al menos 3 caracteres (letras, números, - o _).");
-          setLoading(false);
+          setErrorMsg(
+            "El nombre de usuario debe tener al menos 3 caracteres (letras, números, - o _).",
+          );
           return;
         }
 
+        const finalDisplayName = displayName.trim() || cleanUsername;
+
         const { data, error } = await supabase.auth.signUp({
-          email: email.trim(),
+          email: cleanEmail,
           password,
           options: {
+            emailRedirectTo: `${window.location.origin}/inicio`,
             data: {
               username: cleanUsername,
-              display_name: displayName.trim() || cleanUsername,
+              display_name: finalDisplayName,
             },
           },
         });
 
         if (error) {
-          setErrorMsg(error.message);
-        } else if (data.session) {
-          router.push("/inicio");
-          router.refresh();
-        } else {
-          setSuccessMsg(
-            "¡Cuenta creada! Revisa tu correo electrónico para confirmar tu dirección y entrar a CINARA.",
-          );
+          setErrorMsg(mapAuthError(error.message, "signup"));
+          return;
         }
-      } else {
-        const { error } = await supabase.auth.signInWithPassword({
-          email: email.trim(),
-          password,
-        });
 
-        if (error) {
-          setErrorMsg("Correo o contraseña incorrectos. Verifica tus datos o recupera tu contraseña.");
-        } else {
+        if (data.user && data.session) {
+          await syncProfileRow(supabase, data.user.id, cleanUsername, finalDisplayName);
           router.push("/inicio");
           router.refresh();
+          return;
         }
+
+        setSuccessMsg(
+          "¡Cuenta creada! Revisá tu correo electrónico para confirmar tu dirección y entrar a CINARA.",
+        );
+        return;
       }
-    } catch {
-      setErrorMsg("No se pudo conectar con el servicio de autenticación. Revisa tu configuración.");
+
+      const { data, error } = await supabase.auth.signInWithPassword({
+        email: cleanEmail,
+        password,
+      });
+
+      if (error) {
+        setErrorMsg(mapAuthError(error.message, "login"));
+        return;
+      }
+
+      if (data.user) {
+        const fallbackHandle = cleanEmail.split("@")[0] || "usuario";
+        const metaUsername =
+          typeof data.user.user_metadata?.username === "string" && data.user.user_metadata.username.trim()
+            ? data.user.user_metadata.username.trim()
+            : fallbackHandle;
+        const metaDisplayName =
+          typeof data.user.user_metadata?.display_name === "string" && data.user.user_metadata.display_name.trim()
+            ? data.user.user_metadata.display_name.trim()
+            : metaUsername;
+        await syncProfileRow(supabase, data.user.id, metaUsername, metaDisplayName);
+      }
+
+      router.push("/inicio");
+      router.refresh();
+    } catch (err) {
+      const msg = err instanceof Error ? err.message : "";
+      setErrorMsg(
+        msg.includes("NEXT_PUBLIC_SUPABASE")
+          ? "Faltan configurar las variables de Supabase en .env.local."
+          : "No se pudo conectar con el servicio de autenticación. Revisá tu conexión y configuración.",
+      );
     } finally {
       setLoading(false);
     }
@@ -99,7 +173,6 @@ export function AuthForm() {
 
   return (
     <div className="relative overflow-hidden rounded-3xl border border-white/12 bg-[#121218]/90 p-6 shadow-[0_24px_70px_rgba(0,0,0,0.75)] backdrop-blur-xl sm:p-8">
-      {/* Selector de modo */}
       <div
         role="tablist"
         aria-label="Modo de acceso"
@@ -144,7 +217,7 @@ export function AuthForm() {
       <form onSubmit={handleSubmit} className="mt-6 space-y-4">
         {mode === "forgot" ? (
           <div className="rounded-2xl border border-blue-500/20 bg-blue-500/10 px-4 py-3 text-xs leading-relaxed text-zinc-200">
-            Ingresa el correo electrónico con el que creaste tu cuenta y te enviaremos un enlace seguro para elegir una nueva contraseña.
+            Ingresá el correo electrónico con el que creaste tu cuenta y te enviaremos un enlace seguro para elegir una nueva contraseña.
           </div>
         ) : null}
 

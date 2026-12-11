@@ -38,18 +38,18 @@ describe("Pantallas principales del prototipo Sprint 0", () => {
 
   it("renderiza la ficha audiovisual (/titulo/[slug]) con procedencia y disponibilidad", async () => {
     const view = await TitleDetailPage({
-      params: Promise.resolve({ slug: "las-cartas-del-observatorio" }),
+      params: Promise.resolve({ slug: "demon-slayer-kimetsu-no-yaiba" }),
     });
     render(view);
 
     expect(
       screen.getByRole("heading", {
         level: 1,
-        name: "Las cartas del observatorio",
+        name: "Demon Slayer: Kimetsu no Yaiba",
       }),
     ).toBeInTheDocument();
     expect(screen.getByText(/Información confirmada/i)).toBeInTheDocument();
-    expect(screen.getByText("Sala Independiente Digital")).toBeInTheDocument();
+    expect(screen.getAllByText("Crunchyroll").length).toBeGreaterThan(0);
   });
 
   it("renderiza perfil público y perfil privado controlado (/perfil/[username])", async () => {

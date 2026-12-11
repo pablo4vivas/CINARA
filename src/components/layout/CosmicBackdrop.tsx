@@ -1,3 +1,5 @@
+"use client";
+
 import { MOCK_TITLES } from "@/data/mock-catalog";
 import type { TitleKind } from "@/types/cinara";
 
@@ -27,114 +29,86 @@ const METEORS = [
   { top: "49%", left: "96%", delay: "3.4s", dur: "5.9s", w: "w-28", grad: "from-purple-100 via-amber-300 to-transparent", glow: "rgba(251,191,36,0.9)" },
 ];
 
-function PosterArtwork({ kind, index }: { kind: TitleKind; index: number }) {
-  if (kind === "anime") {
-    return (
-      <svg viewBox="0 0 200 260" className="absolute inset-0 h-full w-full" preserveAspectRatio="xMidYMid slice">
-        <defs>
-          <linearGradient id={`animeBg-${index}`} x1="0" y1="0" x2="1" y2="1">
-            <stop offset="0%" stopColor="#1e1b4b" />
-            <stop offset="50%" stopColor="#4c1d95" />
-            <stop offset="100%" stopColor="#0f172a" />
-          </linearGradient>
-        </defs>
-        <rect width="200" height="260" fill={`url(#animeBg-${index})`} />
-        <circle cx="142" cy="64" r="34" fill="#fde68a" fillOpacity="0.85" />
-        <circle cx="142" cy="64" r="48" fill="#f59e0b" fillOpacity="0.2" />
-        <path d="M0 190 Q60 155 120 185 T200 170 L200 260 L0 260 Z" fill="#090d1f" />
-        {/* Arco Torii y linternas */}
-        <path d="M52 128 H148 M62 138 H138 M74 128 V192 M126 128 V192" stroke="#fb7185" strokeWidth="5" strokeLinecap="round" />
-        <circle cx="44" cy="108" r="5" fill="#fcd34d" />
-        <circle cx="164" cy="116" r="4" fill="#fde68a" />
-        <circle cx="96" cy="92" r="3.5" fill="#fbcfe8" />
-      </svg>
-    );
-  }
-
-  if (kind === "serie") {
-    return (
-      <svg viewBox="0 0 200 260" className="absolute inset-0 h-full w-full" preserveAspectRatio="xMidYMid slice">
-        <defs>
-          <linearGradient id={`serieBg-${index}`} x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0%" stopColor="#0c192c" />
-            <stop offset="55%" stopColor="#1e3a5f" />
-            <stop offset="100%" stopColor="#090d16" />
-          </linearGradient>
-        </defs>
-        <rect width="200" height="260" fill={`url(#serieBg-${index})`} />
-        {/* Horizonte urbano nocturno y neón */}
-        <rect x="16" y="96" width="32" height="164" fill="#0f172a" />
-        <rect x="54" y="72" width="42" height="188" fill="#111827" />
-        <rect x="104" y="88" width="36" height="172" fill="#0b1324" />
-        <rect x="146" y="64" width="40" height="196" fill="#131c31" />
-        <line x1="54" y1="74" x2="96" y2="74" stroke="#38bdf8" strokeWidth="3" />
-        <line x1="146" y1="66" x2="186" y2="66" stroke="#a855f7" strokeWidth="3" />
-        <rect x="64" y="92" width="6" height="10" fill="#7dd3fc" fillOpacity="0.7" />
-        <rect x="78" y="112" width="6" height="10" fill="#fde68a" fillOpacity="0.75" />
-        <rect x="156" y="86" width="7" height="12" fill="#c084fc" fillOpacity="0.75" />
-        <rect x="114" y="108" width="6" height="10" fill="#38bdf8" fillOpacity="0.65" />
-      </svg>
-    );
-  }
-
-  return (
-    <svg viewBox="0 0 200 260" className="absolute inset-0 h-full w-full" preserveAspectRatio="xMidYMid slice">
-      <defs>
-        <linearGradient id={`filmBg-${index}`} x1="0" y1="0" x2="1" y2="1">
-          <stop offset="0%" stopColor="#291528" />
-          <stop offset="50%" stopColor="#1d2448" />
-          <stop offset="100%" stopColor="#090a14" />
-        </linearGradient>
-      </defs>
-      <rect width="200" height="260" fill={`url(#filmBg-${index})`} />
-      {/* Haz de proyector cinematográfico y eclipse */}
-      <polygon points="32,42 200,12 200,156" fill="#fde68a" fillOpacity="0.16" />
-      <circle cx="136" cy="84" r="30" fill="#090a14" stroke="#fbbf24" strokeWidth="2.5" />
-      <circle cx="136" cy="84" r="42" fill="none" stroke="#c084fc" strokeOpacity="0.45" strokeWidth="1.2" strokeDasharray="5 5" />
-      <path d="M0 184 L68 148 L128 176 L200 142 L200 260 L0 260 Z" fill="#070812" />
-    </svg>
-  );
-}
-
 const KIND_BADGE: Record<TitleKind, string> = {
   pelicula: "PELÍCULA",
   serie: "SERIE",
   anime: "ANIME",
 };
 
+function BackdropPosterCard({
+  posterUrl,
+  title,
+  kind,
+  year,
+  genre,
+  idx,
+}: {
+  posterUrl?: string;
+  title: string;
+  kind: TitleKind;
+  year: number;
+  genre: string;
+  idx: number;
+}) {
+  const fallbackGradient =
+    kind === "anime"
+      ? "bg-gradient-to-br from-indigo-950 via-purple-900 to-slate-950"
+      : kind === "serie"
+        ? "bg-gradient-to-br from-sky-950 via-blue-900 to-slate-950"
+        : "bg-gradient-to-br from-fuchsia-950 via-indigo-900 to-slate-950";
+
+  return (
+    <div className="relative flex aspect-[2/3] flex-col justify-between overflow-hidden rounded-2xl border border-amber-200/25 bg-[#121328] p-3 shadow-[0_14px_34px_rgba(0,0,0,0.85)]">
+      <div className={`absolute inset-0 ${fallbackGradient}`} />
+      {posterUrl ? (
+        <img
+          src={posterUrl}
+          alt=""
+          decoding="async"
+          className="absolute inset-0 h-full w-full object-cover"
+        />
+      ) : null}
+      <div className="relative z-10 flex items-center justify-between gap-1">
+        <span className="rounded-full bg-black/65 px-2 py-0.5 font-mono text-[8px] font-bold tracking-wider text-amber-200 uppercase">
+          {KIND_BADGE[kind]}
+        </span>
+        <span className="rounded bg-black/60 px-1.5 py-0.5 font-mono text-[9px] font-semibold text-white/90">
+          {year}
+        </span>
+      </div>
+      <div
+        key={`meta-${idx}`}
+        className="relative z-10 rounded-xl bg-gradient-to-t from-black/90 via-black/65 to-transparent p-2"
+      >
+        <p className="font-mono text-[8px] tracking-widest text-sky-300 uppercase">{genre}</p>
+        <p className="font-editorial mt-0.5 line-clamp-2 text-xs font-bold leading-tight text-white">
+          {title}
+        </p>
+      </div>
+    </div>
+  );
+}
+
 export function CosmicBackdrop() {
   const posters = Array.from({ length: 18 }, (_, i) => MOCK_TITLES[i % MOCK_TITLES.length]!);
 
   return (
     <div aria-hidden="true" className="pointer-events-none fixed inset-0 z-0 overflow-hidden bg-[#06060f]">
-      {/* Mosaico cinematográfico de películas, series y anime */}
-      <div className="cinara-poster-float absolute -inset-12 grid grid-cols-3 gap-4 opacity-85 sm:grid-cols-4 md:grid-cols-6">
+      <div className="cinara-poster-float absolute -inset-12 grid grid-cols-3 gap-4 opacity-90 sm:grid-cols-4 md:grid-cols-6">
         {posters.map((item, idx) => (
-          <div
+          <BackdropPosterCard
             key={`${item.slug}-${idx}`}
-            className="relative flex aspect-[2/3] flex-col justify-between overflow-hidden rounded-2xl border border-amber-200/25 p-3.5 shadow-[0_14px_34px_rgba(0,0,0,0.85)]"
-          >
-            <PosterArtwork kind={item.kind} index={idx} />
-            <div className="relative z-10 flex items-center justify-between">
-              <span className="rounded-full bg-black/55 px-2 py-0.5 font-mono text-[8px] font-bold tracking-wider text-amber-200 uppercase backdrop-blur-xs">
-                {KIND_BADGE[item.kind]}
-              </span>
-              <span className="font-mono text-[9px] font-semibold text-white/80">{item.year}</span>
-            </div>
-            <div className="relative z-10 rounded-xl bg-gradient-to-t from-black/85 via-black/55 to-transparent p-2">
-              <p className="font-mono text-[8px] tracking-widest text-sky-300/90 uppercase">
-                {item.genres[0]}
-              </p>
-              <p className="font-editorial mt-0.5 line-clamp-2 text-xs font-bold leading-tight text-white">
-                {item.title}
-              </p>
-            </div>
-          </div>
+            posterUrl={item.posterUrl}
+            title={item.title}
+            kind={item.kind}
+            year={item.year}
+            genre={item.genres[0] ?? item.kind}
+            idx={idx}
+          />
         ))}
       </div>
 
-      {/* Velo equilibrado para mantener lectura WCAG AA sin ocultar las portadas */}
-      <div className="absolute inset-0 bg-[radial-gradient(ellipse_85%_75%_at_50%_30%,rgba(8,9,22,0.34)_0%,rgba(6,6,15,0.56)_65%,rgba(5,5,12,0.82)_100%)]" />
+      <div className="absolute inset-0 bg-[radial-gradient(ellipse_85%_75%_at_50%_30%,rgba(8,9,22,0.32)_0%,rgba(6,6,15,0.52)_65%,rgba(5,5,12,0.78)_100%)]" />
 
       <div className="cinara-nebula-pulse absolute -top-36 left-1/2 h-[580px] w-[1060px] -translate-x-1/2 rounded-full bg-[radial-gradient(circle,rgba(139,92,246,0.28)_0%,rgba(59,130,246,0.16)_38%,rgba(245,158,11,0.14)_60%,transparent_76%)] blur-3xl" />
 
