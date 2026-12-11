@@ -21,7 +21,7 @@ export function HeroSpotlight({ titles }: HeroSpotlightProps) {
       {/* Atmósfera de luz dinámica tipo proyector / órbita */}
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute -top-32 -right-24 h-96 w-96 rounded-full bg-amber-500/20 blur-[120px] transition-all duration-700"
+        className="pointer-events-none absolute -top-32 -right-24 h-96 w-96 rounded-full bg-blue-600/20 blur-[120px] transition-all duration-700"
       />
       <div
         aria-hidden="true"
@@ -41,10 +41,10 @@ export function HeroSpotlight({ titles }: HeroSpotlightProps) {
       <div className="relative z-10 grid gap-8 p-6 sm:p-10 lg:grid-cols-[1.35fr_0.65fr] lg:items-center lg:p-12">
         {/* Columna izquierda: Narrativa y controles */}
         <div className="space-y-6">
-          <div className="inline-flex items-center gap-2.5 rounded-full border border-amber-400/25 bg-amber-500/10 px-3.5 py-1.5 text-xs font-semibold tracking-[0.14em] text-amber-300 uppercase">
+          <div className="inline-flex items-center gap-2.5 rounded-full border border-blue-500/25 bg-blue-600/10 px-3.5 py-1.5 text-xs font-semibold tracking-[0.14em] text-slate-200 uppercase">
             <span className="relative flex h-2 w-2">
-              <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-amber-400 opacity-75" />
-              <span className="relative inline-flex h-2 w-2 rounded-full bg-amber-400" />
+              <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-blue-600 opacity-75" />
+              <span className="relative inline-flex h-2 w-2 rounded-full bg-blue-600" />
             </span>
             Selección en órbita · {TITLE_KIND_LABELS[current.kind]}
           </div>
@@ -60,7 +60,7 @@ export function HeroSpotlight({ titles }: HeroSpotlightProps) {
               <span className="text-zinc-600">•</span>
               <span>{current.runtimeOrEpisodes}</span>
               <span className="text-zinc-600">•</span>
-              <span className="rounded-md bg-white/10 px-2 py-0.5 font-mono text-xs text-amber-300">
+              <span className="rounded-md bg-white/10 px-2 py-0.5 font-mono text-xs text-slate-200">
                 ★ {current.communityScore.toFixed(1)} Comunidad ({current.recommendationPct}% recomienda)
               </span>
             </p>
@@ -74,7 +74,7 @@ export function HeroSpotlight({ titles }: HeroSpotlightProps) {
           <div className="flex flex-wrap items-center gap-3 pt-1">
             <Link
               href={`/titulo/${current.slug}`}
-              className="group inline-flex min-h-12 items-center gap-2 rounded-full bg-amber-400 px-6 py-3 text-sm font-bold text-zinc-950 shadow-[0_0_25px_rgba(251,191,36,0.35)] transition-all hover:scale-[1.02] hover:bg-amber-300"
+              className="group inline-flex min-h-12 items-center gap-2 rounded-full bg-blue-600 px-6 py-3 text-sm font-bold text-white shadow-[0_0_25px_rgba(59, 130, 246,0.35)] transition-all hover:scale-[1.02] hover:bg-amber-300"
             >
               <span>Explorar ficha completa</span>
               <span aria-hidden="true" className="transition-transform group-hover:translate-x-1">
@@ -89,7 +89,7 @@ export function HeroSpotlight({ titles }: HeroSpotlightProps) {
             </Link>
             <Link
               href="/inicio"
-              className="inline-flex min-h-12 items-center px-3 py-2 text-sm font-medium text-zinc-400 transition-colors hover:text-amber-300"
+              className="inline-flex min-h-12 items-center px-3 py-2 text-sm font-medium text-zinc-400 transition-colors hover:text-slate-200"
             >
               Ir al feed «Para ti»
             </Link>
@@ -108,7 +108,7 @@ export function HeroSpotlight({ titles }: HeroSpotlightProps) {
                     key={item.id}
                     type="button"
                     onClick={() => setActiveIndex(idx)}
-                    className={`group flex flex-col items-start rounded-xl border p-3 text-left transition-all ${ isSelected ? "border-amber-400/70 bg-amber-400/15 shadow-[0_0_20px_rgba(251,191,36,0.15)]" : "border-white/10 bg-white/[0.03] hover:border-white/25 hover:bg-white/[0.07]" }`} > <span className="font-mono text-[10px] font-bold text-amber-400"> 0{idx + 1} · {TITLE_KIND_LABELS[item.kind]} </span> <span className="mt-1 line-clamp-1 text-xs font-semibold text-white"> {item.title} </span> </button> ); })} </div> </div> </div>  {/* Columna derecha: Póster protagonista con elevación 3D */} <div className="mx-auto w-full max-w-[260px] lg:max-w-[290px]"> <Link href={`/titulo/${current.slug}`}
+                    className={`group flex flex-col items-start rounded-xl border p-3 text-left transition-all ${ isSelected ? "border-blue-500/70 bg-blue-500/15 shadow-[0_0_20px_rgba(59, 130, 246,0.15)]" : "border-white/10 bg-white/[0.03] hover:border-white/25 hover:bg-white/[0.07]" }`} > <span className="font-mono text-[10px] font-bold text-blue-400"> 0{idx + 1} · {TITLE_KIND_LABELS[item.kind]} </span> <span className="mt-1 line-clamp-1 text-xs font-semibold text-white"> {item.title} </span> </button> ); })} </div> </div> </div>  {/* Columna derecha: Póster protagonista con elevación 3D */} <div className="mx-auto w-full max-w-[260px] lg:max-w-[290px]"> <Link href={`/titulo/${current.slug}`}
             className="group block transform transition-all duration-500 hover:-translate-y-2 hover:rotate-1"
           >
             <div className="rounded-2xl p-1.5 ring-1 ring-white/15 bg-gradient-to-b from-white/15 to-transparent shadow-[0_25px_60px_rgba(0,0,0,0.9)]">

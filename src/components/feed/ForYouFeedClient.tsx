@@ -1,6 +1,8 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
+import { getTitleBySlug } from "@/data/mock-catalog";
+import { createClient } from "@/lib/supabase/client";
 import { StateNotice } from "@/components/ui/StateNotice";
 import type { FeedPost } from "@/types/cinara";
 import { FeedPostCard } from "./FeedPostCard";
@@ -10,8 +12,10 @@ type FeedFilter = "todos" | "resena" | "debate" | "opinion";
 export function ForYouFeedClient({ posts }: { posts: FeedPost[] }) {
   const [filter, setFilter] = useState<FeedFilter>("todos");
   const [compactSocial, setCompactSocial] = useState(false);
+  const [livePosts, setLivePosts] = useState<FeedPost[]>([]);
+  useEffect(() => { (async () => { try { const { data } = await createClient().from("reviews").select("*").order("created_at", { ascending: false }).limit(20); if (!data) return; const mapped = data.flatMap((r: Record<string, unknown>) => { const t = getTitleBySlug(String(r.title_slug || "")); return t ? [{ id: String(r.id), authorUsername: String(r.author_username || "usuario"), authorName: String(r.author_name || "Usuario CINARA"), authorRole: "estandar" as const, titleSlug: t.slug, titleName: t.title, titleKind: t.kind, postType: "resena" as const, rating: typeof r.rating === "number" ? Number(r.rating) : undefined, recommends: typeof r.recommends === "boolean" ? r.recommends : undefined, hasSpoiler: Boolean(r.has_spoiler), createdAtLabel: "Reciente", headline: String(r.headline || ""), excerpt: String(r.body || ""), reactions: { me_gusta: 1 }, commentsCount: 0 }] : []; }); if (mapped.length) setLivePosts(mapped); } catch {} })(); }, []);
 
-  const visiblePosts = posts.filter((post) =>
+  const visiblePosts = [...livePosts, ...posts].filter((post) =>
     filter === "todos" ? true : post.postType === filter,
   );
 

@@ -4,10 +4,13 @@ import { notFound } from "next/navigation";
 import { FeedPostCard } from "@/components/feed/FeedPostCard";
 import { AppShell } from "@/components/layout/AppShell";
 import { StateNotice } from "@/components/ui/StateNotice";
-import { LibraryStatusPill, ProfileRolePill } from "@/components/ui/StatusPill";
+import { EditProfilePanel } from "@/components/perfil/EditProfilePanel";
+import { ProfileDashboardAndLibrary } from "@/components/perfil/ProfileDashboardAndLibrary";
+import { ProfileRolePill } from "@/components/ui/StatusPill";
 import { getTitleBySlug } from "@/data/mock-catalog";
 import { getPostsByAuthor } from "@/data/mock-feed";
 import { MOCK_PROFILES } from "@/data/mock-profiles";
+import { fetchReviews } from "@/lib/supabase/reviews";
 import { resolveProfile } from "@/lib/supabase/profile";
 
 interface ProfilePageProps {
@@ -25,7 +28,7 @@ export default async function ProfilePage({ params }: ProfilePageProps) {
   const profile = await resolveProfile(username);
   if (!profile) notFound();
 
-  const authorPosts = getPostsByAuthor(profile.username);
+  const authorPosts = [...(await fetchReviews({ authorUsername: profile.username })), ...getPostsByAuthor(profile.username)];
 
   return (
     <AppShell>
@@ -54,12 +57,13 @@ export default async function ProfilePage({ params }: ProfilePageProps) {
             {profile.bio}
           </p>
           <div className="mt-4 flex flex-wrap gap-2">
-            {profile.favoriteGenres.map((genre) => (
+            {profile.favoriteGenres.map((genre: string) => (
               <span key={genre} className="rounded-full border border-[var(--cinara-border-subtle)] bg-[var(--cinara-bg-elevated)] px-3 py-1 text-xs font-medium text-[var(--cinara-ink-secondary)]">
                 {genre}
               </span>
             ))}
           </div>
+          <EditProfilePanel username={profile.username} initialDisplayName={profile.displayName} initialBio={profile.bio} initialGenres={profile.favoriteGenres} initialPrivate={profile.isPrivate} />
         </section>
 
         {profile.isPrivate ? (
@@ -72,69 +76,7 @@ export default async function ProfilePage({ params }: ProfilePageProps) {
           />
         ) : (
           <>
-            <section aria-labelledby="perfil-estadisticas">
-              <h2 id="perfil-estadisticas" className="font-editorial mb-3 text-2xl font-semibold text-[var(--cinara-ink-primary)]">
-                Resumen del archivo personal
-              </h2>
-              <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
-                <div className="rounded-[var(--cinara-radius-md)] border border-[var(--cinara-border-subtle)] bg-[var(--cinara-bg-elevated)] p-4">
-                  <p className="text-xs text-[var(--cinara-ink-muted)] uppercase">Títulos vistos</p>
-                  <p className="font-editorial mt-1 text-3xl font-semibold text-[var(--cinara-ink-primary)]">{profile.stats.titlesWatched}</p>
-                </div>
-                <div className="rounded-[var(--cinara-radius-md)] border border-[var(--cinara-border-subtle)] bg-[var(--cinara-bg-elevated)] p-4">
-                  <p className="text-xs text-[var(--cinara-ink-muted)] uppercase">Horas registradas</p>
-                  <p className="font-editorial mt-1 text-3xl font-semibold text-[var(--cinara-ink-primary)]">{profile.stats.hoursLogged}</p>
-                </div>
-                <div className="rounded-[var(--cinara-radius-md)] border border-[var(--cinara-border-subtle)] bg-[var(--cinara-bg-elevated)] p-4">
-                  <p className="text-xs text-[var(--cinara-ink-muted)] uppercase">Reseñas y notas</p>
-                  <p className="font-editorial mt-1 text-3xl font-semibold text-[var(--cinara-ink-primary)]">{profile.stats.reviewsCount}</p>
-                </div>
-                <div className="rounded-[var(--cinara-radius-md)] border border-[var(--cinara-border-subtle)] bg-[var(--cinara-bg-elevated)] p-4">
-                  <p className="text-xs text-[var(--cinara-ink-muted)] uppercase">Dirección favorita</p>
-                  <p className="font-editorial mt-1 truncate text-xl font-semibold text-[var(--cinara-ink-primary)]">{profile.stats.topCreator}</p>
-                </div>
-              </div>
-            </section>
-
-            <section aria-labelledby="perfil-biblioteca">
-              <h2 id="perfil-biblioteca" className="font-editorial mb-3 text-2xl font-semibold text-[var(--cinara-ink-primary)]">
-                Biblioteca reciente
-              </h2>
-              {profile.library.length === 0 ? (
-                <StateNotice
-                  variant="empty"
-                  title="Tu archivo está listo para estrenarse"
-                  description="Explora el catálogo y marca tus primeras películas, series o anime como Visto o Viendo."
-                  actionHref="/explorar"
-                  actionLabel="Explorar catálogo"
-                />
-              ) : (
-                <ul className="space-y-3">
-                  {profile.library.map((entry) => {
-                    const title = getTitleBySlug(entry.titleSlug);
-                    if (!title) return null;
-                    return (
-                      <li key={entry.titleSlug} className="flex flex-wrap items-center justify-between gap-3 rounded-[var(--cinara-radius-md)] border border-[var(--cinara-border-subtle)] bg-[var(--cinara-bg-elevated)] p-4">
-                        <div className="min-w-0">
-                          <Link href={`/titulo/${title.slug}`} className="font-editorial text-xl font-semibold text-[var(--cinara-ink-primary)] underline-offset-4 hover:underline">
-                            {title.title}
-                          </Link>
-                          <p className="mt-0.5 text-xs text-[var(--cinara-ink-muted)]">{entry.progressLabel} · Actualizado {entry.updatedAt}</p>
-                        </div>
-                        <div className="flex flex-wrap items-center gap-2.5">
-                          {typeof entry.userRating === "number" ? (
-                            <span className="rounded-full bg-[var(--cinara-bg-surface)] px-2.5 py-1 text-xs font-semibold text-[var(--cinara-ink-primary)]">
-                              {entry.userRating.toFixed(1)} / 10
-                            </span>
-                          ) : null}
-                          <LibraryStatusPill status={entry.status} />
-                        </div>
-                      </li>
-                    );
-                  })}
-                </ul>
-              )}
-            </section>
+            <ProfileDashboardAndLibrary stats={profile.stats} items={profile.library.flatMap((entry: { titleSlug: string; status: any; userRating?: number; progressLabel: string; updatedAt?: string }) => { const t = getTitleBySlug(entry.titleSlug) as any; return t ? [{ titleSlug: entry.titleSlug, titleName: t.title, director: t.creator, runtimeMinutes: t.durationOrEpisodes, status: entry.status, userRating: entry.userRating, progressLabel: entry.progressLabel, updatedAt: entry.updatedAt }] : []; })} />
           </>
         )}
 

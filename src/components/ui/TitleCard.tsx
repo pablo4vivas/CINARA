@@ -10,7 +10,7 @@ interface TitleCardProps {
 
 export function TitleCard({ title }: TitleCardProps) {
   return (
-    <article className="group relative flex flex-col gap-4 rounded-[var(--cinara-radius-lg)] border border-[var(--cinara-border-subtle)] bg-[var(--cinara-bg-elevated)]/85 p-4 backdrop-blur-md shadow-[var(--cinara-shadow-card)] transition-all duration-300 hover:-translate-y-1 hover:border-amber-400/40 hover:shadow-[var(--cinara-shadow-elevated)]">
+    <article className="group relative flex flex-col gap-4 rounded-[var(--cinara-radius-lg)] border border-[var(--cinara-border-subtle)] bg-[var(--cinara-bg-elevated)]/85 p-4 backdrop-blur-md shadow-[var(--cinara-shadow-card)] transition-all duration-300 hover:-translate-y-1 hover:border-blue-500/40 hover:shadow-[var(--cinara-shadow-elevated)]">
       <div className="grid grid-cols-[104px_1fr] gap-4 sm:grid-cols-[120px_1fr]">
         <Link
           href={`/titulo/${title.slug}`}
@@ -42,7 +42,7 @@ export function TitleCard({ title }: TitleCardProps) {
               <span>{title.runtimeOrEpisodes}</span>
             </div>
 
-            <h3 className="font-editorial mt-1.5 text-xl font-bold leading-snug text-[var(--cinara-ink-primary)] transition-colors group-hover:text-amber-300">
+            <h3 className="font-editorial mt-1.5 text-xl font-bold leading-snug text-[var(--cinara-ink-primary)] transition-colors group-hover:text-slate-200">
               <Link
                 href={`/titulo/${title.slug}`}
                 className="focus-visible:underline"

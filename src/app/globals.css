@@ -19,6 +19,24 @@
   --font-sans: var(--cinara-font-sans);
 }
 
+@keyframes cinaraTwinkle {
+  0%, 100% { opacity: 0.25; transform: scale(0.85); }
+  50% { opacity: 1; transform: scale(1.35); }
+}
+
+@keyframes cinaraNebulaPulse {
+  0%, 100% { transform: translateX(-50%) scale(1); opacity: 0.85; }
+  50% { transform: translateX(-50%) scale(1.06); opacity: 1; }
+}
+
+.cinara-star-twinkle {
+  animation: cinaraTwinkle 3.8s ease-in-out infinite;
+}
+
+.cinara-nebula-pulse {
+  animation: cinaraNebulaPulse 9s ease-in-out infinite;
+}
+
 html {
   background-color: var(--cinara-bg-canvas);
   color: var(--cinara-ink-primary);
@@ -29,36 +47,171 @@ html {
 
 body {
   min-height: 100vh;
-  background-color: var(--cinara-bg-canvas);
+  background-color: transparent;
   background-image:
-    radial-gradient(ellipse 80% 50% at 50% -15%, rgba(245, 158, 11, 0.11), transparent),
-    radial-gradient(ellipse 60% 40% at 85% 20%, rgba(56, 189, 248, 0.06), transparent);
+    radial-gradient(ellipse 80% 50% at 50% -10%, rgba(124, 58, 237, 0.16), transparent),
+    radial-gradient(ellipse 55% 40% at 85% 22%, rgba(245, 158, 11, 0.08), transparent);
   color: var(--cinara-ink-primary);
   line-height: 1.6;
   text-rendering: optimizeLegibility;
 }
 
-/* Foco accesible visible para navegación por teclado (WCAG 2.2 AA) */
 :where(a, button, input, select, textarea, summary, [tabindex]):focus-visible {
-  outline: 2px solid var(--cinara-focus-ring);
-  outline-offset: var(--cinara-focus-offset);
+  outline: 2px solid #a78bfa;
+  outline-offset: 2px;
 }
 
-@media (prefers-reduced-motion: reduce) {
-  html {
-    scroll-behavior: auto;
-  }
-
-  *,
-  *::before,
-  *::after {
-    animation-duration: 0.01ms !important;
-    animation-iteration-count: 1 !important;
-    transition-duration: 0.01ms !important;
-  }
+/* ==========================================================================
+   GALACTIC GLASS CONTROLS — Sin recortar tarjetas grandes
+   ========================================================================== */
+button,
+[role="tab"],
+a.rounded-full {
+  position: relative;
+  overflow: hidden;
+  border: 1px solid rgba(167, 139, 250, 0.34);
+  background-image: linear-gradient(
+    135deg,
+    rgba(30, 58, 138, 0.45) 0%,
+    rgba(15, 17, 34, 0.88) 52%,
+    rgba(88, 28, 135, 0.42) 100%
+  );
+  box-shadow:
+    inset 0 1px 0 rgba(253, 230, 138, 0.22),
+    0 4px 16px rgba(2, 6, 23, 0.72);
+  transition:
+    transform 200ms cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 200ms ease,
+    box-shadow 220ms ease;
 }
 
-.font-editorial {
-  font-family: var(--cinara-font-serif);
-  letter-spacing: -0.025em;
+/* Forma píldora SOLO en botones compactos y enlaces rounded-full (nunca en tarjetas grandes) */
+[role="tab"],
+a.rounded-full,
+button.rounded-full {
+  border-radius: 9999px;
+}
+
+button.bg-blue-600,
+a.bg-blue-600,
+button[class*="bg-[var(--cinara-accent-primary)]"],
+[role="tab"][aria-selected="true"] {
+  border-color: rgba(253, 230, 138, 0.65);
+  background-image: linear-gradient(
+    135deg,
+    #2563eb 0%,
+    #4f46e5 55%,
+    #7c3aed 100%
+  ) !important;
+  box-shadow:
+    inset 0 1px 1px rgba(254, 243, 199, 0.55),
+    0 0 22px rgba(139, 92, 246, 0.45),
+    0 0 12px rgba(251, 191, 36, 0.25);
+}
+
+button::before,
+[role="tab"]::before,
+a.rounded-full::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -130%;
+  width: 80%;
+  height: 100%;
+  background: linear-gradient(
+    115deg,
+    transparent 0%,
+    rgba(253, 230, 138, 0.16) 44%,
+    rgba(233, 213, 255, 0.42) 50%,
+    rgba(253, 230, 138, 0.16) 56%,
+    transparent 100%
+  );
+  transform: skewX(-20deg);
+  transition: left 500ms cubic-bezier(0.22, 1, 0.36, 1);
+  pointer-events: none;
+}
+
+button:not(:disabled):hover::before,
+[role="tab"]:hover::before,
+a.rounded-full:hover::before {
+  left: 145%;
+}
+
+button:not(:disabled):hover,
+[role="tab"]:hover,
+a.rounded-full:hover {
+  transform: translate3d(0, -1.5px, 0);
+  border-color: rgba(253, 230, 138, 0.72);
+  box-shadow:
+    inset 0 1px 0 rgba(254, 243, 199, 0.45),
+    0 0 20px rgba(139, 92, 246, 0.42),
+    0 0 14px rgba(251, 191, 36, 0.22);
+}
+
+button:not(:disabled):active,
+[role="tab"]:active,
+a.rounded-full:active {
+  transform: translate3d(0, 0, 0) scale(0.985);
+}
+
+/* ==========================================================================
+   GALACTIC GLASS CARDS — Cristal oscuro con reflejo púrpura y dorado sutil
+   ========================================================================== */
+article,
+section > div.rounded-\[var\(--cinara-radius-md\)\] {
+  border-radius: 1.15rem;
+  background-image: linear-gradient(
+    155deg,
+    rgba(19, 20, 40, 0.8) 0%,
+    rgba(8, 9, 20, 0.92) 62%,
+    rgba(59, 26, 94, 0.34) 100%
+  );
+  backdrop-filter: blur(16px);
+  border-color: rgba(167, 139, 250, 0.24);
+  box-shadow:
+    0 16px 38px rgba(0, 0, 0, 0.78),
+    inset 0 1px 0 rgba(253, 230, 138, 0.18),
+    inset 0 0 28px rgba(139, 92, 246, 0.06);
+  transition:
+    transform 240ms cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 220ms ease,
+    box-shadow 240ms ease;
+}
+
+article:hover {
+  transform: translate3d(0, -3px, 0);
+  border-color: rgba(253, 230, 138, 0.48);
+  box-shadow:
+    0 20px 44px rgba(0, 0, 0, 0.84),
+    0 0 28px rgba(139, 92, 246, 0.26),
+    0 0 14px rgba(251, 191, 36, 0.14);
+}
+
+@keyframes cinaraShootingStar {
+  0% { transform: translate3d(0, 0, 0) rotate(-32deg) scaleX(0.2); opacity: 0; }
+  12% { opacity: 1; transform: translate3d(-120px, 75px, 0) rotate(-32deg) scaleX(1); }
+  35% { opacity: 0; transform: translate3d(-460px, 285px, 0) rotate(-32deg) scaleX(0.4); }
+  100% { opacity: 0; transform: translate3d(-460px, 285px, 0) rotate(-32deg) scaleX(0.4); }
+}
+
+@keyframes cinaraAuroraDrift {
+  0%, 100% { transform: translate3d(0, 0, 0) scale(1); }
+  50% { transform: translate3d(35px, -25px, 0) scale(1.08); }
+}
+
+@keyframes cinaraPosterFloat {
+  0%, 100% { transform: rotate(-6deg) scale(1.06) translate3d(0, 0, 0); }
+  50% { transform: rotate(-5.2deg) scale(1.09) translate3d(-12px, -10px, 0); }
+}
+
+.cinara-shooting-star {
+  animation: cinaraShootingStar 7.5s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+}
+
+.cinara-aurora-drift {
+  animation: cinaraAuroraDrift 12s ease-in-out infinite;
+}
+
+.cinara-poster-float {
+  animation: cinaraPosterFloat 18s ease-in-out infinite;
 }

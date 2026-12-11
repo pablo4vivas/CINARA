@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { CosmicBackdrop } from "./CosmicBackdrop";
 import { usePathname, useRouter } from "next/navigation";
 import { useEffect, useState, type ReactNode } from "react";
 import { createClient } from "@/lib/supabase/client";
@@ -70,13 +71,25 @@ export function AppShell({ children, activePath }: { children: ReactNode; active
   }
 
   return (
-    <div className="min-h-screen bg-[var(--cinara-bg-canvas)] text-[var(--cinara-ink-primary)]">
-      <header className="sticky top-0 z-30 border-b border-white/10 bg-[#09090b]/80 backdrop-blur-xl">
+    <div className="relative min-h-screen bg-transparent text-[var(--cinara-ink-primary)]">
+      <CosmicBackdrop />
+      <header className="relative z-10 sticky top-0 z-30 border-b border-white/10 bg-[#09090b]/80 backdrop-blur-xl">
         <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-3.5 sm:px-6">
           <div className="flex items-center gap-7">
             <Link href="/" className="group flex items-center gap-2.5 rounded-full px-1 py-0.5">
-              <span className="flex h-7 w-7 items-center justify-center rounded-lg bg-gradient-to-br from-amber-400 to-orange-500 font-mono text-xs font-black text-zinc-950 shadow-[0_0_16px_rgba(245,158,11,0.45)] transition-transform group-hover:scale-105">
-                C
+              <span className="relative flex h-8 w-8 items-center justify-center rounded-xl bg-gradient-to-br from-indigo-950 via-purple-900 to-blue-950 ring-1 ring-amber-300/50 shadow-[0_0_18px_rgba(168,85,247,0.45)] transition-transform duration-300 group-hover:scale-105">
+                <svg viewBox="0 0 32 32" className="h-5 w-5" fill="none" aria-hidden="true">
+                  <circle cx="16" cy="16" r="10.5" stroke="url(#cinaraLogoRing)" strokeWidth="2.2" strokeDasharray="48 14" />
+                  <ellipse cx="16" cy="16" rx="13" ry="5" transform="rotate(-28 16 16)" stroke="#fde68a" strokeOpacity="0.75" strokeWidth="1.2" />
+                  <path d="M16 10.5L17.3 14.7L21.5 16L17.3 17.3L16 21.5L14.7 17.3L10.5 16L14.7 14.7L16 10.5Z" fill="#fef3c7" />
+                  <defs>
+                    <linearGradient id="cinaraLogoRing" x1="4" y1="4" x2="28" y2="28">
+                      <stop offset="0%" stopColor="#fde68a" />
+                      <stop offset="50%" stopColor="#c084fc" />
+                      <stop offset="100%" stopColor="#60a5fa" />
+                    </linearGradient>
+                  </defs>
+                </svg>
               </span>
               <span className="font-editorial text-2xl font-bold tracking-tight text-white">CINARA</span>
             </Link>
@@ -92,7 +105,7 @@ export function AppShell({ children, activePath }: { children: ReactNode; active
                         aria-current={active ? "page" : undefined}
                         className={`inline-flex min-h-9 items-center gap-1.5 rounded-full px-3.5 py-1.5 text-sm font-medium transition-all ${
                           active
-                            ? "bg-amber-400 text-zinc-950 font-semibold shadow-[0_0_20px_rgba(251,191,36,0.25)]"
+                            ? "bg-blue-600 text-white font-semibold shadow-[0_0_20px_rgba(59, 130, 246,0.25)]"
                             : "text-zinc-300 hover:bg-white/8 hover:text-white"
                         }`}
                       >
@@ -115,9 +128,9 @@ export function AppShell({ children, activePath }: { children: ReactNode; active
               <>
                 <Link
                   href={`/perfil/${user.username}`}
-                  className="inline-flex min-h-10 items-center gap-2.5 rounded-full border border-amber-400/35 bg-amber-400/10 px-4 py-1.5 text-sm font-semibold text-white transition-all hover:border-amber-400"
+                  className="inline-flex min-h-10 items-center gap-2.5 rounded-full border border-blue-500/35 bg-blue-500/10 px-4 py-1.5 text-sm font-semibold text-white transition-all hover:border-blue-500"
                 >
-                  <span className="flex h-6 w-6 items-center justify-center rounded-full bg-amber-400 text-xs font-bold text-zinc-950">
+                  <span className="flex h-6 w-6 items-center justify-center rounded-full bg-blue-600 text-xs font-bold text-white">
                     {user.displayName.charAt(0).toUpperCase()}
                   </span>
                   <span>{user.displayName}</span>
@@ -134,7 +147,7 @@ export function AppShell({ children, activePath }: { children: ReactNode; active
               <Link
                 href="/acceso"
                 aria-current={isRouteActive(currentPath, "/acceso") ? "page" : undefined}
-                className="inline-flex min-h-10 items-center gap-2 rounded-full bg-amber-400 px-4 py-1.5 text-sm font-bold text-zinc-950 shadow-[0_0_20px_rgba(251,191,36,0.25)] transition-all hover:bg-amber-300"
+                className="inline-flex min-h-10 items-center gap-2 rounded-full bg-blue-600 px-4 py-1.5 text-sm font-bold text-white shadow-[0_0_20px_rgba(59, 130, 246,0.25)] transition-all hover:bg-amber-300"
               >
                 <ProfileIcon className="h-4 w-4" />
                 <span>Entrar / Registro</span>
@@ -144,7 +157,7 @@ export function AppShell({ children, activePath }: { children: ReactNode; active
         </div>
       </header>
 
-      <main id="contenido-principal" className="mx-auto w-full max-w-7xl px-4 pt-6 pb-24 sm:px-6 md:py-10">
+      <main id="contenido-principal" className="relative z-10 mx-auto w-full max-w-7xl px-4 pt-6 pb-24 sm:px-6 md:py-10">
         {children}
       </main>
 
@@ -160,7 +173,7 @@ export function AppShell({ children, activePath }: { children: ReactNode; active
                 <Link
                   href={href}
                   aria-current={active ? "page" : undefined}
-                  className={`flex min-h-14 flex-col items-center justify-center gap-0.5 px-1 py-1.5 text-[11px] font-medium transition-colors ${active ? "text-amber-400" : "text-zinc-400 hover:text-white"}`}
+                  className={`flex min-h-14 flex-col items-center justify-center gap-0.5 px-1 py-1.5 text-[11px] font-medium transition-colors ${active ? "text-blue-400" : "text-zinc-400 hover:text-white"}`}
                 >
                   <Icon className="h-5 w-5" />
                   <span className="truncate">{label}</span>

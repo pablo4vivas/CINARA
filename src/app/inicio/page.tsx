@@ -42,7 +42,7 @@ export default function InicioDemoPage() {
 
           <aside aria-label="Recomendaciones y actividad personal" className="space-y-6">
             <section className="rounded-3xl border border-white/10 bg-[#121218]/90 p-6 backdrop-blur-md shadow-[var(--cinara-shadow-card)]">
-              <p className="font-mono text-[10px] font-bold tracking-[0.18em] text-amber-400 uppercase">
+              <p className="font-mono text-[10px] font-bold tracking-[0.18em] text-blue-400 uppercase">
                 Radar nocturno
               </p>
               <h2 className="font-editorial mt-1 text-xl font-bold text-white">
@@ -55,15 +55,15 @@ export default function InicioDemoPage() {
                 {recommendedTitles.map((title) => (
                   <li
                     key={title.id}
-                    className="group rounded-2xl border border-white/8 bg-white/[0.03] p-4 transition-all hover:border-amber-400/40 hover:bg-white/[0.06]"
+                    className="group rounded-2xl border border-white/8 bg-white/[0.03] p-4 transition-all hover:border-blue-500/40 hover:bg-white/[0.06]"
                   >
-                    <div className="flex items-center justify-between text-[11px] font-mono text-amber-400">
+                    <div className="flex items-center justify-between text-[11px] font-mono text-blue-400">
                       <span>{TITLE_KIND_LABELS[title.kind]}</span>
                       <span>★ {title.communityScore.toFixed(1)}</span>
                     </div>
                     <Link
                       href={`/titulo/${title.slug}`}
-                      className="font-editorial mt-1 block text-lg font-bold text-white transition-colors group-hover:text-amber-300"
+                      className="font-editorial mt-1 block text-lg font-bold text-white transition-colors group-hover:text-slate-200"
                     >
                       {title.title}
                     </Link>
@@ -121,7 +121,7 @@ export default function InicioDemoPage() {
                     <li key={entry.titleSlug} className="flex items-center justify-between gap-2 text-sm">
                       <Link
                         href={`/titulo/${title.slug}`}
-                        className="truncate font-medium text-zinc-200 transition-colors hover:text-amber-300"
+                        className="truncate font-medium text-zinc-200 transition-colors hover:text-slate-200"
                       >
                         {title.title}
                       </Link>

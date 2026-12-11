@@ -29,12 +29,12 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html
+    <html data-scroll-behavior="smooth"
       lang="es"
       data-theme="dark-cinema"
       className={`${spaceGrotesk.variable} ${plusJakarta.variable} dark`}
     >
-      <body className="antialiased selection:bg-amber-500/30 selection:text-amber-200">
+      <body className="antialiased selection:bg-blue-600/30 selection:text-slate-100">
         <a
           href="#contenido-principal"
           className="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-50 focus:rounded-full focus:bg-[var(--cinara-accent-primary)] focus:px-4 focus:py-2 focus:text-sm focus:font-semibold focus:text-[var(--cinara-ink-on-accent)]"

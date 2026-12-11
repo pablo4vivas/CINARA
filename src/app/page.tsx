@@ -28,7 +28,7 @@ export default function HomePage() {
       tag: "UNIVERSO 01",
       desc: "Estrenos independientes, ciencia ficción y clásicos restaurados.",
       href: "/explorar?tipo=pelicula",
-      accent: "from-amber-500/20 to-transparent border-amber-400/25 hover:border-amber-400/60",
+      accent: "from-blue-600/20 to-transparent border-blue-500/25 hover:border-blue-500/60",
     },
     {
       label: "Series & Miniseries",
@@ -82,7 +82,7 @@ export default function HomePage() {
         <section aria-labelledby="portada-destacados">
           <div className="mb-6 flex flex-wrap items-end justify-between gap-3">
             <div>
-              <p className="font-mono text-xs font-bold tracking-[0.18em] text-amber-400 uppercase">
+              <p className="font-mono text-xs font-bold tracking-[0.18em] text-blue-400 uppercase">
                 En cartelera comunitaria
               </p>
               <h2
@@ -94,7 +94,7 @@ export default function HomePage() {
             </div>
             <Link
               href="/explorar"
-              className="inline-flex items-center gap-1.5 rounded-full border border-white/15 bg-white/5 px-4 py-2 text-xs font-semibold text-white transition-colors hover:border-amber-400/50 hover:text-amber-300"
+              className="inline-flex items-center gap-1.5 rounded-full border border-white/15 bg-white/5 px-4 py-2 text-xs font-semibold text-white transition-colors hover:border-blue-500/50 hover:text-slate-200"
             >
               <span>Explorar todo el catálogo</span>
               <span aria-hidden="true">→</span>
@@ -103,7 +103,7 @@ export default function HomePage() {
 
           <div className="grid gap-6 lg:grid-cols-[1.05fr_0.95fr]">
             {/* Tarjeta Principal Gigante (Bento Lead) */}
-            <article className="group relative flex flex-col justify-between overflow-hidden rounded-3xl border border-white/12 bg-gradient-to-b from-[#181822] to-[#101016] p-6 shadow-[0_20px_50px_rgba(0,0,0,0.6)] transition-all duration-300 hover:border-amber-400/45 sm:p-8">
+            <article className="group relative flex flex-col justify-between overflow-hidden rounded-3xl border border-white/12 bg-gradient-to-b from-[#181822] to-[#101016] p-6 shadow-[0_20px_50px_rgba(0,0,0,0.6)] transition-all duration-300 hover:border-blue-500/45 sm:p-8">
               <div className="grid gap-6 sm:grid-cols-[180px_1fr] sm:items-center">
                 <Link href={`/titulo/${leadFeature.slug}`} className="block">
                   <GenerativeCover
@@ -119,10 +119,10 @@ export default function HomePage() {
                 </Link>
 
                 <div className="space-y-3">
-                  <span className="inline-block rounded-full bg-amber-400/15 px-3 py-1 font-mono text-[11px] font-bold tracking-wider text-amber-300 uppercase">
+                  <span className="inline-block rounded-full bg-blue-500/15 px-3 py-1 font-mono text-[11px] font-bold tracking-wider text-slate-200 uppercase">
                     Obra focal · {TITLE_KIND_LABELS[leadFeature.kind]}
                   </span>
-                  <h3 className="font-editorial text-2xl font-bold text-white transition-colors group-hover:text-amber-300 sm:text-3xl">
+                  <h3 className="font-editorial text-2xl font-bold text-white transition-colors group-hover:text-slate-200 sm:text-3xl">
                     <Link href={`/titulo/${leadFeature.slug}`}>
                       {leadFeature.title}
                     </Link>
@@ -147,7 +147,7 @@ export default function HomePage() {
                 />
                 <Link
                   href={`/titulo/${leadFeature.slug}`}
-                  className="text-xs font-bold tracking-wider text-amber-400 uppercase hover:text-amber-300"
+                  className="text-xs font-bold tracking-wider text-blue-400 uppercase hover:text-slate-200"
                 >
                   Abrir ficha →
                 </Link>
@@ -193,13 +193,13 @@ export default function HomePage() {
                   className="group flex items-center justify-between gap-4 py-3.5 transition-colors hover:bg-white/[0.02] px-2 rounded-xl"
                 >
                   <div className="flex min-w-0 items-center gap-3.5">
-                    <span className="font-mono text-lg font-bold text-amber-400/80">
+                    <span className="font-mono text-lg font-bold text-blue-400/80">
                       {String(index + 1).padStart(2, "0")}
                     </span>
                     <div className="min-w-0">
                       <Link
                         href={`/titulo/${item.slug}`}
-                        className="font-editorial block truncate text-lg font-bold text-white transition-colors group-hover:text-amber-300"
+                        className="font-editorial block truncate text-lg font-bold text-white transition-colors group-hover:text-slate-200"
                       >
                         {item.title}
                       </Link>
@@ -209,7 +209,7 @@ export default function HomePage() {
                     </div>
                   </div>
                   <div className="shrink-0 rounded-xl border border-white/10 bg-white/5 px-3 py-1.5 text-right">
-                    <p className="font-mono text-lg font-bold text-amber-300">
+                    <p className="font-mono text-lg font-bold text-slate-200">
                       {item.communityScore.toFixed(1)}
                     </p>
                     <p className="text-[10px] text-zinc-400">
@@ -226,7 +226,7 @@ export default function HomePage() {
             className="space-y-4"
           >
             <div>
-              <p className="font-mono text-[11px] font-bold tracking-[0.18em] text-amber-400 uppercase">
+              <p className="font-mono text-[11px] font-bold tracking-[0.18em] text-blue-400 uppercase">
                 Rutas curadas
               </p>
               <h2
@@ -244,7 +244,7 @@ export default function HomePage() {
                   key={collection.id}
                   className="rounded-3xl border border-white/10 bg-[#14141c] p-6 shadow-[var(--cinara-shadow-card)] transition-all hover:border-white/20"
                 >
-                  <p className="font-mono text-[11px] font-bold tracking-[0.14em] text-amber-400 uppercase">
+                  <p className="font-mono text-[11px] font-bold tracking-[0.14em] text-blue-400 uppercase">
                     {collection.origin}
                   </p>
                   <h3 className="font-editorial mt-1.5 text-xl font-bold text-white">
@@ -261,7 +261,7 @@ export default function HomePage() {
                       <li key={title.id}>
                         <Link
                           href={`/titulo/${title.slug}`}
-                          className="inline-flex min-h-9 items-center rounded-full border border-white/15 bg-white/5 px-3.5 py-1 text-xs font-semibold text-zinc-200 transition-colors hover:border-amber-400/50 hover:bg-amber-400/10 hover:text-amber-200"
+                          className="inline-flex min-h-9 items-center rounded-full border border-white/15 bg-white/5 px-3.5 py-1 text-xs font-semibold text-zinc-200 transition-colors hover:border-blue-500/50 hover:bg-blue-500/10 hover:text-slate-100"
                         >
                           {title.title}
                         </Link>
@@ -290,7 +290,7 @@ export default function HomePage() {
             </div>
             <Link
               href="/inicio"
-              className="text-sm font-semibold text-amber-400 underline-offset-4 hover:underline"
+              className="text-sm font-semibold text-blue-400 underline-offset-4 hover:underline"
             >
               Abrir feed Para ti →
             </Link>

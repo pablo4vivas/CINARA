@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { WriteReviewForm } from "@/components/titulo/WriteReviewForm";
+import { fetchReviews } from "@/lib/supabase/reviews";
 import { FeedPostCard } from "@/components/feed/FeedPostCard";
 import { AppShell } from "@/components/layout/AppShell";
 import { TitleDemoActions } from "@/components/titulo/TitleDemoActions";
@@ -127,7 +129,7 @@ export default async function TitleDetailPage({ params }: TitlePageProps) {
         </section>
 
         {/* Seguimiento y valoración demo */}
-        <TitleDemoActions titleName={title.title} />
+        <TitleDemoActions titleSlug={title.slug} titleName={title.title} />
 
         {/* Disponibilidad, reparto y relaciones */}
         <div className="grid gap-6 lg:grid-cols-2">
@@ -239,6 +241,7 @@ export default async function TitleDetailPage({ params }: TitlePageProps) {
           >
             Reseñas y debates sobre este título
           </h2>
+          <WriteReviewForm titleSlug={title.slug} />
           {relatedPosts.length === 0 ? (
             <StateNotice
               variant="empty"

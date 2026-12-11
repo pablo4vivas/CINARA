@@ -30,7 +30,7 @@ const COVER_PALETTES: Record<CoverPaletteKey, PaletteTheme> = {
   ciencia_ficcion_arena: {
     bg: "#1c140d",
     bgSecondary: "#332211",
-    glow: "rgba(245, 158, 11, 0.38)",
+    glow: "rgba(37, 99, 235, 0.38)",
     ink: "#fffbeb",
     accent: "#fcd34d",
     border: "rgba(252, 211, 77, 0.28)",

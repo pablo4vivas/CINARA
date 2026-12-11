@@ -94,7 +94,7 @@ export function AuthForm() {
           }}
           className={`min-h-10 rounded-full text-sm font-bold transition-all ${
             mode === "signup"
-              ? "bg-amber-400 text-zinc-950 shadow-[0_0_20px_rgba(251,191,36,0.25)]"
+              ? "bg-blue-600 text-white shadow-[0_0_20px_rgba(59, 130, 246,0.25)]"
               : "text-zinc-400 hover:text-white"
           }`}
         >
@@ -111,7 +111,7 @@ export function AuthForm() {
           }}
           className={`min-h-10 rounded-full text-sm font-bold transition-all ${
             mode === "login"
-              ? "bg-amber-400 text-zinc-950 shadow-[0_0_20px_rgba(251,191,36,0.25)]"
+              ? "bg-blue-600 text-white shadow-[0_0_20px_rgba(59, 130, 246,0.25)]"
               : "text-zinc-400 hover:text-white"
           }`}
         >
@@ -133,7 +133,7 @@ export function AuthForm() {
                 value={displayName}
                 onChange={(e) => setDisplayName(e.target.value)}
                 placeholder="Ej. Pablo Vivas"
-                className="mt-1.5 w-full rounded-xl border border-white/12 bg-white/[0.04] px-3.5 py-2.5 text-sm text-white placeholder:text-zinc-500 focus:border-amber-400"
+                className="mt-1.5 w-full rounded-xl border border-white/12 bg-white/[0.04] px-3.5 py-2.5 text-sm text-white placeholder:text-zinc-500 focus:border-blue-500"
               />
             </div>
 
@@ -148,7 +148,7 @@ export function AuthForm() {
                 value={username}
                 onChange={(e) => setUsername(e.target.value)}
                 placeholder="ej. pablovivas"
-                className="mt-1.5 w-full rounded-xl border border-white/12 bg-white/[0.04] px-3.5 py-2.5 text-sm text-white placeholder:text-zinc-500 focus:border-amber-400"
+                className="mt-1.5 w-full rounded-xl border border-white/12 bg-white/[0.04] px-3.5 py-2.5 text-sm text-white placeholder:text-zinc-500 focus:border-blue-500"
               />
             </div>
           </div>
@@ -166,7 +166,7 @@ export function AuthForm() {
             value={email}
             onChange={(e) => setEmail(e.target.value)}
             placeholder="tu@correo.com"
-            className="mt-1.5 w-full rounded-xl border border-white/12 bg-white/[0.04] px-3.5 py-2.5 text-sm text-white placeholder:text-zinc-500 focus:border-amber-400"
+            className="mt-1.5 w-full rounded-xl border border-white/12 bg-white/[0.04] px-3.5 py-2.5 text-sm text-white placeholder:text-zinc-500 focus:border-blue-500"
           />
         </div>
 
@@ -183,7 +183,7 @@ export function AuthForm() {
             value={password}
             onChange={(e) => setPassword(e.target.value)}
             placeholder="Mínimo 6 caracteres"
-            className="mt-1.5 w-full rounded-xl border border-white/12 bg-white/[0.04] px-3.5 py-2.5 text-sm text-white placeholder:text-zinc-500 focus:border-amber-400"
+            className="mt-1.5 w-full rounded-xl border border-white/12 bg-white/[0.04] px-3.5 py-2.5 text-sm text-white placeholder:text-zinc-500 focus:border-blue-500"
           />
         </div>
 
@@ -208,7 +208,7 @@ export function AuthForm() {
         <button
           type="submit"
           disabled={loading}
-          className="mt-2 inline-flex min-h-12 w-full items-center justify-center rounded-full bg-amber-400 px-6 py-3 text-sm font-bold text-zinc-950 shadow-[0_0_25px_rgba(251,191,36,0.3)] transition-all hover:bg-amber-300 disabled:opacity-60"
+          className="mt-2 inline-flex min-h-12 w-full items-center justify-center rounded-full bg-blue-600 px-6 py-3 text-sm font-bold text-white shadow-[0_0_25px_rgba(59, 130, 246,0.3)] transition-all hover:bg-amber-300 disabled:opacity-60"
         >
           {loading
             ? "Conectando..."

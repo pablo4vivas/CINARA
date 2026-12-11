@@ -23,26 +23,26 @@
   --cinara-ink-primary: #f4f4f6;
   --cinara-ink-secondary: #b4b4c0;
   --cinara-ink-muted: #8b8b99;
-  --cinara-ink-on-accent: #09090b;
+  --cinara-ink-on-accent: #f8fafc;
 
   /* Acentos cinematográficos vibrantes */
-  --cinara-accent-primary: #f59e0b;
-  --cinara-accent-primary-hover: #fbbf24;
-  --cinara-accent-secondary: #38bdf8;
-  --cinara-accent-ochre: #fb923c;
+  --cinara-accent-primary: #2563eb;
+  --cinara-accent-primary-hover: #3b82f6;
+  --cinara-accent-secondary: #94a3b8;
+  --cinara-accent-ochre: #64748b;
 
   /* Estados semánticos sobre oscuro */
   --cinara-status-success: #34d399;
   --cinara-status-success-bg: rgba(16, 185, 129, 0.14);
   --cinara-status-warning: #fbbf24;
-  --cinara-status-warning-bg: rgba(245, 158, 11, 0.14);
+  --cinara-status-warning-bg: rgba(37, 99, 235, 0.14);
   --cinara-status-danger: #fb7185;
   --cinara-status-danger-bg: rgba(244, 63, 94, 0.14);
   --cinara-status-info: #38bdf8;
   --cinara-status-info-bg: rgba(56, 189, 248, 0.14);
 
   /* Foco visible WCAG 2.2 AA */
-  --cinara-focus-ring: #fbbf24;
+  --cinara-focus-ring: #60a5fa;
   --cinara-focus-offset: 2px;
 
   /* Tipografía moderna y cinematográfica */
@@ -56,5 +56,5 @@
   --cinara-radius-pill: 9999px;
 
   --cinara-shadow-card: 0 4px 20px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.06);
-  --cinara-shadow-elevated: 0 12px 40px rgba(0, 0, 0, 0.65), 0 0 24px rgba(245, 158, 11, 0.08);
+  --cinara-shadow-elevated: 0 12px 40px rgba(0, 0, 0, 0.65), 0 0 24px rgba(37, 99, 235, 0.16);
 }
