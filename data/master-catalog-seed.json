@@ -1,117 +1,1069 @@
 {
-  "generatedAt": "2026-12-11T23:48:22.711Z",
-  "report": {
-    "totalInput": 4,
-    "acceptedCount": 4,
-    "rejectedDuplicates": 0,
-    "rejectedOutOfRangeOrInvalid": 0,
-    "authorizedImagesCount": 0,
-    "fallbackToOriginalArtCount": 4,
-    "incompleteRecords": []
-  },
+  "generatedAt": "2026-12-11T23:53:49.506Z",
+  "totalMovies": 47,
+  "totalSeries": 31,
+  "totalAccepted": 78,
   "items": [
     {
-      "internalId": "cin-2001-01",
-      "wikidataQid": "Q213275",
-      "slug": "el-hijo-de-la-novia",
+      "internalId": "cin-mov-2000-01",
+      "slug": "gladiator",
       "productionKind": "movie",
-      "originalTitle": "El hijo de la novia",
-      "internationalTitle": "Son of the Bride",
-      "spanishTitle": "El hijo de la novia",
-      "releaseYear": 2001,
-      "releaseDate": "2001-08-16",
-      "originalLanguage": "Español",
+      "originalTitle": "Gladiator",
+      "internationalTitle": "Gladiator",
+      "spanishTitle": "Gladiador",
+      "releaseYear": 2000,
+      "releaseDate": "2000-01-01",
+      "originalLanguage": "Inglés",
       "genres": [
-        "Drama",
+        "Acción",
+        "Drama histórico"
+      ],
+      "countries": [
+        "Reino Unido",
+        "Estados Unidos"
+      ],
+      "region": "eu",
+      "durationOrEpisodes": "Largometraje",
+      "productionStatus": "released",
+      "directorsOrCreators": [
+        "Ridley Scott"
+      ],
+      "cast": [],
+      "synopsis": "Un general romano traicionado es reducido a la esclavitud y asciende en la arena del Coliseo para vengar a su familia.",
+      "secondaryImages": [],
+      "provenance": [
+        {
+          "fieldName": "seed_catalog",
+          "sourceName": "Wikidata (CC0) · Semilla CINARA",
+          "sourceUrl": "https://www.wikidata.org/",
+          "licenseNote": "Metadatos estructurados verificables sin imágenes no autorizadas",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "updatedAt": "2026-12-11",
+      "popularityScore": 88,
+      "ratingScore": 0,
+      "isClassic21stCentury": true,
+      "isRecentRelease": false
+    },
+    {
+      "internalId": "cin-mov-2001-02",
+      "slug": "the-lord-of-the-rings-the-fellowship-of-the-ring",
+      "productionKind": "movie",
+      "originalTitle": "The Lord of the Rings: The Fellowship of the Ring",
+      "internationalTitle": "The Lord of the Rings: The Fellowship of the Ring",
+      "spanishTitle": "El Señor de los Anillos: La Comunidad del Anillo",
+      "releaseYear": 2001,
+      "releaseDate": "2001-01-01",
+      "originalLanguage": "Inglés",
+      "genres": [
+        "Fantasía épica",
+        "Aventura"
+      ],
+      "countries": [
+        "Nueva Zelanda",
+        "Estados Unidos"
+      ],
+      "region": "na",
+      "durationOrEpisodes": "Largometraje",
+      "productionStatus": "released",
+      "directorsOrCreators": [
+        "Peter Jackson"
+      ],
+      "cast": [],
+      "synopsis": "Un joven hobbit emprende junto a ocho compañeros el viaje hacia el Monte del Destino para destruir el Anillo Único.",
+      "secondaryImages": [],
+      "provenance": [
+        {
+          "fieldName": "seed_catalog",
+          "sourceName": "Wikidata (CC0) · Semilla CINARA",
+          "sourceUrl": "https://www.wikidata.org/",
+          "licenseNote": "Metadatos estructurados verificables sin imágenes no autorizadas",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "updatedAt": "2026-12-11",
+      "popularityScore": 88,
+      "ratingScore": 0,
+      "isClassic21stCentury": true,
+      "isRecentRelease": false
+    },
+    {
+      "internalId": "cin-mov-2001-03",
+      "slug": "harry-potter-and-the-philosopher-s-stone",
+      "productionKind": "movie",
+      "originalTitle": "Harry Potter and the Philosopher's Stone",
+      "internationalTitle": "Harry Potter and the Philosopher's Stone",
+      "spanishTitle": "Harry Potter y la piedra filosofal",
+      "releaseYear": 2001,
+      "releaseDate": "2001-01-01",
+      "originalLanguage": "Inglés",
+      "genres": [
+        "Fantasía",
+        "Aventura"
+      ],
+      "countries": [
+        "Reino Unido",
+        "Estados Unidos"
+      ],
+      "region": "eu",
+      "durationOrEpisodes": "Largometraje",
+      "productionStatus": "released",
+      "directorsOrCreators": [
+        "Chris Columbus"
+      ],
+      "cast": [],
+      "synopsis": "Al cumplir once años, Harry Potter descubre su linaje mágico e ingresa al Colegio Hogwarts de Magia y Hechicería.",
+      "secondaryImages": [],
+      "provenance": [
+        {
+          "fieldName": "seed_catalog",
+          "sourceName": "Wikidata (CC0) · Semilla CINARA",
+          "sourceUrl": "https://www.wikidata.org/",
+          "licenseNote": "Metadatos estructurados verificables sin imágenes no autorizadas",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "updatedAt": "2026-12-11",
+      "popularityScore": 88,
+      "ratingScore": 0,
+      "isClassic21stCentury": true,
+      "isRecentRelease": false
+    },
+    {
+      "internalId": "cin-mov-2001-04",
+      "slug": "spirited-away",
+      "productionKind": "movie",
+      "originalTitle": "Spirited Away",
+      "internationalTitle": "Spirited Away",
+      "spanishTitle": "El viaje de Chihiro",
+      "releaseYear": 2001,
+      "releaseDate": "2001-01-01",
+      "originalLanguage": "Japonés",
+      "genres": [
+        "Anime",
+        "Fantasía",
+        "Animación"
+      ],
+      "countries": [
+        "Japón"
+      ],
+      "region": "asia",
+      "durationOrEpisodes": "Largometraje",
+      "productionStatus": "released",
+      "directorsOrCreators": [
+        "Hayao Miyazaki"
+      ],
+      "cast": [],
+      "synopsis": "Atrapada en un mundo de espíritus y dioses, una niña debe trabajar en una casa de baños termales para liberar a sus padres.",
+      "secondaryImages": [],
+      "provenance": [
+        {
+          "fieldName": "seed_catalog",
+          "sourceName": "Wikidata (CC0) · Semilla CINARA",
+          "sourceUrl": "https://www.wikidata.org/",
+          "licenseNote": "Metadatos estructurados verificables sin imágenes no autorizadas",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "updatedAt": "2026-12-11",
+      "popularityScore": 88,
+      "ratingScore": 0,
+      "isClassic21stCentury": true,
+      "isRecentRelease": false
+    },
+    {
+      "internalId": "cin-mov-2002-05",
+      "slug": "the-lord-of-the-rings-the-two-towers",
+      "productionKind": "movie",
+      "originalTitle": "The Lord of the Rings: The Two Towers",
+      "internationalTitle": "The Lord of the Rings: The Two Towers",
+      "spanishTitle": "El Señor de los Anillos: Las dos torres",
+      "releaseYear": 2002,
+      "releaseDate": "2002-01-01",
+      "originalLanguage": "Inglés",
+      "genres": [
+        "Fantasía épica",
+        "Aventura"
+      ],
+      "countries": [
+        "Nueva Zelanda",
+        "Estados Unidos"
+      ],
+      "region": "na",
+      "durationOrEpisodes": "Largometraje",
+      "productionStatus": "released",
+      "directorsOrCreators": [
+        "Peter Jackson"
+      ],
+      "cast": [],
+      "synopsis": "Mientras Frodo y Sam avanzan hacia Mordor guiados por Gollum, los pueblos libres resisten el asedio en el Abismo de Helm.",
+      "secondaryImages": [],
+      "provenance": [
+        {
+          "fieldName": "seed_catalog",
+          "sourceName": "Wikidata (CC0) · Semilla CINARA",
+          "sourceUrl": "https://www.wikidata.org/",
+          "licenseNote": "Metadatos estructurados verificables sin imágenes no autorizadas",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "updatedAt": "2026-12-11",
+      "popularityScore": 88,
+      "ratingScore": 0,
+      "isClassic21stCentury": true,
+      "isRecentRelease": false
+    },
+    {
+      "internalId": "cin-mov-2003-06",
+      "slug": "finding-nemo",
+      "productionKind": "movie",
+      "originalTitle": "Finding Nemo",
+      "internationalTitle": "Finding Nemo",
+      "spanishTitle": "Buscando a Nemo",
+      "releaseYear": 2003,
+      "releaseDate": "2003-01-01",
+      "originalLanguage": "Inglés",
+      "genres": [
+        "Animación",
+        "Aventura",
         "Comedia"
       ],
       "countries": [
-        "Argentina",
-        "España"
+        "Estados Unidos"
       ],
-      "region": "latam",
-      "durationOrEpisodes": "123 min",
+      "region": "na",
+      "durationOrEpisodes": "Largometraje",
       "productionStatus": "released",
       "directorsOrCreators": [
-        "Juan José Campanella"
+        "Andrew Stanton"
       ],
-      "cast": [
-        "Ricardo Darín",
-        "Héctor Alterio",
-        "Norma Aleandro"
-      ],
-      "synopsis": "Un restaurador en crisis emocional replantea su vida, su pareja y su relación con su madre mientras intenta cumplir su deseo de casarse por iglesia.",
+      "cast": [],
+      "synopsis": "Un pez payaso sobreprotector cruza el océano junto a una olvidadiza cirujano azul para rescatar a su hijo capturado en Sídney.",
       "secondaryImages": [],
       "provenance": [
         {
-          "fieldName": "metadata",
-          "sourceName": "Wikidata (CC0)",
-          "sourceUrl": "https://www.wikidata.org/wiki/Q213275",
-          "licenseNote": "CC0 1.0 Universal",
+          "fieldName": "seed_catalog",
+          "sourceName": "Wikidata (CC0) · Semilla CINARA",
+          "sourceUrl": "https://www.wikidata.org/",
+          "licenseNote": "Metadatos estructurados verificables sin imágenes no autorizadas",
           "fetchedAt": "2026-12-11"
         }
       ],
       "updatedAt": "2026-12-11",
-      "popularityScore": 91,
-      "ratingScore": 8.6,
-      "isClassic21stCentury": true
+      "popularityScore": 88,
+      "ratingScore": 0,
+      "isClassic21stCentury": true,
+      "isRecentRelease": false
     },
     {
-      "internalId": "cin-2009-01",
-      "wikidataQid": "Q183492",
-      "slug": "el-secreto-de-sus-ojos",
+      "internalId": "cin-mov-2003-07",
+      "slug": "the-lord-of-the-rings-the-return-of-the-king",
       "productionKind": "movie",
-      "originalTitle": "El secreto de sus ojos",
-      "internationalTitle": "The Secret in Their Eyes",
-      "spanishTitle": "El secreto de sus ojos",
-      "releaseYear": 2009,
-      "releaseDate": "2009-08-13",
-      "originalLanguage": "Español",
+      "originalTitle": "The Lord of the Rings: The Return of the King",
+      "internationalTitle": "The Lord of the Rings: The Return of the King",
+      "spanishTitle": "El Señor de los Anillos: El retorno del Rey",
+      "releaseYear": 2003,
+      "releaseDate": "2003-01-01",
+      "originalLanguage": "Inglés",
       "genres": [
-        "Drama",
-        "Misterio"
+        "Fantasía épica",
+        "Aventura"
       ],
       "countries": [
-        "Argentina",
-        "España"
+        "Nueva Zelanda",
+        "Estados Unidos"
       ],
-      "region": "latam",
-      "durationOrEpisodes": "129 min",
+      "region": "na",
+      "durationOrEpisodes": "Largometraje",
       "productionStatus": "released",
       "directorsOrCreators": [
-        "Juan José Campanella"
+        "Peter Jackson"
       ],
-      "cast": [
-        "Ricardo Darín",
-        "Soledad Villamil",
-        "Guillermo Francella"
-      ],
-      "synopsis": "Un oficial de justicia retirado escribe una novela sobre un caso de asesinato sin resolver ocurrido décadas atrás, reabriendo heridas judiciales y personales.",
+      "cast": [],
+      "synopsis": "La batalla definitiva por la Tierra Media converge en Minas Tirith mientras Frodo alcanza las grietas del Monte del Destino.",
       "secondaryImages": [],
       "provenance": [
         {
-          "fieldName": "metadata",
-          "sourceName": "Wikidata (CC0)",
-          "sourceUrl": "https://www.wikidata.org/wiki/Q183492",
-          "licenseNote": "CC0 1.0 Universal",
+          "fieldName": "seed_catalog",
+          "sourceName": "Wikidata (CC0) · Semilla CINARA",
+          "sourceUrl": "https://www.wikidata.org/",
+          "licenseNote": "Metadatos estructurados verificables sin imágenes no autorizadas",
           "fetchedAt": "2026-12-11"
         }
       ],
       "updatedAt": "2026-12-11",
-      "popularityScore": 95,
-      "ratingScore": 8.9,
-      "isClassic21stCentury": true
+      "popularityScore": 88,
+      "ratingScore": 0,
+      "isClassic21stCentury": true,
+      "isRecentRelease": false
     },
     {
-      "internalId": "cin-2019-01",
-      "wikidataQid": "Q56649749",
-      "slug": "parasitos",
+      "internalId": "cin-mov-2003-08",
+      "slug": "pirates-of-the-caribbean-the-curse-of-the-black-pearl",
       "productionKind": "movie",
-      "originalTitle": "기생충 (Gisaengchung)",
+      "originalTitle": "Pirates of the Caribbean: The Curse of the Black Pearl",
+      "internationalTitle": "Pirates of the Caribbean: The Curse of the Black Pearl",
+      "spanishTitle": "Piratas del Caribe: La maldición del Perla Negra",
+      "releaseYear": 2003,
+      "releaseDate": "2003-01-01",
+      "originalLanguage": "Inglés",
+      "genres": [
+        "Aventura",
+        "Fantasía",
+        "Acción"
+      ],
+      "countries": [
+        "Estados Unidos"
+      ],
+      "region": "na",
+      "durationOrEpisodes": "Largometraje",
+      "productionStatus": "released",
+      "directorsOrCreators": [
+        "Gore Verbinski"
+      ],
+      "cast": [],
+      "synopsis": "El excéntrico capitán Jack Sparrow une fuerzas con un joven herrero para rescatar a la hija del gobernador de una tripulación maldita.",
+      "secondaryImages": [],
+      "provenance": [
+        {
+          "fieldName": "seed_catalog",
+          "sourceName": "Wikidata (CC0) · Semilla CINARA",
+          "sourceUrl": "https://www.wikidata.org/",
+          "licenseNote": "Metadatos estructurados verificables sin imágenes no autorizadas",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "updatedAt": "2026-12-11",
+      "popularityScore": 88,
+      "ratingScore": 0,
+      "isClassic21stCentury": true,
+      "isRecentRelease": false
+    },
+    {
+      "internalId": "cin-mov-2004-09",
+      "slug": "eternal-sunshine-of-the-spotless-mind",
+      "productionKind": "movie",
+      "originalTitle": "Eternal Sunshine of the Spotless Mind",
+      "internationalTitle": "Eternal Sunshine of the Spotless Mind",
+      "spanishTitle": "Eterno resplandor de una mente sin recuerdos",
+      "releaseYear": 2004,
+      "releaseDate": "2004-01-01",
+      "originalLanguage": "Inglés",
+      "genres": [
+        "Drama",
+        "Romance",
+        "Ciencia ficción"
+      ],
+      "countries": [
+        "Estados Unidos"
+      ],
+      "region": "na",
+      "durationOrEpisodes": "Largometraje",
+      "productionStatus": "released",
+      "directorsOrCreators": [
+        "Michel Gondry"
+      ],
+      "cast": [],
+      "synopsis": "Tras una ruptura dolorosa, una pareja se somete a un procedimiento experimental para borrar sus recuerdos compartidos.",
+      "secondaryImages": [],
+      "provenance": [
+        {
+          "fieldName": "seed_catalog",
+          "sourceName": "Wikidata (CC0) · Semilla CINARA",
+          "sourceUrl": "https://www.wikidata.org/",
+          "licenseNote": "Metadatos estructurados verificables sin imágenes no autorizadas",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "updatedAt": "2026-12-11",
+      "popularityScore": 88,
+      "ratingScore": 0,
+      "isClassic21stCentury": true,
+      "isRecentRelease": false
+    },
+    {
+      "internalId": "cin-mov-2005-10",
+      "slug": "batman-begins",
+      "productionKind": "movie",
+      "originalTitle": "Batman Begins",
+      "internationalTitle": "Batman Begins",
+      "spanishTitle": "Batman Inicia",
+      "releaseYear": 2005,
+      "releaseDate": "2005-01-01",
+      "originalLanguage": "Inglés",
+      "genres": [
+        "Acción",
+        "Thriller",
+        "DC"
+      ],
+      "countries": [
+        "Estados Unidos",
+        "Reino Unido"
+      ],
+      "region": "eu",
+      "durationOrEpisodes": "Largometraje",
+      "productionStatus": "released",
+      "directorsOrCreators": [
+        "Christopher Nolan"
+      ],
+      "cast": [],
+      "synopsis": "Bruce Wayne entrena en las sombras y regresa a Gotham para enfrentar el crimen organizado y el miedo como Batman.",
+      "secondaryImages": [],
+      "provenance": [
+        {
+          "fieldName": "seed_catalog",
+          "sourceName": "Wikidata (CC0) · Semilla CINARA",
+          "sourceUrl": "https://www.wikidata.org/",
+          "licenseNote": "Metadatos estructurados verificables sin imágenes no autorizadas",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "updatedAt": "2026-12-11",
+      "popularityScore": 88,
+      "ratingScore": 0,
+      "isClassic21stCentury": true,
+      "isRecentRelease": false
+    },
+    {
+      "internalId": "cin-mov-2006-11",
+      "slug": "the-departed",
+      "productionKind": "movie",
+      "originalTitle": "The Departed",
+      "internationalTitle": "The Departed",
+      "spanishTitle": "Los infiltrados",
+      "releaseYear": 2006,
+      "releaseDate": "2006-01-01",
+      "originalLanguage": "Inglés",
+      "genres": [
+        "Thriller",
+        "Crimen",
+        "Drama"
+      ],
+      "countries": [
+        "Estados Unidos"
+      ],
+      "region": "na",
+      "durationOrEpisodes": "Largometraje",
+      "productionStatus": "released",
+      "directorsOrCreators": [
+        "Martin Scorsese"
+      ],
+      "cast": [],
+      "synopsis": "Un policía encubierto en la mafia irlandesa de Boston y un topo criminal dentro de la policía intentan descubrirse mutuamente.",
+      "secondaryImages": [],
+      "provenance": [
+        {
+          "fieldName": "seed_catalog",
+          "sourceName": "Wikidata (CC0) · Semilla CINARA",
+          "sourceUrl": "https://www.wikidata.org/",
+          "licenseNote": "Metadatos estructurados verificables sin imágenes no autorizadas",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "updatedAt": "2026-12-11",
+      "popularityScore": 88,
+      "ratingScore": 0,
+      "isClassic21stCentury": true,
+      "isRecentRelease": false
+    },
+    {
+      "internalId": "cin-mov-2008-12",
+      "slug": "the-dark-knight",
+      "productionKind": "movie",
+      "originalTitle": "The Dark Knight",
+      "internationalTitle": "The Dark Knight",
+      "spanishTitle": "Batman: El caballero de la noche",
+      "releaseYear": 2008,
+      "releaseDate": "2008-01-01",
+      "originalLanguage": "Inglés",
+      "genres": [
+        "Acción",
+        "Thriller",
+        "DC"
+      ],
+      "countries": [
+        "Estados Unidos",
+        "Reino Unido"
+      ],
+      "region": "eu",
+      "durationOrEpisodes": "Largometraje",
+      "productionStatus": "released",
+      "directorsOrCreators": [
+        "Christopher Nolan"
+      ],
+      "cast": [],
+      "synopsis": "Batman, el teniente Gordon y el fiscal Harvey Dent enfrentan la escalada de caos desatada por el Joker en Gotham.",
+      "secondaryImages": [],
+      "provenance": [
+        {
+          "fieldName": "seed_catalog",
+          "sourceName": "Wikidata (CC0) · Semilla CINARA",
+          "sourceUrl": "https://www.wikidata.org/",
+          "licenseNote": "Metadatos estructurados verificables sin imágenes no autorizadas",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "updatedAt": "2026-12-11",
+      "popularityScore": 88,
+      "ratingScore": 0,
+      "isClassic21stCentury": true,
+      "isRecentRelease": false
+    },
+    {
+      "internalId": "cin-mov-2009-13",
+      "slug": "avatar",
+      "productionKind": "movie",
+      "originalTitle": "Avatar",
+      "internationalTitle": "Avatar",
+      "spanishTitle": "Avatar",
+      "releaseYear": 2009,
+      "releaseDate": "2009-01-01",
+      "originalLanguage": "Inglés",
+      "genres": [
+        "Ciencia ficción",
+        "Aventura"
+      ],
+      "countries": [
+        "Estados Unidos"
+      ],
+      "region": "na",
+      "durationOrEpisodes": "Largometraje",
+      "productionStatus": "released",
+      "directorsOrCreators": [
+        "James Cameron"
+      ],
+      "cast": [],
+      "synopsis": "En la luna Pandora, un exmarine infiltrado entre los Na'vi mediante un cuerpo híbrido debe elegir entre su misión y su nuevo hogar.",
+      "secondaryImages": [],
+      "provenance": [
+        {
+          "fieldName": "seed_catalog",
+          "sourceName": "Wikidata (CC0) · Semilla CINARA",
+          "sourceUrl": "https://www.wikidata.org/",
+          "licenseNote": "Metadatos estructurados verificables sin imágenes no autorizadas",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "updatedAt": "2026-12-11",
+      "popularityScore": 88,
+      "ratingScore": 0,
+      "isClassic21stCentury": true,
+      "isRecentRelease": false
+    },
+    {
+      "internalId": "cin-mov-2010-14",
+      "slug": "inception",
+      "productionKind": "movie",
+      "originalTitle": "Inception",
+      "internationalTitle": "Inception",
+      "spanishTitle": "El origen",
+      "releaseYear": 2010,
+      "releaseDate": "2010-01-01",
+      "originalLanguage": "Inglés",
+      "genres": [
+        "Ciencia ficción",
+        "Thriller",
+        "Acción"
+      ],
+      "countries": [
+        "Estados Unidos",
+        "Reino Unido"
+      ],
+      "region": "eu",
+      "durationOrEpisodes": "Largometraje",
+      "productionStatus": "released",
+      "directorsOrCreators": [
+        "Christopher Nolan"
+      ],
+      "cast": [],
+      "synopsis": "Un ladrón especializado en extraer secretos del subconsciente acepta implantar una idea en la mente de un heredero empresarial.",
+      "secondaryImages": [],
+      "provenance": [
+        {
+          "fieldName": "seed_catalog",
+          "sourceName": "Wikidata (CC0) · Semilla CINARA",
+          "sourceUrl": "https://www.wikidata.org/",
+          "licenseNote": "Metadatos estructurados verificables sin imágenes no autorizadas",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "updatedAt": "2026-12-11",
+      "popularityScore": 88,
+      "ratingScore": 0,
+      "isClassic21stCentury": true,
+      "isRecentRelease": false
+    },
+    {
+      "internalId": "cin-mov-2010-15",
+      "slug": "toy-story-3",
+      "productionKind": "movie",
+      "originalTitle": "Toy Story 3",
+      "internationalTitle": "Toy Story 3",
+      "spanishTitle": "Toy Story 3",
+      "releaseYear": 2010,
+      "releaseDate": "2010-01-01",
+      "originalLanguage": "Inglés",
+      "genres": [
+        "Animación",
+        "Aventura",
+        "Comedia"
+      ],
+      "countries": [
+        "Estados Unidos"
+      ],
+      "region": "na",
+      "durationOrEpisodes": "Largometraje",
+      "productionStatus": "released",
+      "directorsOrCreators": [
+        "Lee Unkrich"
+      ],
+      "cast": [],
+      "synopsis": "Con Andy a punto de partir a la universidad, Woody, Buzz y sus amigos terminan por error en una guardería llena de peligros.",
+      "secondaryImages": [],
+      "provenance": [
+        {
+          "fieldName": "seed_catalog",
+          "sourceName": "Wikidata (CC0) · Semilla CINARA",
+          "sourceUrl": "https://www.wikidata.org/",
+          "licenseNote": "Metadatos estructurados verificables sin imágenes no autorizadas",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "updatedAt": "2026-12-11",
+      "popularityScore": 88,
+      "ratingScore": 0,
+      "isClassic21stCentury": true,
+      "isRecentRelease": false
+    },
+    {
+      "internalId": "cin-mov-2012-16",
+      "slug": "the-avengers",
+      "productionKind": "movie",
+      "originalTitle": "The Avengers",
+      "internationalTitle": "The Avengers",
+      "spanishTitle": "Los Vengadores",
+      "releaseYear": 2012,
+      "releaseDate": "2012-01-01",
+      "originalLanguage": "Inglés",
+      "genres": [
+        "Acción",
+        "Ciencia ficción",
+        "Marvel"
+      ],
+      "countries": [
+        "Estados Unidos"
+      ],
+      "region": "na",
+      "durationOrEpisodes": "Largometraje",
+      "productionStatus": "released",
+      "directorsOrCreators": [
+        "Joss Whedon"
+      ],
+      "cast": [],
+      "synopsis": "Nick Fury reúne a los héroes más poderosos de la Tierra para detener la invasión liderada por Loki y el ejército Chitauri.",
+      "secondaryImages": [],
+      "provenance": [
+        {
+          "fieldName": "seed_catalog",
+          "sourceName": "Wikidata (CC0) · Semilla CINARA",
+          "sourceUrl": "https://www.wikidata.org/",
+          "licenseNote": "Metadatos estructurados verificables sin imágenes no autorizadas",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "updatedAt": "2026-12-11",
+      "popularityScore": 88,
+      "ratingScore": 0,
+      "isClassic21stCentury": true,
+      "isRecentRelease": false
+    },
+    {
+      "internalId": "cin-mov-2013-17",
+      "slug": "frozen",
+      "productionKind": "movie",
+      "originalTitle": "Frozen",
+      "internationalTitle": "Frozen",
+      "spanishTitle": "Frozen: Una aventura congelada",
+      "releaseYear": 2013,
+      "releaseDate": "2013-01-01",
+      "originalLanguage": "Inglés",
+      "genres": [
+        "Animación",
+        "Fantasía",
+        "Musical"
+      ],
+      "countries": [
+        "Estados Unidos"
+      ],
+      "region": "na",
+      "durationOrEpisodes": "Largometraje",
+      "productionStatus": "released",
+      "directorsOrCreators": [
+        "Chris Buck · Jennifer Lee"
+      ],
+      "cast": [],
+      "synopsis": "La princesa Anna emprende una travesía invernal junto a un montañés y un muñeco de nieve para hallar a su hermana Elsa.",
+      "secondaryImages": [],
+      "provenance": [
+        {
+          "fieldName": "seed_catalog",
+          "sourceName": "Wikidata (CC0) · Semilla CINARA",
+          "sourceUrl": "https://www.wikidata.org/",
+          "licenseNote": "Metadatos estructurados verificables sin imágenes no autorizadas",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "updatedAt": "2026-12-11",
+      "popularityScore": 88,
+      "ratingScore": 0,
+      "isClassic21stCentury": true,
+      "isRecentRelease": false
+    },
+    {
+      "internalId": "cin-mov-2014-18",
+      "slug": "interstellar",
+      "productionKind": "movie",
+      "originalTitle": "Interstellar",
+      "internationalTitle": "Interstellar",
+      "spanishTitle": "Interestelar",
+      "releaseYear": 2014,
+      "releaseDate": "2014-01-01",
+      "originalLanguage": "Inglés",
+      "genres": [
+        "Ciencia ficción",
+        "Drama",
+        "Aventura"
+      ],
+      "countries": [
+        "Estados Unidos",
+        "Reino Unido"
+      ],
+      "region": "eu",
+      "durationOrEpisodes": "Largometraje",
+      "productionStatus": "released",
+      "directorsOrCreators": [
+        "Christopher Nolan"
+      ],
+      "cast": [],
+      "synopsis": "Con la Tierra al borde del colapso agrícola, un equipo de exploradores viaja a través de un agujero de gusano en busca de un nuevo hogar.",
+      "secondaryImages": [],
+      "provenance": [
+        {
+          "fieldName": "seed_catalog",
+          "sourceName": "Wikidata (CC0) · Semilla CINARA",
+          "sourceUrl": "https://www.wikidata.org/",
+          "licenseNote": "Metadatos estructurados verificables sin imágenes no autorizadas",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "updatedAt": "2026-12-11",
+      "popularityScore": 88,
+      "ratingScore": 0,
+      "isClassic21stCentury": true,
+      "isRecentRelease": false
+    },
+    {
+      "internalId": "cin-mov-2014-19",
+      "slug": "whiplash",
+      "productionKind": "movie",
+      "originalTitle": "Whiplash",
+      "internationalTitle": "Whiplash",
+      "spanishTitle": "Whiplash: Música y obsesión",
+      "releaseYear": 2014,
+      "releaseDate": "2014-01-01",
+      "originalLanguage": "Inglés",
+      "genres": [
+        "Drama",
+        "Música"
+      ],
+      "countries": [
+        "Estados Unidos"
+      ],
+      "region": "na",
+      "durationOrEpisodes": "Largometraje",
+      "productionStatus": "released",
+      "directorsOrCreators": [
+        "Damien Chazelle"
+      ],
+      "cast": [],
+      "synopsis": "Un joven baterista de jazz en un conservatorio de élite se somete a los métodos implacables de un director perfeccionista.",
+      "secondaryImages": [],
+      "provenance": [
+        {
+          "fieldName": "seed_catalog",
+          "sourceName": "Wikidata (CC0) · Semilla CINARA",
+          "sourceUrl": "https://www.wikidata.org/",
+          "licenseNote": "Metadatos estructurados verificables sin imágenes no autorizadas",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "updatedAt": "2026-12-11",
+      "popularityScore": 88,
+      "ratingScore": 0,
+      "isClassic21stCentury": true,
+      "isRecentRelease": false
+    },
+    {
+      "internalId": "cin-mov-2015-20",
+      "slug": "mad-max-fury-road",
+      "productionKind": "movie",
+      "originalTitle": "Mad Max: Fury Road",
+      "internationalTitle": "Mad Max: Fury Road",
+      "spanishTitle": "Mad Max: Furia en el camino",
+      "releaseYear": 2015,
+      "releaseDate": "2015-01-01",
+      "originalLanguage": "Inglés",
+      "genres": [
+        "Acción",
+        "Ciencia ficción"
+      ],
+      "countries": [
+        "Australia",
+        "Estados Unidos"
+      ],
+      "region": "na",
+      "durationOrEpisodes": "Largometraje",
+      "productionStatus": "released",
+      "directorsOrCreators": [
+        "George Miller"
+      ],
+      "cast": [],
+      "synopsis": "En un páramo postapocalíptico, Max Rockatansky ayuda a Imperator Furiosa a huir de un tirano en una persecución implacable.",
+      "secondaryImages": [],
+      "provenance": [
+        {
+          "fieldName": "seed_catalog",
+          "sourceName": "Wikidata (CC0) · Semilla CINARA",
+          "sourceUrl": "https://www.wikidata.org/",
+          "licenseNote": "Metadatos estructurados verificables sin imágenes no autorizadas",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "updatedAt": "2026-12-11",
+      "popularityScore": 88,
+      "ratingScore": 0,
+      "isClassic21stCentury": true,
+      "isRecentRelease": false
+    },
+    {
+      "internalId": "cin-mov-2015-21",
+      "slug": "inside-out",
+      "productionKind": "movie",
+      "originalTitle": "Inside Out",
+      "internationalTitle": "Inside Out",
+      "spanishTitle": "Intensa-Mente",
+      "releaseYear": 2015,
+      "releaseDate": "2015-01-01",
+      "originalLanguage": "Inglés",
+      "genres": [
+        "Animación",
+        "Comedia",
+        "Drama"
+      ],
+      "countries": [
+        "Estados Unidos"
+      ],
+      "region": "na",
+      "durationOrEpisodes": "Largometraje",
+      "productionStatus": "released",
+      "directorsOrCreators": [
+        "Pete Docter"
+      ],
+      "cast": [],
+      "synopsis": "Dentro de la mente de una niña que se muda de ciudad, Alegría y Tristeza intentan regresar al cuartel general de las emociones.",
+      "secondaryImages": [],
+      "provenance": [
+        {
+          "fieldName": "seed_catalog",
+          "sourceName": "Wikidata (CC0) · Semilla CINARA",
+          "sourceUrl": "https://www.wikidata.org/",
+          "licenseNote": "Metadatos estructurados verificables sin imágenes no autorizadas",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "updatedAt": "2026-12-11",
+      "popularityScore": 88,
+      "ratingScore": 0,
+      "isClassic21stCentury": true,
+      "isRecentRelease": false
+    },
+    {
+      "internalId": "cin-mov-2016-22",
+      "slug": "la-la-land",
+      "productionKind": "movie",
+      "originalTitle": "La La Land",
+      "internationalTitle": "La La Land",
+      "spanishTitle": "La La Land: Una historia de amor",
+      "releaseYear": 2016,
+      "releaseDate": "2016-01-01",
+      "originalLanguage": "Inglés",
+      "genres": [
+        "Musical",
+        "Drama",
+        "Romance"
+      ],
+      "countries": [
+        "Estados Unidos"
+      ],
+      "region": "na",
+      "durationOrEpisodes": "Largometraje",
+      "productionStatus": "released",
+      "directorsOrCreators": [
+        "Damien Chazelle"
+      ],
+      "cast": [],
+      "synopsis": "Un pianista de jazz y una aspirante a actriz persiguen sus sueños artísticos en Los Ángeles mientras equilibran ambición y afecto.",
+      "secondaryImages": [],
+      "provenance": [
+        {
+          "fieldName": "seed_catalog",
+          "sourceName": "Wikidata (CC0) · Semilla CINARA",
+          "sourceUrl": "https://www.wikidata.org/",
+          "licenseNote": "Metadatos estructurados verificables sin imágenes no autorizadas",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "updatedAt": "2026-12-11",
+      "popularityScore": 88,
+      "ratingScore": 0,
+      "isClassic21stCentury": true,
+      "isRecentRelease": false
+    },
+    {
+      "internalId": "cin-mov-2017-23",
+      "slug": "coco",
+      "productionKind": "movie",
+      "originalTitle": "Coco",
+      "internationalTitle": "Coco",
+      "spanishTitle": "Coco",
+      "releaseYear": 2017,
+      "releaseDate": "2017-01-01",
+      "originalLanguage": "Inglés · Español",
+      "genres": [
+        "Animación",
+        "Fantasía",
+        "Música"
+      ],
+      "countries": [
+        "Estados Unidos"
+      ],
+      "region": "na",
+      "durationOrEpisodes": "Largometraje",
+      "productionStatus": "released",
+      "directorsOrCreators": [
+        "Lee Unkrich"
+      ],
+      "cast": [],
+      "synopsis": "Un niño apasionado por la música cruza accidentalmente a la Tierra de los Muertos durante el Día de Muertos para descubrir su historia familiar.",
+      "secondaryImages": [],
+      "provenance": [
+        {
+          "fieldName": "seed_catalog",
+          "sourceName": "Wikidata (CC0) · Semilla CINARA",
+          "sourceUrl": "https://www.wikidata.org/",
+          "licenseNote": "Metadatos estructurados verificables sin imágenes no autorizadas",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "updatedAt": "2026-12-11",
+      "popularityScore": 88,
+      "ratingScore": 0,
+      "isClassic21stCentury": true,
+      "isRecentRelease": false
+    },
+    {
+      "internalId": "cin-mov-2018-24",
+      "slug": "avengers-infinity-war",
+      "productionKind": "movie",
+      "originalTitle": "Avengers: Infinity War",
+      "internationalTitle": "Avengers: Infinity War",
+      "spanishTitle": "Avengers: Infinity War",
+      "releaseYear": 2018,
+      "releaseDate": "2018-01-01",
+      "originalLanguage": "Inglés",
+      "genres": [
+        "Acción",
+        "Ciencia ficción",
+        "Marvel"
+      ],
+      "countries": [
+        "Estados Unidos"
+      ],
+      "region": "na",
+      "durationOrEpisodes": "Largometraje",
+      "productionStatus": "released",
+      "directorsOrCreators": [
+        "Anthony y Joe Russo"
+      ],
+      "cast": [],
+      "synopsis": "Los Vengadores y sus aliados intentan impedir que Thanos reúna las seis Gemas del Infinito y borre la mitad de la vida del universo.",
+      "secondaryImages": [],
+      "provenance": [
+        {
+          "fieldName": "seed_catalog",
+          "sourceName": "Wikidata (CC0) · Semilla CINARA",
+          "sourceUrl": "https://www.wikidata.org/",
+          "licenseNote": "Metadatos estructurados verificables sin imágenes no autorizadas",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "updatedAt": "2026-12-11",
+      "popularityScore": 88,
+      "ratingScore": 0,
+      "isClassic21stCentury": true,
+      "isRecentRelease": false
+    },
+    {
+      "internalId": "cin-mov-2019-25",
+      "slug": "joker",
+      "productionKind": "movie",
+      "originalTitle": "Joker",
+      "internationalTitle": "Joker",
+      "spanishTitle": "Guasón",
+      "releaseYear": 2019,
+      "releaseDate": "2019-01-01",
+      "originalLanguage": "Inglés",
+      "genres": [
+        "Drama",
+        "Thriller psicológico"
+      ],
+      "countries": [
+        "Estados Unidos"
+      ],
+      "region": "na",
+      "durationOrEpisodes": "Largometraje",
+      "productionStatus": "released",
+      "directorsOrCreators": [
+        "Todd Phillips"
+      ],
+      "cast": [],
+      "synopsis": "Marginado y desatendido en una Gotham en crisis social, un comediante fallido desciende hacia una transformación violenta.",
+      "secondaryImages": [],
+      "provenance": [
+        {
+          "fieldName": "seed_catalog",
+          "sourceName": "Wikidata (CC0) · Semilla CINARA",
+          "sourceUrl": "https://www.wikidata.org/",
+          "licenseNote": "Metadatos estructurados verificables sin imágenes no autorizadas",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "updatedAt": "2026-12-11",
+      "popularityScore": 88,
+      "ratingScore": 0,
+      "isClassic21stCentury": true,
+      "isRecentRelease": false
+    },
+    {
+      "internalId": "cin-mov-2019-26",
+      "slug": "parasite",
+      "productionKind": "movie",
+      "originalTitle": "Parasite",
       "internationalTitle": "Parasite",
       "spanishTitle": "Parásitos",
       "releaseYear": 2019,
-      "releaseDate": "2019-05-30",
+      "releaseDate": "2019-01-01",
       "originalLanguage": "Coreano",
       "genres": [
         "Drama",
@@ -121,75 +1073,2389 @@
         "Corea del Sur"
       ],
       "region": "asia",
-      "durationOrEpisodes": "132 min",
+      "durationOrEpisodes": "Largometraje",
       "productionStatus": "released",
       "directorsOrCreators": [
         "Bong Joon-ho"
       ],
-      "cast": [
-        "Song Kang-ho",
-        "Lee Sun-kyun",
-        "Cho Yeo-jeong"
-      ],
-      "synopsis": "Los integrantes de una familia de bajos recursos se infiltran progresivamente en el hogar de una familia adinerada, desencadenando una cadena imprevisible de consecuencias.",
+      "cast": [],
+      "synopsis": "Una familia desempleada se infiltra paso a paso en la residencia de una familia adinerada hasta desatar un choque de clases.",
       "secondaryImages": [],
       "provenance": [
         {
-          "fieldName": "metadata",
-          "sourceName": "Wikidata (CC0)",
-          "sourceUrl": "https://www.wikidata.org/wiki/Q56649749",
-          "licenseNote": "CC0 1.0 Universal",
+          "fieldName": "seed_catalog",
+          "sourceName": "Wikidata (CC0) · Semilla CINARA",
+          "sourceUrl": "https://www.wikidata.org/",
+          "licenseNote": "Metadatos estructurados verificables sin imágenes no autorizadas",
           "fetchedAt": "2026-12-11"
         }
       ],
       "updatedAt": "2026-12-11",
-      "popularityScore": 97,
-      "ratingScore": 9,
-      "isClassic21stCentury": true
+      "popularityScore": 88,
+      "ratingScore": 0,
+      "isClassic21stCentury": true,
+      "isRecentRelease": false
     },
     {
-      "internalId": "cin-2024-01",
-      "wikidataQid": "Q124655752",
-      "slug": "aun-estoy-aqui",
+      "internalId": "cin-mov-2019-27",
+      "slug": "avengers-endgame",
       "productionKind": "movie",
-      "originalTitle": "Ainda Estou Aqui",
-      "internationalTitle": "I'm Still Here",
-      "spanishTitle": "Aún estoy aquí",
-      "releaseYear": 2024,
-      "releaseDate": "2024-11-07",
-      "originalLanguage": "Portugués",
+      "originalTitle": "Avengers: Endgame",
+      "internationalTitle": "Avengers: Endgame",
+      "spanishTitle": "Avengers: Endgame",
+      "releaseYear": 2019,
+      "releaseDate": "2019-01-01",
+      "originalLanguage": "Inglés",
       "genres": [
+        "Acción",
+        "Ciencia ficción",
+        "Marvel"
+      ],
+      "countries": [
+        "Estados Unidos"
+      ],
+      "region": "na",
+      "durationOrEpisodes": "Largometraje",
+      "productionStatus": "released",
+      "directorsOrCreators": [
+        "Anthony y Joe Russo"
+      ],
+      "cast": [],
+      "synopsis": "Los héroes sobrevivientes organizan una misión temporal para revertir las acciones de Thanos y restaurar el universo.",
+      "secondaryImages": [],
+      "provenance": [
+        {
+          "fieldName": "seed_catalog",
+          "sourceName": "Wikidata (CC0) · Semilla CINARA",
+          "sourceUrl": "https://www.wikidata.org/",
+          "licenseNote": "Metadatos estructurados verificables sin imágenes no autorizadas",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "updatedAt": "2026-12-11",
+      "popularityScore": 88,
+      "ratingScore": 0,
+      "isClassic21stCentury": true,
+      "isRecentRelease": false
+    },
+    {
+      "internalId": "cin-mov-2020-28",
+      "slug": "soul",
+      "productionKind": "movie",
+      "originalTitle": "Soul",
+      "internationalTitle": "Soul",
+      "spanishTitle": "Soul",
+      "releaseYear": 2020,
+      "releaseDate": "2020-01-01",
+      "originalLanguage": "Inglés",
+      "genres": [
+        "Animación",
         "Drama",
+        "Música"
+      ],
+      "countries": [
+        "Estados Unidos"
+      ],
+      "region": "na",
+      "durationOrEpisodes": "Largometraje",
+      "productionStatus": "released",
+      "directorsOrCreators": [
+        "Pete Docter"
+      ],
+      "cast": [],
+      "synopsis": "Un profesor de música de secundaria sufre un accidente justo antes de su gran oportunidad en el jazz y descubre el sentido de la chispa vital.",
+      "secondaryImages": [],
+      "provenance": [
+        {
+          "fieldName": "seed_catalog",
+          "sourceName": "Wikidata (CC0) · Semilla CINARA",
+          "sourceUrl": "https://www.wikidata.org/",
+          "licenseNote": "Metadatos estructurados verificables sin imágenes no autorizadas",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "updatedAt": "2026-12-11",
+      "popularityScore": 88,
+      "ratingScore": 0,
+      "isClassic21stCentury": false,
+      "isRecentRelease": false
+    },
+    {
+      "internalId": "cin-mov-2021-29",
+      "slug": "dune",
+      "productionKind": "movie",
+      "originalTitle": "Dune",
+      "internationalTitle": "Dune",
+      "spanishTitle": "Duna",
+      "releaseYear": 2021,
+      "releaseDate": "2021-01-01",
+      "originalLanguage": "Inglés",
+      "genres": [
+        "Ciencia ficción",
+        "Aventura"
+      ],
+      "countries": [
+        "Estados Unidos",
+        "Canadá"
+      ],
+      "region": "na",
+      "durationOrEpisodes": "Largometraje",
+      "productionStatus": "released",
+      "directorsOrCreators": [
+        "Denis Villeneuve"
+      ],
+      "cast": [],
+      "synopsis": "Paul Atreides viaja al desértico planeta Arrakis para asegurar el futuro de su familia en medio de una disputa por la especia melange.",
+      "secondaryImages": [],
+      "provenance": [
+        {
+          "fieldName": "seed_catalog",
+          "sourceName": "Wikidata (CC0) · Semilla CINARA",
+          "sourceUrl": "https://www.wikidata.org/",
+          "licenseNote": "Metadatos estructurados verificables sin imágenes no autorizadas",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "updatedAt": "2026-12-11",
+      "popularityScore": 88,
+      "ratingScore": 0,
+      "isClassic21stCentury": false,
+      "isRecentRelease": false
+    },
+    {
+      "internalId": "cin-mov-2021-30",
+      "slug": "spider-man-no-way-home",
+      "productionKind": "movie",
+      "originalTitle": "Spider-Man: No Way Home",
+      "internationalTitle": "Spider-Man: No Way Home",
+      "spanishTitle": "Spider-Man: Sin camino a casa",
+      "releaseYear": 2021,
+      "releaseDate": "2021-01-01",
+      "originalLanguage": "Inglés",
+      "genres": [
+        "Acción",
+        "Ciencia ficción",
+        "Marvel"
+      ],
+      "countries": [
+        "Estados Unidos"
+      ],
+      "region": "na",
+      "durationOrEpisodes": "Largometraje",
+      "productionStatus": "released",
+      "directorsOrCreators": [
+        "Jon Watts"
+      ],
+      "cast": [],
+      "synopsis": "Tras revelarse su identidad secreta, Peter Parker pide ayuda a Doctor Strange y abre una grieta multiversal con villanos de otras realidades.",
+      "secondaryImages": [],
+      "provenance": [
+        {
+          "fieldName": "seed_catalog",
+          "sourceName": "Wikidata (CC0) · Semilla CINARA",
+          "sourceUrl": "https://www.wikidata.org/",
+          "licenseNote": "Metadatos estructurados verificables sin imágenes no autorizadas",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "updatedAt": "2026-12-11",
+      "popularityScore": 88,
+      "ratingScore": 0,
+      "isClassic21stCentury": false,
+      "isRecentRelease": false
+    },
+    {
+      "internalId": "cin-mov-2022-31",
+      "slug": "top-gun-maverick",
+      "productionKind": "movie",
+      "originalTitle": "Top Gun: Maverick",
+      "internationalTitle": "Top Gun: Maverick",
+      "spanishTitle": "Top Gun: Maverick",
+      "releaseYear": 2022,
+      "releaseDate": "2022-01-01",
+      "originalLanguage": "Inglés",
+      "genres": [
+        "Acción",
+        "Drama"
+      ],
+      "countries": [
+        "Estados Unidos"
+      ],
+      "region": "na",
+      "durationOrEpisodes": "Largometraje",
+      "productionStatus": "released",
+      "directorsOrCreators": [
+        "Joseph Kosinski"
+      ],
+      "cast": [],
+      "synopsis": "Después de más de treinta años de servicio, Pete Mitchell entrena a una nueva generación de pilotos para una misión de alto riesgo.",
+      "secondaryImages": [],
+      "provenance": [
+        {
+          "fieldName": "seed_catalog",
+          "sourceName": "Wikidata (CC0) · Semilla CINARA",
+          "sourceUrl": "https://www.wikidata.org/",
+          "licenseNote": "Metadatos estructurados verificables sin imágenes no autorizadas",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "updatedAt": "2026-12-11",
+      "popularityScore": 88,
+      "ratingScore": 0,
+      "isClassic21stCentury": false,
+      "isRecentRelease": false
+    },
+    {
+      "internalId": "cin-mov-2022-32",
+      "slug": "everything-everywhere-all-at-once",
+      "productionKind": "movie",
+      "originalTitle": "Everything Everywhere All at Once",
+      "internationalTitle": "Everything Everywhere All at Once",
+      "spanishTitle": "Todo en todas partes al mismo tiempo",
+      "releaseYear": 2022,
+      "releaseDate": "2022-01-01",
+      "originalLanguage": "Inglés · Mandarín",
+      "genres": [
+        "Ciencia ficción",
+        "Comedia",
+        "Aventura"
+      ],
+      "countries": [
+        "Estados Unidos"
+      ],
+      "region": "na",
+      "durationOrEpisodes": "Largometraje",
+      "productionStatus": "released",
+      "directorsOrCreators": [
+        "Daniel Kwan · Daniel Scheinert"
+      ],
+      "cast": [],
+      "synopsis": "Una inmigrante agotada por una auditoría fiscal descubre que debe conectarse con versiones paralelas de sí misma para salvar el multiverso.",
+      "secondaryImages": [],
+      "provenance": [
+        {
+          "fieldName": "seed_catalog",
+          "sourceName": "Wikidata (CC0) · Semilla CINARA",
+          "sourceUrl": "https://www.wikidata.org/",
+          "licenseNote": "Metadatos estructurados verificables sin imágenes no autorizadas",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "updatedAt": "2026-12-11",
+      "popularityScore": 88,
+      "ratingScore": 0,
+      "isClassic21stCentury": false,
+      "isRecentRelease": false
+    },
+    {
+      "internalId": "cin-mov-2022-33",
+      "slug": "avatar-the-way-of-water",
+      "productionKind": "movie",
+      "originalTitle": "Avatar: The Way of Water",
+      "internationalTitle": "Avatar: The Way of Water",
+      "spanishTitle": "Avatar: El camino del agua",
+      "releaseYear": 2022,
+      "releaseDate": "2022-01-01",
+      "originalLanguage": "Inglés",
+      "genres": [
+        "Ciencia ficción",
+        "Aventura"
+      ],
+      "countries": [
+        "Estados Unidos"
+      ],
+      "region": "na",
+      "durationOrEpisodes": "Largometraje",
+      "productionStatus": "released",
+      "directorsOrCreators": [
+        "James Cameron"
+      ],
+      "cast": [],
+      "synopsis": "Jake Sully y Neytiri buscan refugio junto a los clanes oceánicos Metkayina cuando una antigua amenaza regresa a Pandora.",
+      "secondaryImages": [],
+      "provenance": [
+        {
+          "fieldName": "seed_catalog",
+          "sourceName": "Wikidata (CC0) · Semilla CINARA",
+          "sourceUrl": "https://www.wikidata.org/",
+          "licenseNote": "Metadatos estructurados verificables sin imágenes no autorizadas",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "updatedAt": "2026-12-11",
+      "popularityScore": 88,
+      "ratingScore": 0,
+      "isClassic21stCentury": false,
+      "isRecentRelease": false
+    },
+    {
+      "internalId": "cin-mov-2023-34",
+      "slug": "oppenheimer",
+      "productionKind": "movie",
+      "originalTitle": "Oppenheimer",
+      "internationalTitle": "Oppenheimer",
+      "spanishTitle": "Oppenheimer",
+      "releaseYear": 2023,
+      "releaseDate": "2023-01-01",
+      "originalLanguage": "Inglés",
+      "genres": [
+        "Drama histórico",
         "Biografía"
       ],
       "countries": [
-        "Brasil"
+        "Estados Unidos",
+        "Reino Unido"
       ],
-      "region": "latam",
-      "durationOrEpisodes": "137 min",
+      "region": "eu",
+      "durationOrEpisodes": "Largometraje",
       "productionStatus": "released",
       "directorsOrCreators": [
-        "Walter Salles"
+        "Christopher Nolan"
       ],
-      "cast": [
-        "Fernanda Torres",
-        "Selton Mello"
-      ],
-      "synopsis": "En el Río de Janeiro de comienzos de los años setenta, Eunice Paiva reconstruye su familia y su voz pública tras la desaparición forzada de su esposo.",
+      "cast": [],
+      "synopsis": "Crónica del físico J. Robert Oppenheimer, su liderazgo en el Proyecto Manhattan y las consecuencias políticas y morales de la era nuclear.",
       "secondaryImages": [],
       "provenance": [
         {
-          "fieldName": "metadata",
-          "sourceName": "Wikidata (CC0)",
-          "sourceUrl": "https://www.wikidata.org/wiki/Q124655752",
-          "licenseNote": "CC0 1.0 Universal",
+          "fieldName": "seed_catalog",
+          "sourceName": "Wikidata (CC0) · Semilla CINARA",
+          "sourceUrl": "https://www.wikidata.org/",
+          "licenseNote": "Metadatos estructurados verificables sin imágenes no autorizadas",
           "fetchedAt": "2026-12-11"
         }
       ],
       "updatedAt": "2026-12-11",
-      "popularityScore": 93,
-      "ratingScore": 8.8,
+      "popularityScore": 88,
+      "ratingScore": 0,
+      "isClassic21stCentury": false,
       "isRecentRelease": true
+    },
+    {
+      "internalId": "cin-mov-2023-35",
+      "slug": "barbie",
+      "productionKind": "movie",
+      "originalTitle": "Barbie",
+      "internationalTitle": "Barbie",
+      "spanishTitle": "Barbie",
+      "releaseYear": 2023,
+      "releaseDate": "2023-01-01",
+      "originalLanguage": "Inglés",
+      "genres": [
+        "Comedia",
+        "Fantasía"
+      ],
+      "countries": [
+        "Estados Unidos",
+        "Reino Unido"
+      ],
+      "region": "eu",
+      "durationOrEpisodes": "Largometraje",
+      "productionStatus": "released",
+      "directorsOrCreators": [
+        "Greta Gerwig"
+      ],
+      "cast": [],
+      "synopsis": "Tras experimentar una crisis existencial en Barbieland, Barbie y Ken viajan al mundo real para comprender la condición humana.",
+      "secondaryImages": [],
+      "provenance": [
+        {
+          "fieldName": "seed_catalog",
+          "sourceName": "Wikidata (CC0) · Semilla CINARA",
+          "sourceUrl": "https://www.wikidata.org/",
+          "licenseNote": "Metadatos estructurados verificables sin imágenes no autorizadas",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "updatedAt": "2026-12-11",
+      "popularityScore": 88,
+      "ratingScore": 0,
+      "isClassic21stCentury": false,
+      "isRecentRelease": true
+    },
+    {
+      "internalId": "cin-mov-2023-36",
+      "slug": "spider-man-across-the-spider-verse",
+      "productionKind": "movie",
+      "originalTitle": "Spider-Man: Across the Spider-Verse",
+      "internationalTitle": "Spider-Man: Across the Spider-Verse",
+      "spanishTitle": "Spider-Man: A través del Spider-Verso",
+      "releaseYear": 2023,
+      "releaseDate": "2023-01-01",
+      "originalLanguage": "Inglés",
+      "genres": [
+        "Animación",
+        "Acción",
+        "Ciencia ficción"
+      ],
+      "countries": [
+        "Estados Unidos"
+      ],
+      "region": "na",
+      "durationOrEpisodes": "Largometraje",
+      "productionStatus": "released",
+      "directorsOrCreators": [
+        "Joaquim Dos Santos · Kemp Powers · Justin K. Thompson"
+      ],
+      "cast": [],
+      "synopsis": "Miles Morales recorre el multiverso junto a Gwen Stacy y se enfrenta a una sociedad de héroes arácnidos sobre el destino de su mundo.",
+      "secondaryImages": [],
+      "provenance": [
+        {
+          "fieldName": "seed_catalog",
+          "sourceName": "Wikidata (CC0) · Semilla CINARA",
+          "sourceUrl": "https://www.wikidata.org/",
+          "licenseNote": "Metadatos estructurados verificables sin imágenes no autorizadas",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "updatedAt": "2026-12-11",
+      "popularityScore": 88,
+      "ratingScore": 0,
+      "isClassic21stCentury": false,
+      "isRecentRelease": true
+    },
+    {
+      "internalId": "cin-mov-2024-37",
+      "slug": "dune-part-two",
+      "productionKind": "movie",
+      "originalTitle": "Dune: Part Two",
+      "internationalTitle": "Dune: Part Two",
+      "spanishTitle": "Duna: Parte Dos",
+      "releaseYear": 2024,
+      "releaseDate": "2024-01-01",
+      "originalLanguage": "Inglés",
+      "genres": [
+        "Ciencia ficción",
+        "Aventura",
+        "Drama"
+      ],
+      "countries": [
+        "Estados Unidos",
+        "Canadá"
+      ],
+      "region": "na",
+      "durationOrEpisodes": "Largometraje",
+      "productionStatus": "released",
+      "directorsOrCreators": [
+        "Denis Villeneuve"
+      ],
+      "cast": [],
+      "synopsis": "Paul Atreides se une a Chani y los Fremen en Arrakis para vengar a su familia mientras enfrenta el peso profético de su liderazgo.",
+      "secondaryImages": [],
+      "provenance": [
+        {
+          "fieldName": "seed_catalog",
+          "sourceName": "Wikidata (CC0) · Semilla CINARA",
+          "sourceUrl": "https://www.wikidata.org/",
+          "licenseNote": "Metadatos estructurados verificables sin imágenes no autorizadas",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "updatedAt": "2026-12-11",
+      "popularityScore": 88,
+      "ratingScore": 0,
+      "isClassic21stCentury": false,
+      "isRecentRelease": true
+    },
+    {
+      "internalId": "cin-mov-2024-38",
+      "slug": "inside-out-2",
+      "productionKind": "movie",
+      "originalTitle": "Inside Out 2",
+      "internationalTitle": "Inside Out 2",
+      "spanishTitle": "Intensa-Mente 2",
+      "releaseYear": 2024,
+      "releaseDate": "2024-01-01",
+      "originalLanguage": "Inglés",
+      "genres": [
+        "Animación",
+        "Comedia",
+        "Drama"
+      ],
+      "countries": [
+        "Estados Unidos"
+      ],
+      "region": "na",
+      "durationOrEpisodes": "Largometraje",
+      "productionStatus": "released",
+      "directorsOrCreators": [
+        "Kelsey Mann"
+      ],
+      "cast": [],
+      "synopsis": "Con la llegada de Riley a la adolescencia, Ansiedad, Envidia, Ennui y Vergüenza irrumpen en el cuartel mental.",
+      "secondaryImages": [],
+      "provenance": [
+        {
+          "fieldName": "seed_catalog",
+          "sourceName": "Wikidata (CC0) · Semilla CINARA",
+          "sourceUrl": "https://www.wikidata.org/",
+          "licenseNote": "Metadatos estructurados verificables sin imágenes no autorizadas",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "updatedAt": "2026-12-11",
+      "popularityScore": 88,
+      "ratingScore": 0,
+      "isClassic21stCentury": false,
+      "isRecentRelease": true
+    },
+    {
+      "internalId": "cin-mov-2024-39",
+      "slug": "deadpool-wolverine",
+      "productionKind": "movie",
+      "originalTitle": "Deadpool & Wolverine",
+      "internationalTitle": "Deadpool & Wolverine",
+      "spanishTitle": "Deadpool & Wolverine",
+      "releaseYear": 2024,
+      "releaseDate": "2024-01-01",
+      "originalLanguage": "Inglés",
+      "genres": [
+        "Acción",
+        "Comedia",
+        "Marvel"
+      ],
+      "countries": [
+        "Estados Unidos"
+      ],
+      "region": "na",
+      "durationOrEpisodes": "Largometraje",
+      "productionStatus": "released",
+      "directorsOrCreators": [
+        "Shawn Levy"
+      ],
+      "cast": [],
+      "synopsis": "Wade Wilson une fuerzas a regañadientes con una variante de Wolverine en el Vacío para preservar su universo.",
+      "secondaryImages": [],
+      "provenance": [
+        {
+          "fieldName": "seed_catalog",
+          "sourceName": "Wikidata (CC0) · Semilla CINARA",
+          "sourceUrl": "https://www.wikidata.org/",
+          "licenseNote": "Metadatos estructurados verificables sin imágenes no autorizadas",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "updatedAt": "2026-12-11",
+      "popularityScore": 88,
+      "ratingScore": 0,
+      "isClassic21stCentury": false,
+      "isRecentRelease": true
+    },
+    {
+      "internalId": "cin-mov-2025-40",
+      "slug": "ne-zha-2",
+      "productionKind": "movie",
+      "originalTitle": "Ne Zha 2",
+      "internationalTitle": "Ne Zha 2",
+      "spanishTitle": "Ne Zha 2",
+      "releaseYear": 2025,
+      "releaseDate": "2025-01-01",
+      "originalLanguage": "Mandarín",
+      "genres": [
+        "Animación",
+        "Fantasía",
+        "Aventura"
+      ],
+      "countries": [
+        "China"
+      ],
+      "region": "asia",
+      "durationOrEpisodes": "Largometraje",
+      "productionStatus": "released",
+      "directorsOrCreators": [
+        "Jiaozi"
+      ],
+      "cast": [],
+      "synopsis": "Tras la catástrofe celestial, Ne Zha y Ao Bing enfrentan una prueba decisiva para reconstruir sus cuerpos y proteger su reino.",
+      "secondaryImages": [],
+      "provenance": [
+        {
+          "fieldName": "seed_catalog",
+          "sourceName": "Wikidata (CC0) · Semilla CINARA",
+          "sourceUrl": "https://www.wikidata.org/",
+          "licenseNote": "Metadatos estructurados verificables sin imágenes no autorizadas",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "updatedAt": "2026-12-11",
+      "popularityScore": 88,
+      "ratingScore": 0,
+      "isClassic21stCentury": false,
+      "isRecentRelease": true
+    },
+    {
+      "internalId": "cin-mov-2025-41",
+      "slug": "zootopia-2",
+      "productionKind": "movie",
+      "originalTitle": "Zootopia 2",
+      "internationalTitle": "Zootopia 2",
+      "spanishTitle": "Zootopia 2",
+      "releaseYear": 2025,
+      "releaseDate": "2025-01-01",
+      "originalLanguage": "Inglés",
+      "genres": [
+        "Animación",
+        "Comedia",
+        "Misterio"
+      ],
+      "countries": [
+        "Estados Unidos"
+      ],
+      "region": "na",
+      "durationOrEpisodes": "Largometraje",
+      "productionStatus": "released",
+      "directorsOrCreators": [
+        "Jared Bush · Byron Howard"
+      ],
+      "cast": [],
+      "synopsis": "Los detectives Judy Hopps y Nick Wilde siguen el rastro de un misterioso reptil que altera la convivencia en la metrópoli animal.",
+      "secondaryImages": [],
+      "provenance": [
+        {
+          "fieldName": "seed_catalog",
+          "sourceName": "Wikidata (CC0) · Semilla CINARA",
+          "sourceUrl": "https://www.wikidata.org/",
+          "licenseNote": "Metadatos estructurados verificables sin imágenes no autorizadas",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "updatedAt": "2026-12-11",
+      "popularityScore": 88,
+      "ratingScore": 0,
+      "isClassic21stCentury": false,
+      "isRecentRelease": true
+    },
+    {
+      "internalId": "cin-mov-2025-42",
+      "slug": "avatar-fire-and-ash",
+      "productionKind": "movie",
+      "originalTitle": "Avatar: Fire and Ash",
+      "internationalTitle": "Avatar: Fire and Ash",
+      "spanishTitle": "Avatar: Fuego y ceniza",
+      "releaseYear": 2025,
+      "releaseDate": "2025-01-01",
+      "originalLanguage": "Inglés",
+      "genres": [
+        "Ciencia ficción",
+        "Aventura"
+      ],
+      "countries": [
+        "Estados Unidos"
+      ],
+      "region": "na",
+      "durationOrEpisodes": "Largometraje",
+      "productionStatus": "released",
+      "directorsOrCreators": [
+        "James Cameron"
+      ],
+      "cast": [],
+      "synopsis": "La familia Sully encuentra al clan Na'vi del Pueblo de las Cenizas, revelando un rostro más complejo y volcánico de Pandora.",
+      "secondaryImages": [],
+      "provenance": [
+        {
+          "fieldName": "seed_catalog",
+          "sourceName": "Wikidata (CC0) · Semilla CINARA",
+          "sourceUrl": "https://www.wikidata.org/",
+          "licenseNote": "Metadatos estructurados verificables sin imágenes no autorizadas",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "updatedAt": "2026-12-11",
+      "popularityScore": 88,
+      "ratingScore": 0,
+      "isClassic21stCentury": false,
+      "isRecentRelease": true
+    },
+    {
+      "internalId": "cin-mov-2026-43",
+      "slug": "the-odyssey",
+      "productionKind": "movie",
+      "originalTitle": "The Odyssey",
+      "internationalTitle": "The Odyssey",
+      "spanishTitle": "La Odisea",
+      "releaseYear": 2026,
+      "releaseDate": "2026-01-01",
+      "originalLanguage": "Inglés",
+      "genres": [
+        "Aventura",
+        "Drama histórico",
+        "Fantasía"
+      ],
+      "countries": [
+        "Estados Unidos",
+        "Reino Unido"
+      ],
+      "region": "eu",
+      "durationOrEpisodes": "Largometraje",
+      "productionStatus": "pending_verification",
+      "directorsOrCreators": [
+        "Christopher Nolan"
+      ],
+      "cast": [],
+      "synopsis": "Adaptación épica del viaje de regreso de Odiseo tras la guerra de Troya. Ficha sujeta a verificación definitiva de estreno y taquilla 2026.",
+      "secondaryImages": [],
+      "provenance": [
+        {
+          "fieldName": "seed_catalog",
+          "sourceName": "Wikidata / Box Office Mojo 2026 (pendiente verificación)",
+          "sourceUrl": "https://www.wikidata.org/",
+          "licenseNote": "Metadatos estructurados verificables sin imágenes no autorizadas",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "updatedAt": "2026-12-11",
+      "popularityScore": 0,
+      "ratingScore": 0,
+      "isClassic21stCentury": false,
+      "isRecentRelease": true
+    },
+    {
+      "internalId": "cin-mov-2026-44",
+      "slug": "toy-story-5",
+      "productionKind": "movie",
+      "originalTitle": "Toy Story 5",
+      "internationalTitle": "Toy Story 5",
+      "spanishTitle": "Toy Story 5",
+      "releaseYear": 2026,
+      "releaseDate": "2026-01-01",
+      "originalLanguage": "Inglés",
+      "genres": [
+        "Animación",
+        "Aventura",
+        "Comedia"
+      ],
+      "countries": [
+        "Estados Unidos"
+      ],
+      "region": "na",
+      "durationOrEpisodes": "Largometraje",
+      "productionStatus": "pending_verification",
+      "directorsOrCreators": [
+        "Andrew Stanton"
+      ],
+      "cast": [],
+      "synopsis": "Nueva entrega de la saga de juguetes frente al desafío de los dispositivos electrónicos infantiles. Datos sujetos a verificación definitiva 2026.",
+      "secondaryImages": [],
+      "provenance": [
+        {
+          "fieldName": "seed_catalog",
+          "sourceName": "Wikidata / Box Office Mojo 2026 (pendiente verificación)",
+          "sourceUrl": "https://www.wikidata.org/",
+          "licenseNote": "Metadatos estructurados verificables sin imágenes no autorizadas",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "updatedAt": "2026-12-11",
+      "popularityScore": 0,
+      "ratingScore": 0,
+      "isClassic21stCentury": false,
+      "isRecentRelease": true
+    },
+    {
+      "internalId": "cin-mov-2026-45",
+      "slug": "project-hail-mary",
+      "productionKind": "movie",
+      "originalTitle": "Project Hail Mary",
+      "internationalTitle": "Project Hail Mary",
+      "spanishTitle": "Proyecto Hail Mary",
+      "releaseYear": 2026,
+      "releaseDate": "2026-01-01",
+      "originalLanguage": "Inglés",
+      "genres": [
+        "Ciencia ficción",
+        "Aventura"
+      ],
+      "countries": [
+        "Estados Unidos"
+      ],
+      "region": "na",
+      "durationOrEpisodes": "Largometraje",
+      "productionStatus": "pending_verification",
+      "directorsOrCreators": [
+        "Phil Lord · Christopher Miller"
+      ],
+      "cast": [],
+      "synopsis": "Un astronauta despierta en una nave interestelar sin memoria y descubre que debe salvar al Sol de extinguirse. Datos sujetos a verificación 2026.",
+      "secondaryImages": [],
+      "provenance": [
+        {
+          "fieldName": "seed_catalog",
+          "sourceName": "Wikidata / Box Office Mojo 2026 (pendiente verificación)",
+          "sourceUrl": "https://www.wikidata.org/",
+          "licenseNote": "Metadatos estructurados verificables sin imágenes no autorizadas",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "updatedAt": "2026-12-11",
+      "popularityScore": 0,
+      "ratingScore": 0,
+      "isClassic21stCentury": false,
+      "isRecentRelease": true
+    },
+    {
+      "internalId": "cin-mov-2026-46",
+      "slug": "the-super-mario-galaxy-movie",
+      "productionKind": "movie",
+      "originalTitle": "The Super Mario Galaxy Movie",
+      "internationalTitle": "The Super Mario Galaxy Movie",
+      "spanishTitle": "Super Mario Galaxy: La película",
+      "releaseYear": 2026,
+      "releaseDate": "2026-01-01",
+      "originalLanguage": "Inglés",
+      "genres": [
+        "Animación",
+        "Aventura",
+        "Comedia"
+      ],
+      "countries": [
+        "Estados Unidos",
+        "Japón"
+      ],
+      "region": "asia",
+      "durationOrEpisodes": "Largometraje",
+      "productionStatus": "pending_verification",
+      "directorsOrCreators": [
+        "Aaron Horvath · Michael Jelenic"
+      ],
+      "cast": [],
+      "synopsis": "Nueva aventura cinematográfica ambientada en el universo cósmico de Mario. Datos sujetos a verificación definitiva de estreno 2026.",
+      "secondaryImages": [],
+      "provenance": [
+        {
+          "fieldName": "seed_catalog",
+          "sourceName": "Wikidata / Box Office Mojo 2026 (pendiente verificación)",
+          "sourceUrl": "https://www.wikidata.org/",
+          "licenseNote": "Metadatos estructurados verificables sin imágenes no autorizadas",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "updatedAt": "2026-12-11",
+      "popularityScore": 0,
+      "ratingScore": 0,
+      "isClassic21stCentury": false,
+      "isRecentRelease": true
+    },
+    {
+      "internalId": "cin-mov-2026-47",
+      "slug": "michael",
+      "productionKind": "movie",
+      "originalTitle": "Michael",
+      "internationalTitle": "Michael",
+      "spanishTitle": "Michael",
+      "releaseYear": 2026,
+      "releaseDate": "2026-01-01",
+      "originalLanguage": "Inglés",
+      "genres": [
+        "Drama",
+        "Biografía",
+        "Música"
+      ],
+      "countries": [
+        "Estados Unidos"
+      ],
+      "region": "na",
+      "durationOrEpisodes": "Largometraje",
+      "productionStatus": "pending_verification",
+      "directorsOrCreators": [
+        "Antoine Fuqua"
+      ],
+      "cast": [],
+      "synopsis": "Biografía cinematográfica sobre la trayectoria artística y personal de Michael Jackson. Datos sujetos a verificación definitiva de estreno 2026.",
+      "secondaryImages": [],
+      "provenance": [
+        {
+          "fieldName": "seed_catalog",
+          "sourceName": "Wikidata / Box Office Mojo 2026 (pendiente verificación)",
+          "sourceUrl": "https://www.wikidata.org/",
+          "licenseNote": "Metadatos estructurados verificables sin imágenes no autorizadas",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "updatedAt": "2026-12-11",
+      "popularityScore": 0,
+      "ratingScore": 0,
+      "isClassic21stCentury": false,
+      "isRecentRelease": true
+    },
+    {
+      "internalId": "cin-ser-2002-01",
+      "slug": "the-wire",
+      "productionKind": "series",
+      "originalTitle": "The Wire",
+      "internationalTitle": "The Wire",
+      "spanishTitle": "Los vigilantes (The Wire)",
+      "releaseYear": 2002,
+      "releaseDate": "2002-01-01",
+      "originalLanguage": "Inglés",
+      "genres": [
+        "Drama",
+        "Crimen"
+      ],
+      "countries": [
+        "Estados Unidos"
+      ],
+      "region": "na",
+      "durationOrEpisodes": "5 temp. · 60 episodios",
+      "productionStatus": "finalizada",
+      "directorsOrCreators": [
+        "David Simon"
+      ],
+      "cast": [],
+      "synopsis": "Retrato coral de Baltimore a través de investigaciones policiales, narcotráfico, muelles, política local, educación y prensa.",
+      "secondaryImages": [],
+      "provenance": [
+        {
+          "fieldName": "seed_catalog",
+          "sourceName": "Wikidata (CC0) · Semilla CINARA",
+          "sourceUrl": "https://www.wikidata.org/",
+          "licenseNote": "Metadatos estructurados verificables sin imágenes no autorizadas",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "updatedAt": "2026-12-11",
+      "popularityScore": 89,
+      "ratingScore": 0,
+      "isClassic21stCentury": true,
+      "isRecentRelease": false,
+      "seriesDetails": {
+        "seasonsCount": 5,
+        "episodesCount": 60,
+        "startYear": 2002,
+        "seriesStatus": "finalizada"
+      }
+    },
+    {
+      "internalId": "cin-ser-2004-02",
+      "slug": "lost",
+      "productionKind": "series",
+      "originalTitle": "Lost",
+      "internationalTitle": "Lost",
+      "spanishTitle": "Perdidos (Lost)",
+      "releaseYear": 2004,
+      "releaseDate": "2004-01-01",
+      "originalLanguage": "Inglés",
+      "genres": [
+        "Misterio",
+        "Ciencia ficción",
+        "Drama"
+      ],
+      "countries": [
+        "Estados Unidos"
+      ],
+      "region": "na",
+      "durationOrEpisodes": "6 temp. · 121 episodios",
+      "productionStatus": "finalizada",
+      "directorsOrCreators": [
+        "J. J. Abrams · Damon Lindelof · Jeffrey Lieber"
+      ],
+      "cast": [],
+      "synopsis": "Los sobrevivientes de un accidente aéreo quedan varados en una isla remota repleta de fenómenos inexplicables y secretos.",
+      "secondaryImages": [],
+      "provenance": [
+        {
+          "fieldName": "seed_catalog",
+          "sourceName": "Wikidata (CC0) · Semilla CINARA",
+          "sourceUrl": "https://www.wikidata.org/",
+          "licenseNote": "Metadatos estructurados verificables sin imágenes no autorizadas",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "updatedAt": "2026-12-11",
+      "popularityScore": 89,
+      "ratingScore": 0,
+      "isClassic21stCentury": true,
+      "isRecentRelease": false,
+      "seriesDetails": {
+        "seasonsCount": 6,
+        "episodesCount": 121,
+        "startYear": 2004,
+        "seriesStatus": "finalizada"
+      }
+    },
+    {
+      "internalId": "cin-ser-2004-03",
+      "slug": "house",
+      "productionKind": "series",
+      "originalTitle": "House",
+      "internationalTitle": "House",
+      "spanishTitle": "Dr. House",
+      "releaseYear": 2004,
+      "releaseDate": "2004-01-01",
+      "originalLanguage": "Inglés",
+      "genres": [
+        "Drama médico",
+        "Misterio"
+      ],
+      "countries": [
+        "Estados Unidos"
+      ],
+      "region": "na",
+      "durationOrEpisodes": "8 temp. · 177 episodios",
+      "productionStatus": "finalizada",
+      "directorsOrCreators": [
+        "David Shore"
+      ],
+      "cast": [],
+      "synopsis": "Un brillante pero misántropo especialista en diagnóstico médico lidera un equipo hospitalario para resolver casos clínicos complejos.",
+      "secondaryImages": [],
+      "provenance": [
+        {
+          "fieldName": "seed_catalog",
+          "sourceName": "Wikidata (CC0) · Semilla CINARA",
+          "sourceUrl": "https://www.wikidata.org/",
+          "licenseNote": "Metadatos estructurados verificables sin imágenes no autorizadas",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "updatedAt": "2026-12-11",
+      "popularityScore": 89,
+      "ratingScore": 0,
+      "isClassic21stCentury": true,
+      "isRecentRelease": false,
+      "seriesDetails": {
+        "seasonsCount": 8,
+        "episodesCount": 177,
+        "startYear": 2004,
+        "seriesStatus": "finalizada"
+      }
+    },
+    {
+      "internalId": "cin-ser-2005-04",
+      "slug": "grey-s-anatomy",
+      "productionKind": "series",
+      "originalTitle": "Grey's Anatomy",
+      "internationalTitle": "Grey's Anatomy",
+      "spanishTitle": "Anatomía según Grey",
+      "releaseYear": 2005,
+      "releaseDate": "2005-01-01",
+      "originalLanguage": "Inglés",
+      "genres": [
+        "Drama médico",
+        "Romance"
+      ],
+      "countries": [
+        "Estados Unidos"
+      ],
+      "region": "na",
+      "durationOrEpisodes": "21 temp. · 430 episodios",
+      "productionStatus": "en_emision",
+      "directorsOrCreators": [
+        "Shonda Rhimes"
+      ],
+      "cast": [],
+      "synopsis": "Cirujanos internos y residentes del hospital de Seattle equilibran emergencias médicas de alta presión con sus vidas personales.",
+      "secondaryImages": [],
+      "provenance": [
+        {
+          "fieldName": "seed_catalog",
+          "sourceName": "Wikidata (CC0) · Semilla CINARA",
+          "sourceUrl": "https://www.wikidata.org/",
+          "licenseNote": "Metadatos estructurados verificables sin imágenes no autorizadas",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "updatedAt": "2026-12-11",
+      "popularityScore": 89,
+      "ratingScore": 0,
+      "isClassic21stCentury": true,
+      "isRecentRelease": false,
+      "seriesDetails": {
+        "seasonsCount": 21,
+        "episodesCount": 430,
+        "startYear": 2005,
+        "seriesStatus": "en_emision"
+      }
+    },
+    {
+      "internalId": "cin-ser-2005-05",
+      "slug": "the-office-us",
+      "productionKind": "series",
+      "originalTitle": "The Office (US)",
+      "internationalTitle": "The Office (US)",
+      "spanishTitle": "The Office",
+      "releaseYear": 2005,
+      "releaseDate": "2005-01-01",
+      "originalLanguage": "Inglés",
+      "genres": [
+        "Comedia"
+      ],
+      "countries": [
+        "Estados Unidos"
+      ],
+      "region": "na",
+      "durationOrEpisodes": "9 temp. · 201 episodios",
+      "productionStatus": "finalizada",
+      "directorsOrCreators": [
+        "Greg Daniels"
+      ],
+      "cast": [],
+      "synopsis": "Falso documental sobre la rutina cotidiana, las excentricidades y los vínculos laborales en una sucursal papelera de Scranton.",
+      "secondaryImages": [],
+      "provenance": [
+        {
+          "fieldName": "seed_catalog",
+          "sourceName": "Wikidata (CC0) · Semilla CINARA",
+          "sourceUrl": "https://www.wikidata.org/",
+          "licenseNote": "Metadatos estructurados verificables sin imágenes no autorizadas",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "updatedAt": "2026-12-11",
+      "popularityScore": 89,
+      "ratingScore": 0,
+      "isClassic21stCentury": true,
+      "isRecentRelease": false,
+      "seriesDetails": {
+        "seasonsCount": 9,
+        "episodesCount": 201,
+        "startYear": 2005,
+        "seriesStatus": "finalizada"
+      }
+    },
+    {
+      "internalId": "cin-ser-2006-06",
+      "slug": "dexter",
+      "productionKind": "series",
+      "originalTitle": "Dexter",
+      "internationalTitle": "Dexter",
+      "spanishTitle": "Dexter",
+      "releaseYear": 2006,
+      "releaseDate": "2006-01-01",
+      "originalLanguage": "Inglés",
+      "genres": [
+        "Thriller",
+        "Crimen",
+        "Drama"
+      ],
+      "countries": [
+        "Estados Unidos"
+      ],
+      "region": "na",
+      "durationOrEpisodes": "8 temp. · 96 episodios",
+      "productionStatus": "finalizada",
+      "directorsOrCreators": [
+        "James Manos Jr."
+      ],
+      "cast": [],
+      "synopsis": "Un analista forense de salpicaduras de sangre de la policía de Miami lleva una doble vida siguiendo un estricto código moral.",
+      "secondaryImages": [],
+      "provenance": [
+        {
+          "fieldName": "seed_catalog",
+          "sourceName": "Wikidata (CC0) · Semilla CINARA",
+          "sourceUrl": "https://www.wikidata.org/",
+          "licenseNote": "Metadatos estructurados verificables sin imágenes no autorizadas",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "updatedAt": "2026-12-11",
+      "popularityScore": 89,
+      "ratingScore": 0,
+      "isClassic21stCentury": true,
+      "isRecentRelease": false,
+      "seriesDetails": {
+        "seasonsCount": 8,
+        "episodesCount": 96,
+        "startYear": 2006,
+        "seriesStatus": "finalizada"
+      }
+    },
+    {
+      "internalId": "cin-ser-2007-07",
+      "slug": "mad-men",
+      "productionKind": "series",
+      "originalTitle": "Mad Men",
+      "internationalTitle": "Mad Men",
+      "spanishTitle": "Mad Men",
+      "releaseYear": 2007,
+      "releaseDate": "2007-01-01",
+      "originalLanguage": "Inglés",
+      "genres": [
+        "Drama histórico"
+      ],
+      "countries": [
+        "Estados Unidos"
+      ],
+      "region": "na",
+      "durationOrEpisodes": "7 temp. · 92 episodios",
+      "productionStatus": "finalizada",
+      "directorsOrCreators": [
+        "Matthew Weiner"
+      ],
+      "cast": [],
+      "synopsis": "Ambición, identidad y transformación cultural en una prestigiosa agencia de publicidad de Nueva York durante la década de 1960.",
+      "secondaryImages": [],
+      "provenance": [
+        {
+          "fieldName": "seed_catalog",
+          "sourceName": "Wikidata (CC0) · Semilla CINARA",
+          "sourceUrl": "https://www.wikidata.org/",
+          "licenseNote": "Metadatos estructurados verificables sin imágenes no autorizadas",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "updatedAt": "2026-12-11",
+      "popularityScore": 89,
+      "ratingScore": 0,
+      "isClassic21stCentury": true,
+      "isRecentRelease": false,
+      "seriesDetails": {
+        "seasonsCount": 7,
+        "episodesCount": 92,
+        "startYear": 2007,
+        "seriesStatus": "finalizada"
+      }
+    },
+    {
+      "internalId": "cin-ser-2008-08",
+      "slug": "breaking-bad",
+      "productionKind": "series",
+      "originalTitle": "Breaking Bad",
+      "internationalTitle": "Breaking Bad",
+      "spanishTitle": "Breaking Bad",
+      "releaseYear": 2008,
+      "releaseDate": "2008-01-01",
+      "originalLanguage": "Inglés",
+      "genres": [
+        "Drama",
+        "Thriller",
+        "Crimen"
+      ],
+      "countries": [
+        "Estados Unidos"
+      ],
+      "region": "na",
+      "durationOrEpisodes": "5 temp. · 62 episodios",
+      "productionStatus": "finalizada",
+      "directorsOrCreators": [
+        "Vince Gilligan"
+      ],
+      "cast": [],
+      "synopsis": "Un profesor de química diagnosticado con cáncer terminal se asocia con un exalumno para fabricar metanfetamina y asegurar el futuro de su familia.",
+      "secondaryImages": [],
+      "provenance": [
+        {
+          "fieldName": "seed_catalog",
+          "sourceName": "Wikidata (CC0) · Semilla CINARA",
+          "sourceUrl": "https://www.wikidata.org/",
+          "licenseNote": "Metadatos estructurados verificables sin imágenes no autorizadas",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "updatedAt": "2026-12-11",
+      "popularityScore": 89,
+      "ratingScore": 0,
+      "isClassic21stCentury": true,
+      "isRecentRelease": false,
+      "seriesDetails": {
+        "seasonsCount": 5,
+        "episodesCount": 62,
+        "startYear": 2008,
+        "seriesStatus": "finalizada"
+      }
+    },
+    {
+      "internalId": "cin-ser-2010-09",
+      "slug": "the-walking-dead",
+      "productionKind": "series",
+      "originalTitle": "The Walking Dead",
+      "internationalTitle": "The Walking Dead",
+      "spanishTitle": "The Walking Dead",
+      "releaseYear": 2010,
+      "releaseDate": "2010-01-01",
+      "originalLanguage": "Inglés",
+      "genres": [
+        "Terror",
+        "Drama",
+        "Ciencia ficción"
+      ],
+      "countries": [
+        "Estados Unidos"
+      ],
+      "region": "na",
+      "durationOrEpisodes": "11 temp. · 177 episodios",
+      "productionStatus": "finalizada",
+      "directorsOrCreators": [
+        "Frank Darabont"
+      ],
+      "cast": [],
+      "synopsis": "Un grupo de sobrevivientes recorre un mundo devastado por una epidemia zombi enfrentando tanto a los muertos como a facciones humanas.",
+      "secondaryImages": [],
+      "provenance": [
+        {
+          "fieldName": "seed_catalog",
+          "sourceName": "Wikidata (CC0) · Semilla CINARA",
+          "sourceUrl": "https://www.wikidata.org/",
+          "licenseNote": "Metadatos estructurados verificables sin imágenes no autorizadas",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "updatedAt": "2026-12-11",
+      "popularityScore": 89,
+      "ratingScore": 0,
+      "isClassic21stCentury": true,
+      "isRecentRelease": false,
+      "seriesDetails": {
+        "seasonsCount": 11,
+        "episodesCount": 177,
+        "startYear": 2010,
+        "seriesStatus": "finalizada"
+      }
+    },
+    {
+      "internalId": "cin-ser-2010-10",
+      "slug": "sherlock",
+      "productionKind": "series",
+      "originalTitle": "Sherlock",
+      "internationalTitle": "Sherlock",
+      "spanishTitle": "Sherlock",
+      "releaseYear": 2010,
+      "releaseDate": "2010-01-01",
+      "originalLanguage": "Inglés",
+      "genres": [
+        "Misterio",
+        "Crimen",
+        "Drama"
+      ],
+      "countries": [
+        "Reino Unido"
+      ],
+      "region": "eu",
+      "durationOrEpisodes": "4 temp. · 13 episodios",
+      "productionStatus": "finalizada",
+      "directorsOrCreators": [
+        "Steven Moffat · Mark Gatiss"
+      ],
+      "cast": [],
+      "synopsis": "Actualización contemporánea de las deducciones de Sherlock Holmes y el doctor John Watson en el Londres del siglo XXI.",
+      "secondaryImages": [],
+      "provenance": [
+        {
+          "fieldName": "seed_catalog",
+          "sourceName": "Wikidata (CC0) · Semilla CINARA",
+          "sourceUrl": "https://www.wikidata.org/",
+          "licenseNote": "Metadatos estructurados verificables sin imágenes no autorizadas",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "updatedAt": "2026-12-11",
+      "popularityScore": 89,
+      "ratingScore": 0,
+      "isClassic21stCentury": true,
+      "isRecentRelease": false,
+      "seriesDetails": {
+        "seasonsCount": 4,
+        "episodesCount": 13,
+        "startYear": 2010,
+        "seriesStatus": "finalizada"
+      }
+    },
+    {
+      "internalId": "cin-ser-2011-11",
+      "slug": "black-mirror",
+      "productionKind": "series",
+      "originalTitle": "Black Mirror",
+      "internationalTitle": "Black Mirror",
+      "spanishTitle": "Black Mirror",
+      "releaseYear": 2011,
+      "releaseDate": "2011-01-01",
+      "originalLanguage": "Inglés",
+      "genres": [
+        "Ciencia ficción",
+        "Thriller",
+        "Antología"
+      ],
+      "countries": [
+        "Reino Unido"
+      ],
+      "region": "eu",
+      "durationOrEpisodes": "7 temp. · 33 episodios",
+      "productionStatus": "en_emision",
+      "directorsOrCreators": [
+        "Charlie Brooker"
+      ],
+      "cast": [],
+      "synopsis": "Antología autoconclusiva que explora las consecuencias imprevistas de las nuevas tecnologías sobre la sociedad y la psique humana.",
+      "secondaryImages": [],
+      "provenance": [
+        {
+          "fieldName": "seed_catalog",
+          "sourceName": "Wikidata (CC0) · Semilla CINARA",
+          "sourceUrl": "https://www.wikidata.org/",
+          "licenseNote": "Metadatos estructurados verificables sin imágenes no autorizadas",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "updatedAt": "2026-12-11",
+      "popularityScore": 89,
+      "ratingScore": 0,
+      "isClassic21stCentury": true,
+      "isRecentRelease": false,
+      "seriesDetails": {
+        "seasonsCount": 7,
+        "episodesCount": 33,
+        "startYear": 2011,
+        "seriesStatus": "en_emision"
+      }
+    },
+    {
+      "internalId": "cin-ser-2011-12",
+      "slug": "game-of-thrones",
+      "productionKind": "series",
+      "originalTitle": "Game of Thrones",
+      "internationalTitle": "Game of Thrones",
+      "spanishTitle": "Juego de Tronos",
+      "releaseYear": 2011,
+      "releaseDate": "2011-01-01",
+      "originalLanguage": "Inglés",
+      "genres": [
+        "Fantasía épica",
+        "Drama",
+        "Aventura"
+      ],
+      "countries": [
+        "Estados Unidos"
+      ],
+      "region": "na",
+      "durationOrEpisodes": "8 temp. · 73 episodios",
+      "productionStatus": "finalizada",
+      "directorsOrCreators": [
+        "David Benioff · D. B. Weiss"
+      ],
+      "cast": [],
+      "synopsis": "Familias nobles compiten por el Trono de Hierro de Poniente mientras una amenaza ancestral avanza desde más allá del Muro.",
+      "secondaryImages": [],
+      "provenance": [
+        {
+          "fieldName": "seed_catalog",
+          "sourceName": "Wikidata (CC0) · Semilla CINARA",
+          "sourceUrl": "https://www.wikidata.org/",
+          "licenseNote": "Metadatos estructurados verificables sin imágenes no autorizadas",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "updatedAt": "2026-12-11",
+      "popularityScore": 89,
+      "ratingScore": 0,
+      "isClassic21stCentury": true,
+      "isRecentRelease": false,
+      "seriesDetails": {
+        "seasonsCount": 8,
+        "episodesCount": 73,
+        "startYear": 2011,
+        "seriesStatus": "finalizada"
+      }
+    },
+    {
+      "internalId": "cin-ser-2013-13",
+      "slug": "vikings",
+      "productionKind": "series",
+      "originalTitle": "Vikings",
+      "internationalTitle": "Vikings",
+      "spanishTitle": "Vikingos",
+      "releaseYear": 2013,
+      "releaseDate": "2013-01-01",
+      "originalLanguage": "Inglés",
+      "genres": [
+        "Drama histórico",
+        "Acción",
+        "Aventura"
+      ],
+      "countries": [
+        "Irlanda",
+        "Canadá"
+      ],
+      "region": "eu",
+      "durationOrEpisodes": "6 temp. · 89 episodios",
+      "productionStatus": "finalizada",
+      "directorsOrCreators": [
+        "Michael Hirst"
+      ],
+      "cast": [],
+      "synopsis": "Inspirada en las sagas de Ragnar Lothbrok, narra el ascenso de los navegantes nórdicos desde granjeros hasta conquistadores.",
+      "secondaryImages": [],
+      "provenance": [
+        {
+          "fieldName": "seed_catalog",
+          "sourceName": "Wikidata (CC0) · Semilla CINARA",
+          "sourceUrl": "https://www.wikidata.org/",
+          "licenseNote": "Metadatos estructurados verificables sin imágenes no autorizadas",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "updatedAt": "2026-12-11",
+      "popularityScore": 89,
+      "ratingScore": 0,
+      "isClassic21stCentury": true,
+      "isRecentRelease": false,
+      "seriesDetails": {
+        "seasonsCount": 6,
+        "episodesCount": 89,
+        "startYear": 2013,
+        "seriesStatus": "finalizada"
+      }
+    },
+    {
+      "internalId": "cin-ser-2013-14",
+      "slug": "peaky-blinders",
+      "productionKind": "series",
+      "originalTitle": "Peaky Blinders",
+      "internationalTitle": "Peaky Blinders",
+      "spanishTitle": "Peaky Blinders",
+      "releaseYear": 2013,
+      "releaseDate": "2013-01-01",
+      "originalLanguage": "Inglés",
+      "genres": [
+        "Drama histórico",
+        "Crimen"
+      ],
+      "countries": [
+        "Reino Unido"
+      ],
+      "region": "eu",
+      "durationOrEpisodes": "6 temp. · 36 episodios",
+      "productionStatus": "finalizada",
+      "directorsOrCreators": [
+        "Steven Knight"
+      ],
+      "cast": [],
+      "synopsis": "La familia Shelby consolida su imperio criminal y político en el Birmingham industrial posterior a la Primera Guerra Mundial.",
+      "secondaryImages": [],
+      "provenance": [
+        {
+          "fieldName": "seed_catalog",
+          "sourceName": "Wikidata (CC0) · Semilla CINARA",
+          "sourceUrl": "https://www.wikidata.org/",
+          "licenseNote": "Metadatos estructurados verificables sin imágenes no autorizadas",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "updatedAt": "2026-12-11",
+      "popularityScore": 89,
+      "ratingScore": 0,
+      "isClassic21stCentury": true,
+      "isRecentRelease": false,
+      "seriesDetails": {
+        "seasonsCount": 6,
+        "episodesCount": 36,
+        "startYear": 2013,
+        "seriesStatus": "finalizada"
+      }
+    },
+    {
+      "internalId": "cin-ser-2015-15",
+      "slug": "narcos",
+      "productionKind": "series",
+      "originalTitle": "Narcos",
+      "internationalTitle": "Narcos",
+      "spanishTitle": "Narcos",
+      "releaseYear": 2015,
+      "releaseDate": "2015-01-01",
+      "originalLanguage": "Español · Inglés",
+      "genres": [
+        "Drama",
+        "Crimen",
+        "Biografía"
+      ],
+      "countries": [
+        "Estados Unidos",
+        "Colombia"
+      ],
+      "region": "latam",
+      "durationOrEpisodes": "3 temp. · 30 episodios",
+      "productionStatus": "finalizada",
+      "directorsOrCreators": [
+        "Chris Brancato · Carlo Bernard · Doug Miro"
+      ],
+      "cast": [],
+      "synopsis": "Crónica del ascenso y caída de los carteles de la droga en Colombia y los operativos internacionales para desmantelarlos.",
+      "secondaryImages": [],
+      "provenance": [
+        {
+          "fieldName": "seed_catalog",
+          "sourceName": "Wikidata (CC0) · Semilla CINARA",
+          "sourceUrl": "https://www.wikidata.org/",
+          "licenseNote": "Metadatos estructurados verificables sin imágenes no autorizadas",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "updatedAt": "2026-12-11",
+      "popularityScore": 89,
+      "ratingScore": 0,
+      "isClassic21stCentury": true,
+      "isRecentRelease": false,
+      "seriesDetails": {
+        "seasonsCount": 3,
+        "episodesCount": 30,
+        "startYear": 2015,
+        "seriesStatus": "finalizada"
+      }
+    },
+    {
+      "internalId": "cin-ser-2015-16",
+      "slug": "mr-robot",
+      "productionKind": "series",
+      "originalTitle": "Mr. Robot",
+      "internationalTitle": "Mr. Robot",
+      "spanishTitle": "Mr. Robot",
+      "releaseYear": 2015,
+      "releaseDate": "2015-01-01",
+      "originalLanguage": "Inglés",
+      "genres": [
+        "Thriller",
+        "Drama",
+        "Ciencia ficción"
+      ],
+      "countries": [
+        "Estados Unidos"
+      ],
+      "region": "na",
+      "durationOrEpisodes": "4 temp. · 45 episodios",
+      "productionStatus": "finalizada",
+      "directorsOrCreators": [
+        "Sam Esmail"
+      ],
+      "cast": [],
+      "synopsis": "Un ingeniero de ciberseguridad con fobia social es reclutado por un grupo hacktivista para derribar a una megacorporación financiera.",
+      "secondaryImages": [],
+      "provenance": [
+        {
+          "fieldName": "seed_catalog",
+          "sourceName": "Wikidata (CC0) · Semilla CINARA",
+          "sourceUrl": "https://www.wikidata.org/",
+          "licenseNote": "Metadatos estructurados verificables sin imágenes no autorizadas",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "updatedAt": "2026-12-11",
+      "popularityScore": 89,
+      "ratingScore": 0,
+      "isClassic21stCentury": true,
+      "isRecentRelease": false,
+      "seriesDetails": {
+        "seasonsCount": 4,
+        "episodesCount": 45,
+        "startYear": 2015,
+        "seriesStatus": "finalizada"
+      }
+    },
+    {
+      "internalId": "cin-ser-2016-17",
+      "slug": "stranger-things",
+      "productionKind": "series",
+      "originalTitle": "Stranger Things",
+      "internationalTitle": "Stranger Things",
+      "spanishTitle": "Stranger Things",
+      "releaseYear": 2016,
+      "releaseDate": "2016-01-01",
+      "originalLanguage": "Inglés",
+      "genres": [
+        "Ciencia ficción",
+        "Terror",
+        "Misterio"
+      ],
+      "countries": [
+        "Estados Unidos"
+      ],
+      "region": "na",
+      "durationOrEpisodes": "5 temp. · 42 episodios",
+      "productionStatus": "finalizada",
+      "directorsOrCreators": [
+        "Hermanos Duffer"
+      ],
+      "cast": [],
+      "synopsis": "La desaparición de un niño en un pueblo de Indiana destapa experimentos secretos y una dimensión paralela llamada el Mundo del Revés.",
+      "secondaryImages": [],
+      "provenance": [
+        {
+          "fieldName": "seed_catalog",
+          "sourceName": "Wikidata (CC0) · Semilla CINARA",
+          "sourceUrl": "https://www.wikidata.org/",
+          "licenseNote": "Metadatos estructurados verificables sin imágenes no autorizadas",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "updatedAt": "2026-12-11",
+      "popularityScore": 89,
+      "ratingScore": 0,
+      "isClassic21stCentury": true,
+      "isRecentRelease": false,
+      "seriesDetails": {
+        "seasonsCount": 5,
+        "episodesCount": 42,
+        "startYear": 2016,
+        "seriesStatus": "finalizada"
+      }
+    },
+    {
+      "internalId": "cin-ser-2016-18",
+      "slug": "the-crown",
+      "productionKind": "series",
+      "originalTitle": "The Crown",
+      "internationalTitle": "The Crown",
+      "spanishTitle": "The Crown",
+      "releaseYear": 2016,
+      "releaseDate": "2016-01-01",
+      "originalLanguage": "Inglés",
+      "genres": [
+        "Drama histórico",
+        "Biografía"
+      ],
+      "countries": [
+        "Reino Unido",
+        "Estados Unidos"
+      ],
+      "region": "eu",
+      "durationOrEpisodes": "6 temp. · 60 episodios",
+      "productionStatus": "finalizada",
+      "directorsOrCreators": [
+        "Peter Morgan"
+      ],
+      "cast": [],
+      "synopsis": "Relato dramatizado de las décadas de reinado de Isabel II, las crisis políticas británicas y las tensiones dentro de la familia real.",
+      "secondaryImages": [],
+      "provenance": [
+        {
+          "fieldName": "seed_catalog",
+          "sourceName": "Wikidata (CC0) · Semilla CINARA",
+          "sourceUrl": "https://www.wikidata.org/",
+          "licenseNote": "Metadatos estructurados verificables sin imágenes no autorizadas",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "updatedAt": "2026-12-11",
+      "popularityScore": 89,
+      "ratingScore": 0,
+      "isClassic21stCentury": true,
+      "isRecentRelease": false,
+      "seriesDetails": {
+        "seasonsCount": 6,
+        "episodesCount": 60,
+        "startYear": 2016,
+        "seriesStatus": "finalizada"
+      }
+    },
+    {
+      "internalId": "cin-ser-2017-19",
+      "slug": "dark",
+      "productionKind": "series",
+      "originalTitle": "Dark",
+      "internationalTitle": "Dark",
+      "spanishTitle": "Dark",
+      "releaseYear": 2017,
+      "releaseDate": "2017-01-01",
+      "originalLanguage": "Alemán",
+      "genres": [
+        "Ciencia ficción",
+        "Misterio",
+        "Thriller"
+      ],
+      "countries": [
+        "Alemania"
+      ],
+      "region": "eu",
+      "durationOrEpisodes": "3 temp. · 26 episodios",
+      "productionStatus": "finalizada",
+      "directorsOrCreators": [
+        "Baran bo Odar · Jantje Friese"
+      ],
+      "cast": [],
+      "synopsis": "La desaparición de dos niños en el pueblo alemán de Winden expone una red de viajes en el tiempo que conecta a cuatro familias por generaciones.",
+      "secondaryImages": [],
+      "provenance": [
+        {
+          "fieldName": "seed_catalog",
+          "sourceName": "Wikidata (CC0) · Semilla CINARA",
+          "sourceUrl": "https://www.wikidata.org/",
+          "licenseNote": "Metadatos estructurados verificables sin imágenes no autorizadas",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "updatedAt": "2026-12-11",
+      "popularityScore": 89,
+      "ratingScore": 0,
+      "isClassic21stCentury": true,
+      "isRecentRelease": false,
+      "seriesDetails": {
+        "seasonsCount": 3,
+        "episodesCount": 26,
+        "startYear": 2017,
+        "seriesStatus": "finalizada"
+      }
+    },
+    {
+      "internalId": "cin-ser-2017-20",
+      "slug": "la-casa-de-papel",
+      "productionKind": "series",
+      "originalTitle": "La Casa de Papel",
+      "internationalTitle": "La Casa de Papel",
+      "spanishTitle": "La Casa de Papel (Money Heist)",
+      "releaseYear": 2017,
+      "releaseDate": "2017-01-01",
+      "originalLanguage": "Español",
+      "genres": [
+        "Thriller",
+        "Acción",
+        "Crimen"
+      ],
+      "countries": [
+        "España"
+      ],
+      "region": "eu",
+      "durationOrEpisodes": "5 temp. · 48 episodios",
+      "productionStatus": "finalizada",
+      "directorsOrCreators": [
+        "Álex Pina"
+      ],
+      "cast": [],
+      "synopsis": "Un estratega conocido como El Profesor recluta a ocho especialistas para ejecutar el mayor atraco en la Fábrica Nacional de Moneda y Timbre.",
+      "secondaryImages": [],
+      "provenance": [
+        {
+          "fieldName": "seed_catalog",
+          "sourceName": "Wikidata (CC0) · Semilla CINARA",
+          "sourceUrl": "https://www.wikidata.org/",
+          "licenseNote": "Metadatos estructurados verificables sin imágenes no autorizadas",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "updatedAt": "2026-12-11",
+      "popularityScore": 89,
+      "ratingScore": 0,
+      "isClassic21stCentury": true,
+      "isRecentRelease": false,
+      "seriesDetails": {
+        "seasonsCount": 5,
+        "episodesCount": 48,
+        "startYear": 2017,
+        "seriesStatus": "finalizada"
+      }
+    },
+    {
+      "internalId": "cin-ser-2018-21",
+      "slug": "succession",
+      "productionKind": "series",
+      "originalTitle": "Succession",
+      "internationalTitle": "Succession",
+      "spanishTitle": "Succession",
+      "releaseYear": 2018,
+      "releaseDate": "2018-01-01",
+      "originalLanguage": "Inglés",
+      "genres": [
+        "Drama",
+        "Comedia negra"
+      ],
+      "countries": [
+        "Estados Unidos"
+      ],
+      "region": "na",
+      "durationOrEpisodes": "4 temp. · 39 episodios",
+      "productionStatus": "finalizada",
+      "directorsOrCreators": [
+        "Jesse Armstrong"
+      ],
+      "cast": [],
+      "synopsis": "Los hijos del patriarca de un conglomerado global de medios compiten sin tregua por el control de la empresa familiar.",
+      "secondaryImages": [],
+      "provenance": [
+        {
+          "fieldName": "seed_catalog",
+          "sourceName": "Wikidata (CC0) · Semilla CINARA",
+          "sourceUrl": "https://www.wikidata.org/",
+          "licenseNote": "Metadatos estructurados verificables sin imágenes no autorizadas",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "updatedAt": "2026-12-11",
+      "popularityScore": 89,
+      "ratingScore": 0,
+      "isClassic21stCentury": true,
+      "isRecentRelease": false,
+      "seriesDetails": {
+        "seasonsCount": 4,
+        "episodesCount": 39,
+        "startYear": 2018,
+        "seriesStatus": "finalizada"
+      }
+    },
+    {
+      "internalId": "cin-ser-2019-22",
+      "slug": "euphoria",
+      "productionKind": "series",
+      "originalTitle": "Euphoria",
+      "internationalTitle": "Euphoria",
+      "spanishTitle": "Euphoria",
+      "releaseYear": 2019,
+      "releaseDate": "2019-01-01",
+      "originalLanguage": "Inglés",
+      "genres": [
+        "Drama"
+      ],
+      "countries": [
+        "Estados Unidos"
+      ],
+      "region": "na",
+      "durationOrEpisodes": "3 temp. · 18 episodios",
+      "productionStatus": "en_emision",
+      "directorsOrCreators": [
+        "Sam Levinson"
+      ],
+      "cast": [],
+      "synopsis": "Un grupo de estudiantes de secundaria atraviesa adicciones, identidad, trauma y vínculos afectivos en la era hiperconectada.",
+      "secondaryImages": [],
+      "provenance": [
+        {
+          "fieldName": "seed_catalog",
+          "sourceName": "Wikidata (CC0) · Semilla CINARA",
+          "sourceUrl": "https://www.wikidata.org/",
+          "licenseNote": "Metadatos estructurados verificables sin imágenes no autorizadas",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "updatedAt": "2026-12-11",
+      "popularityScore": 89,
+      "ratingScore": 0,
+      "isClassic21stCentury": true,
+      "isRecentRelease": false,
+      "seriesDetails": {
+        "seasonsCount": 3,
+        "episodesCount": 18,
+        "startYear": 2019,
+        "seriesStatus": "en_emision"
+      }
+    },
+    {
+      "internalId": "cin-ser-2019-23",
+      "slug": "the-boys",
+      "productionKind": "series",
+      "originalTitle": "The Boys",
+      "internationalTitle": "The Boys",
+      "spanishTitle": "The Boys",
+      "releaseYear": 2019,
+      "releaseDate": "2019-01-01",
+      "originalLanguage": "Inglés",
+      "genres": [
+        "Acción",
+        "Ciencia ficción",
+        "Comedia negra"
+      ],
+      "countries": [
+        "Estados Unidos"
+      ],
+      "region": "na",
+      "durationOrEpisodes": "5 temp. · 40 episodios",
+      "productionStatus": "en_emision",
+      "directorsOrCreators": [
+        "Eric Kripke"
+      ],
+      "cast": [],
+      "synopsis": "Un grupo de vigilantes sin poderes intenta exponer la corrupción de los superhéroes corporativos gestionados por Vought International.",
+      "secondaryImages": [],
+      "provenance": [
+        {
+          "fieldName": "seed_catalog",
+          "sourceName": "Wikidata (CC0) · Semilla CINARA",
+          "sourceUrl": "https://www.wikidata.org/",
+          "licenseNote": "Metadatos estructurados verificables sin imágenes no autorizadas",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "updatedAt": "2026-12-11",
+      "popularityScore": 89,
+      "ratingScore": 0,
+      "isClassic21stCentury": true,
+      "isRecentRelease": false,
+      "seriesDetails": {
+        "seasonsCount": 5,
+        "episodesCount": 40,
+        "startYear": 2019,
+        "seriesStatus": "en_emision"
+      }
+    },
+    {
+      "internalId": "cin-ser-2019-24",
+      "slug": "the-mandalorian",
+      "productionKind": "series",
+      "originalTitle": "The Mandalorian",
+      "internationalTitle": "The Mandalorian",
+      "spanishTitle": "The Mandalorian",
+      "releaseYear": 2019,
+      "releaseDate": "2019-01-01",
+      "originalLanguage": "Inglés",
+      "genres": [
+        "Ciencia ficción",
+        "Aventura",
+        "Acción"
+      ],
+      "countries": [
+        "Estados Unidos"
+      ],
+      "region": "na",
+      "durationOrEpisodes": "3 temp. · 24 episodios",
+      "productionStatus": "finalizada",
+      "directorsOrCreators": [
+        "Jon Favreau"
+      ],
+      "cast": [],
+      "synopsis": "Un cazarrecompensas solitario en los confines de la galaxia tras la caída del Imperio protege a una criatura sensible a la Fuerza.",
+      "secondaryImages": [],
+      "provenance": [
+        {
+          "fieldName": "seed_catalog",
+          "sourceName": "Wikidata (CC0) · Semilla CINARA",
+          "sourceUrl": "https://www.wikidata.org/",
+          "licenseNote": "Metadatos estructurados verificables sin imágenes no autorizadas",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "updatedAt": "2026-12-11",
+      "popularityScore": 89,
+      "ratingScore": 0,
+      "isClassic21stCentury": true,
+      "isRecentRelease": false,
+      "seriesDetails": {
+        "seasonsCount": 3,
+        "episodesCount": 24,
+        "startYear": 2019,
+        "seriesStatus": "finalizada"
+      }
+    },
+    {
+      "internalId": "cin-ser-2021-25",
+      "slug": "squid-game",
+      "productionKind": "series",
+      "originalTitle": "Squid Game",
+      "internationalTitle": "Squid Game",
+      "spanishTitle": "El juego del calamar",
+      "releaseYear": 2021,
+      "releaseDate": "2021-01-01",
+      "originalLanguage": "Coreano",
+      "genres": [
+        "Thriller",
+        "Drama",
+        "Supervivencia"
+      ],
+      "countries": [
+        "Corea del Sur"
+      ],
+      "region": "asia",
+      "durationOrEpisodes": "3 temp. · 22 episodios",
+      "productionStatus": "finalizada",
+      "directorsOrCreators": [
+        "Hwang Dong-hyuk"
+      ],
+      "cast": [],
+      "synopsis": "Cientos de personas endeudadas aceptan competir en juegos infantiles con consecuencias mortales por un premio multimillonario.",
+      "secondaryImages": [],
+      "provenance": [
+        {
+          "fieldName": "seed_catalog",
+          "sourceName": "Wikidata (CC0) · Semilla CINARA",
+          "sourceUrl": "https://www.wikidata.org/",
+          "licenseNote": "Metadatos estructurados verificables sin imágenes no autorizadas",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "updatedAt": "2026-12-11",
+      "popularityScore": 89,
+      "ratingScore": 0,
+      "isClassic21stCentury": false,
+      "isRecentRelease": false,
+      "seriesDetails": {
+        "seasonsCount": 3,
+        "episodesCount": 22,
+        "startYear": 2021,
+        "seriesStatus": "finalizada"
+      }
+    },
+    {
+      "internalId": "cin-ser-2021-26",
+      "slug": "arcane",
+      "productionKind": "series",
+      "originalTitle": "Arcane",
+      "internationalTitle": "Arcane",
+      "spanishTitle": "Arcane",
+      "releaseYear": 2021,
+      "releaseDate": "2021-01-01",
+      "originalLanguage": "Inglés",
+      "genres": [
+        "Animación",
+        "Ciencia ficción",
+        "Acción"
+      ],
+      "countries": [
+        "Estados Unidos",
+        "Francia"
+      ],
+      "region": "eu",
+      "durationOrEpisodes": "2 temp. · 18 episodios",
+      "productionStatus": "finalizada",
+      "directorsOrCreators": [
+        "Christian Linke · Alex Yee"
+      ],
+      "cast": [],
+      "synopsis": "En medio del conflicto entre la próspera Piltover y la subterránea Zaun, dos hermanas terminan en bandos opuestos de una guerra tecnológica y mágica.",
+      "secondaryImages": [],
+      "provenance": [
+        {
+          "fieldName": "seed_catalog",
+          "sourceName": "Wikidata (CC0) · Semilla CINARA",
+          "sourceUrl": "https://www.wikidata.org/",
+          "licenseNote": "Metadatos estructurados verificables sin imágenes no autorizadas",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "updatedAt": "2026-12-11",
+      "popularityScore": 89,
+      "ratingScore": 0,
+      "isClassic21stCentury": false,
+      "isRecentRelease": false,
+      "seriesDetails": {
+        "seasonsCount": 2,
+        "episodesCount": 18,
+        "startYear": 2021,
+        "seriesStatus": "finalizada"
+      }
+    },
+    {
+      "internalId": "cin-ser-2022-27",
+      "slug": "wednesday",
+      "productionKind": "series",
+      "originalTitle": "Wednesday",
+      "internationalTitle": "Wednesday",
+      "spanishTitle": "Merlina (Wednesday)",
+      "releaseYear": 2022,
+      "releaseDate": "2022-01-01",
+      "originalLanguage": "Inglés",
+      "genres": [
+        "Misterio",
+        "Comedia",
+        "Fantasía"
+      ],
+      "countries": [
+        "Estados Unidos"
+      ],
+      "region": "na",
+      "durationOrEpisodes": "2 temp. · 16 episodios",
+      "productionStatus": "en_emision",
+      "directorsOrCreators": [
+        "Alfred Gough · Miles Millar"
+      ],
+      "cast": [],
+      "synopsis": "Merlina Addams ingresa a la Academia Nunca Más, donde domina sus habilidades psíquicas e investiga una serie de asesinatos locales.",
+      "secondaryImages": [],
+      "provenance": [
+        {
+          "fieldName": "seed_catalog",
+          "sourceName": "Wikidata (CC0) · Semilla CINARA",
+          "sourceUrl": "https://www.wikidata.org/",
+          "licenseNote": "Metadatos estructurados verificables sin imágenes no autorizadas",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "updatedAt": "2026-12-11",
+      "popularityScore": 89,
+      "ratingScore": 0,
+      "isClassic21stCentury": false,
+      "isRecentRelease": false,
+      "seriesDetails": {
+        "seasonsCount": 2,
+        "episodesCount": 16,
+        "startYear": 2022,
+        "seriesStatus": "en_emision"
+      }
+    },
+    {
+      "internalId": "cin-ser-2023-28",
+      "slug": "the-last-of-us",
+      "productionKind": "series",
+      "originalTitle": "The Last of Us",
+      "internationalTitle": "The Last of Us",
+      "spanishTitle": "The Last of Us",
+      "releaseYear": 2023,
+      "releaseDate": "2023-01-01",
+      "originalLanguage": "Inglés",
+      "genres": [
+        "Drama",
+        "Ciencia ficción",
+        "Terror"
+      ],
+      "countries": [
+        "Estados Unidos"
+      ],
+      "region": "na",
+      "durationOrEpisodes": "2 temp. · 16 episodios",
+      "productionStatus": "en_emision",
+      "directorsOrCreators": [
+        "Craig Mazin · Neil Druckmann"
+      ],
+      "cast": [],
+      "synopsis": "Veinte años después del colapso de la civilización moderna, un contrabandista escolta a una adolescente inmune a través de Estados Unidos.",
+      "secondaryImages": [],
+      "provenance": [
+        {
+          "fieldName": "seed_catalog",
+          "sourceName": "Wikidata (CC0) · Semilla CINARA",
+          "sourceUrl": "https://www.wikidata.org/",
+          "licenseNote": "Metadatos estructurados verificables sin imágenes no autorizadas",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "updatedAt": "2026-12-11",
+      "popularityScore": 89,
+      "ratingScore": 0,
+      "isClassic21stCentury": false,
+      "isRecentRelease": true,
+      "seriesDetails": {
+        "seasonsCount": 2,
+        "episodesCount": 16,
+        "startYear": 2023,
+        "seriesStatus": "en_emision"
+      }
+    },
+    {
+      "internalId": "cin-ser-2024-29",
+      "slug": "shogun",
+      "productionKind": "series",
+      "originalTitle": "Shōgun",
+      "internationalTitle": "Shōgun",
+      "spanishTitle": "Shōgun",
+      "releaseYear": 2024,
+      "releaseDate": "2024-01-01",
+      "originalLanguage": "Japonés · Inglés",
+      "genres": [
+        "Drama histórico",
+        "Aventura"
+      ],
+      "countries": [
+        "Estados Unidos",
+        "Japón"
+      ],
+      "region": "asia",
+      "durationOrEpisodes": "1 temp. · 10 episodios",
+      "productionStatus": "en_emision",
+      "directorsOrCreators": [
+        "Rachel Kondo · Justin Marks"
+      ],
+      "cast": [],
+      "synopsis": "En el Japón feudal del año 1600, un señor estratégico y un navegante inglés naufragado alteran el equilibrio de poder del Consejo de Regentes.",
+      "secondaryImages": [],
+      "provenance": [
+        {
+          "fieldName": "seed_catalog",
+          "sourceName": "Wikidata (CC0) · Semilla CINARA",
+          "sourceUrl": "https://www.wikidata.org/",
+          "licenseNote": "Metadatos estructurados verificables sin imágenes no autorizadas",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "updatedAt": "2026-12-11",
+      "popularityScore": 89,
+      "ratingScore": 0,
+      "isClassic21stCentury": false,
+      "isRecentRelease": true,
+      "seriesDetails": {
+        "seasonsCount": 1,
+        "episodesCount": 10,
+        "startYear": 2024,
+        "seriesStatus": "en_emision"
+      }
+    },
+    {
+      "internalId": "cin-ser-2024-30",
+      "slug": "fallout",
+      "productionKind": "series",
+      "originalTitle": "Fallout",
+      "internationalTitle": "Fallout",
+      "spanishTitle": "Fallout",
+      "releaseYear": 2024,
+      "releaseDate": "2024-01-01",
+      "originalLanguage": "Inglés",
+      "genres": [
+        "Ciencia ficción",
+        "Aventura",
+        "Comedia negra"
+      ],
+      "countries": [
+        "Estados Unidos"
+      ],
+      "region": "na",
+      "durationOrEpisodes": "2 temp. · 16 episodios",
+      "productionStatus": "en_emision",
+      "directorsOrCreators": [
+        "Geneva Robertson-Dworet · Graham Wagner"
+      ],
+      "cast": [],
+      "synopsis": "Doscientos años después del apocalipsis nuclear, una habitante de un refugio subterráneo emerge al páramo retrofuturista de Los Ángeles.",
+      "secondaryImages": [],
+      "provenance": [
+        {
+          "fieldName": "seed_catalog",
+          "sourceName": "Wikidata (CC0) · Semilla CINARA",
+          "sourceUrl": "https://www.wikidata.org/",
+          "licenseNote": "Metadatos estructurados verificables sin imágenes no autorizadas",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "updatedAt": "2026-12-11",
+      "popularityScore": 89,
+      "ratingScore": 0,
+      "isClassic21stCentury": false,
+      "isRecentRelease": true,
+      "seriesDetails": {
+        "seasonsCount": 2,
+        "episodesCount": 16,
+        "startYear": 2024,
+        "seriesStatus": "en_emision"
+      }
+    },
+    {
+      "internalId": "cin-ser-2025-31",
+      "slug": "adolescence",
+      "productionKind": "series",
+      "originalTitle": "Adolescence",
+      "internationalTitle": "Adolescence",
+      "spanishTitle": "Adolescencia",
+      "releaseYear": 2025,
+      "releaseDate": "2025-01-01",
+      "originalLanguage": "Inglés",
+      "genres": [
+        "Drama",
+        "Crimen",
+        "Thriller"
+      ],
+      "countries": [
+        "Reino Unido"
+      ],
+      "region": "eu",
+      "durationOrEpisodes": "1 temp. · 4 episodios",
+      "productionStatus": "finalizada",
+      "directorsOrCreators": [
+        "Jack Thorne · Stephen Graham"
+      ],
+      "cast": [],
+      "synopsis": "El mundo de una familia se desmorona cuando un adolescente de trece años es arrestado como sospechoso del asesinato de una compañera de escuela.",
+      "secondaryImages": [],
+      "provenance": [
+        {
+          "fieldName": "seed_catalog",
+          "sourceName": "Wikidata (CC0) · Semilla CINARA",
+          "sourceUrl": "https://www.wikidata.org/",
+          "licenseNote": "Metadatos estructurados verificables sin imágenes no autorizadas",
+          "fetchedAt": "2026-12-11"
+        }
+      ],
+      "updatedAt": "2026-12-11",
+      "popularityScore": 89,
+      "ratingScore": 0,
+      "isClassic21stCentury": false,
+      "isRecentRelease": true,
+      "seriesDetails": {
+        "seasonsCount": 1,
+        "episodesCount": 4,
+        "startYear": 2025,
+        "seriesStatus": "finalizada"
+      }
     }
   ]
 }
