@@ -27,8 +27,34 @@ export async function generateMetadata({
 }: TitlePageProps): Promise<Metadata> {
   const { slug } = await params;
   const title = getTitleBySlug(slug);
+  if (!title) {
+    return {
+      title: "Ficha audiovisual | CINARA",
+      description: "Explorá películas, series y anime con curaduría editorial y trazabilidad en CINARA.",
+    };
+  }
+
+  const kindLabel = TITLE_KIND_LABELS[title.kind] ?? title.kind;
+  const fullTitle = `${title.title} (${title.year}) — ${kindLabel} | CINARA`;
+  const description = title.synopsis
+    ? `${title.synopsis} (${title.year} · ${title.creatorOrDirector})`
+    : `Descubrí ${title.title} (${title.year}), ${kindLabel.toLowerCase()} en CINARA.`;
+
   return {
-    title: title ? title.title : "Ficha audiovisual",
+    title: fullTitle,
+    description,
+    openGraph: {
+      title: fullTitle,
+      description,
+      type: "article",
+      locale: "es_AR",
+      siteName: "CINARA",
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: fullTitle,
+      description,
+    },
   };
 }
 
