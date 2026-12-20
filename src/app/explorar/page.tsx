@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ExploreCatalogClient } from "@/components/explorar/ExploreCatalogClient";
+import { CuratedShelves } from "@/components/explorar/CuratedShelves";
+import { buildCuratedShelves } from "@/lib/catalog-curation";
 import { AppShell } from "@/components/layout/AppShell";
 import {
   getTitlesBySlugs,
@@ -31,7 +33,15 @@ export default function ExplorarPage() {
           </p>
         </header>
 
-        <ExploreCatalogClient titles={MOCK_TITLES} />
+        {(() => {
+        const curatedShelves = buildCuratedShelves(MOCK_TITLES);
+        return (
+          <>
+            <CuratedShelves shelves={curatedShelves} />
+            <ExploreCatalogClient titles={MOCK_TITLES} />
+          </>
+        );
+      })()}
 
         {/* Estrenos y novedades */}
         <section
