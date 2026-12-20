@@ -14,9 +14,12 @@ import { MOCK_FEED_POSTS } from "@/data/mock-feed";
 import { TITLE_KIND_LABELS } from "@/lib/labels";
 
 export default function HomePage() {
-  const spotlightTitles = MOCK_TITLES.slice(0, 4);
-  const leadFeature = MOCK_TITLES[0]!;
-  const secondaryFeatures = MOCK_TITLES.slice(1, 4);
+  const moviesPool = MOCK_TITLES.filter((t) => t.kind === "pelicula").sort((a, b) => b.year - a.year || b.communityScore - a.communityScore);
+  const seriesPool = MOCK_TITLES.filter((t) => t.kind === "serie").sort((a, b) => b.year - a.year || b.communityScore - a.communityScore);
+  const animePool = MOCK_TITLES.filter((t) => t.kind === "anime").sort((a, b) => b.communityScore - a.communityScore);
+  const spotlightTitles = [moviesPool[0], seriesPool[0], moviesPool[1], animePool[0]].filter((t): t is NonNullable<typeof t> => Boolean(t));
+  const leadFeature = moviesPool[0] ?? MOCK_TITLES[0]!;
+  const secondaryFeatures = [seriesPool[0], moviesPool[1], seriesPool[1]].filter((t): t is NonNullable<typeof t> => Boolean(t));
   const rankingTitles = [...MOCK_TITLES]
     .sort((a, b) => b.communityScore - a.communityScore)
     .slice(0, 5);
