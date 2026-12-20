@@ -301,6 +301,37 @@ export default function HomePage() {
             ))}
           </div>
         </section>
+              {/* Cierre de conversión editorial */}
+        <section
+          aria-label="Crear cuenta en CINARA"
+          className="relative overflow-hidden rounded-2xl border border-blue-500/25 bg-gradient-to-br from-blue-600/15 via-[var(--cinara-bg-elevated)] to-[var(--cinara-bg-surface)] p-6 sm:p-8"
+        >
+          <div className="max-w-2xl space-y-3">
+            <p className="font-mono text-[11px] font-bold tracking-[0.18em] text-[var(--cinara-accent-primary)] uppercase">
+              Comunidad CINARA
+            </p>
+            <h2 className="font-editorial text-2xl font-bold text-[var(--cinara-ink-primary)] sm:text-3xl">
+              Llevá tu propio diario audiovisual sin spoilers
+            </h2>
+            <p className="text-sm leading-relaxed text-[var(--cinara-ink-secondary)]">
+              Registrá lo que ya viste, puntuá con criterio, armá listas temáticas y descubrí {MOCK_TITLES.length} títulos curados con procedencia verificada.
+            </p>
+            <div className="flex flex-wrap items-center gap-3 pt-2">
+              <Link
+                href="/acceso"
+                className="inline-flex min-h-11 items-center rounded-[var(--cinara-radius-md)] bg-[var(--cinara-accent-primary)] px-5 py-2.5 text-sm font-semibold text-white transition-opacity hover:opacity-90"
+              >
+                Crear cuenta gratis
+              </Link>
+              <Link
+                href="/explorar"
+                className="inline-flex min-h-11 items-center rounded-[var(--cinara-radius-md)] border border-[var(--cinara-border-strong)] bg-[var(--cinara-bg-surface)] px-5 py-2.5 text-sm font-medium text-[var(--cinara-ink-primary)] transition-colors hover:bg-[var(--cinara-bg-subtle)]"
+              >
+                Explorar los {MOCK_TITLES.length} títulos
+              </Link>
+            </div>
+          </div>
+        </section>
       </div>
     </AppShell>
   );

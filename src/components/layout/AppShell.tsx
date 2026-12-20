@@ -46,7 +46,7 @@ export function AppShell({ children, activePath }: { children: ReactNode; active
           authUser.email?.split("@")[0] ||
           "Usuario";
         const username =
-          (authUser.user_metadata?.username as string | undefined) || "clara-mendoza";
+          (authUser.user_metadata?.username as string | undefined) || "mi-perfil";
         setUser({ displayName, username });
       } catch {
         // Fallback en entornos sin Supabase
@@ -69,7 +69,7 @@ export function AppShell({ children, activePath }: { children: ReactNode; active
           authUser.email?.split("@")[0] ||
           "Usuario";
         const username =
-          (authUser.user_metadata?.username as string | undefined) || "clara-mendoza";
+          (authUser.user_metadata?.username as string | undefined) || "mi-perfil";
         setUser({ displayName, username });
       });
       unsubscribe = () => sub.subscription.unsubscribe();
@@ -185,6 +185,14 @@ export function AppShell({ children, activePath }: { children: ReactNode; active
       <main id="contenido-principal" className="relative z-10 mx-auto w-full max-w-7xl px-4 pt-6 pb-24 sm:px-6 md:py-10">
         {children}
       </main>
+      <footer className="mx-auto mt-14 flex w-full max-w-6xl flex-col items-center justify-between gap-3 border-t border-[var(--cinara-border-subtle)] px-4 pb-24 pt-6 text-xs text-[var(--cinara-ink-muted)] sm:flex-row sm:px-6 lg:pb-8">
+        <p>© 2026 CINARA · Catálogo editorial con trazabilidad de datos.</p>
+        <div className="flex items-center gap-4">
+          <Link href="/explorar" className="hover:text-[var(--cinara-ink-primary)] hover:underline">Explorar</Link>
+          <Link href="/licencias" className="hover:text-[var(--cinara-ink-primary)] hover:underline">Procedencia y licencias</Link>
+          <Link href="/acceso" className="hover:text-[var(--cinara-ink-primary)] hover:underline">Cuenta</Link>
+        </div>
+      </footer>
 
       <nav aria-label="Barra de navegación móvil" className="fixed inset-x-0 bottom-0 z-30 border-t border-white/10 bg-[#09090b]/90 backdrop-blur-xl md:hidden">
         <ul className="grid grid-cols-5">
