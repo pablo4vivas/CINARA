@@ -45,6 +45,9 @@ export function CuratedShelves({ shelves }: { shelves: CuratedShelf[] }) {
                     kind={item.kind}
                     creatorOrDirector={item.creatorOrDirector}
                     paletteKey={item.paletteKey}
+                    size="sm"
+                    decorative
+                    className="rounded-none border-0"
                   />
                   {item.communityScore > 0 && (
                     <div className="absolute right-2 top-2">

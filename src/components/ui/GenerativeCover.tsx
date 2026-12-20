@@ -66,6 +66,7 @@ export interface GenerativeCoverProps {
   posterUrl?: string;
   size?: "sm" | "md" | "lg";
   decorative?: boolean;
+  className?: string;
 }
 
 const SIZE_CLASSES: Record<NonNullable<GenerativeCoverProps["size"]>, string> = {
@@ -90,6 +91,7 @@ export function GenerativeCover({
   posterUrl,
   size = "md",
   decorative = false,
+  className = "",
 }: GenerativeCoverProps) {
   const [imgFailed, setImgFailed] = useState(false);
   const palette = COVER_PALETTES[paletteKey];
@@ -109,7 +111,7 @@ export function GenerativeCover({
         color: palette.ink,
         borderColor: palette.border,
       }}
-      className={`relative flex flex-col justify-between overflow-hidden rounded-[var(--cinara-radius-md)] border select-none shadow-[var(--cinara-shadow-card)] transition-transform duration-300 group-hover:scale-[1.03] ${SIZE_CLASSES[size]}`}
+      className={`relative flex flex-col justify-between overflow-hidden rounded-[var(--cinara-radius-md)] border select-none shadow-[var(--cinara-shadow-card)] transition-transform duration-300 group-hover:scale-[1.03] ${`${SIZE_CLASSES[size]} h-full w-full ${className}`}`}
     >
       {posterUrl && !imgFailed ? (
         <img
